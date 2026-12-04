@@ -64,6 +64,12 @@ export const getStaticProps: GetStaticProps = async ({ params, locale }) => {
         }
     }
 
+    // Only published topics are listed by the topic-paths API; anything else (e.g. a draft page) is a 404.
+    const topicPaths: string[] = await fetch(`${BASE_URL}/api/topic-paths`).then((response) => response.json())
+    if (!topicPaths.some((topicPath) => topicPath.endsWith(`/${params.topicPage}`))) {
+        return { notFound: true, revalidate: 1 }
+    }
+
     // const topicId: string = params.topicPage
     const localeRef: string = "topics/" + params.topicPage
     return {
