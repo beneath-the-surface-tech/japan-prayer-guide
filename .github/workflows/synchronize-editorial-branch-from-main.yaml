@@ -14,7 +14,7 @@ jobs:
         fetch-depth: 0
     - name: Push to editorial
       id: pull
-      uses: jojomatik/sync-branch@v1
+      uses: jojomatik/sync-branch@e6d4a9bfbca62295c9bc02b1d157e9a40cc4ba2d # v1.2.3
       with:
         source: "main"
         target: "editorial"
