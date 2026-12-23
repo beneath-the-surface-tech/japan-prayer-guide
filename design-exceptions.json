@@ -2,38 +2,13 @@
     "about": "What may still break the design system rules. files: how many times a file may break the lint rules (npm run lint:design). pages: pages not moved yet, so the matching check expects them to fail (npm run check:design). elements: text that needs no role. Lower a number or remove an entry as things improve. Adding an entry or raising a number changes what the site allows, so ask first.",
     "files": [
         {
-            "path": "components/common/DownloadablesGrid/DownloadablesGrid.tsx",
-            "violations": 1,
-            "reason": "Moves to the design system in step 7"
-        },
-        {
-            "path": "components/common/LinkFromJson.tsx",
-            "violations": 1,
-            "reason": "Moves to the design system in step 7"
-        },
-        {
-            "path": "components/common/OrderBook.tsx",
-            "violations": 29,
-            "reason": "Moves to the design system in step 7"
-        },
-        {
-            "path": "components/common/PrayerPoints/PrayerPoints.scss",
-            "violations": 7,
-            "reason": "Moves to the design system in step 7"
-        },
-        {
-            "path": "components/common/PrayerPoints/PrayerPoints.tsx",
-            "violations": 4,
-            "reason": "Moves to the design system in step 7"
-        },
-        {
             "path": "pages/index.tsx",
             "violations": 2,
             "reason": "Moves to the design system in step 8"
         },
         {
             "path": "styles/home.scss",
-            "violations": 39,
+            "violations": 31,
             "reason": "Moves to the design system in step 8"
         },
         {
@@ -68,7 +43,7 @@
         },
         {
             "path": "styles/resources.scss",
-            "violations": 35,
+            "violations": 32,
             "reason": "Moves to the design system in step 11"
         },
         {
@@ -123,7 +98,7 @@
         },
         {
             "path": "components/topic/TopicDownloadables/TopicDownloadables.scss",
-            "violations": 3,
+            "violations": 2,
             "reason": "Moves to the design system in step 13"
         },
         {
@@ -138,7 +113,7 @@
         },
         {
             "path": "styles/topicPage.scss",
-            "violations": 13,
+            "violations": 11,
             "reason": "Moves to the design system in step 13"
         },
         {

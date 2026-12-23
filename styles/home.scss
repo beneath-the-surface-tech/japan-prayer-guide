@@ -195,18 +195,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
         }
     }
 
-    $bullet-point-factor: 1px;
-    .bullet-points-wrapper {
-        li {
-            font-size: $home-paragraph-text;
-            @include media-breakpoint-down(xl) {
-                font-size: $home-paragraph-text-tablet;
-            }
-            @include media-breakpoint-down(md) {
-                font-size: $home-paragraph-text-mobile;
-            }
-        }
-    }
 
     .feature-button {
         width: 100%;
@@ -254,15 +242,12 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
     gap: 14px;
     h1 {
         z-index: 2;
-        font-family: $font-family-secondary;
         width: fit-content !important;
-        font-weight: 700;
-        font-size: 24px;
-        @include media-breakpoint-down(xl) {
-            font-size: 20px;
-        }
+    }
+    .order-button {
+        min-width: 208px;
         @include media-breakpoint-down(md) {
-            font-size: 18px;
+            width: 308px;
         }
     }
     .horizontal-bar {
@@ -271,22 +256,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
         @include media-breakpoint-down(md) {
             top: -30px;
         }
-    }
-    .region {
-        width: 208px;
-        @include media-breakpoint-down(md) {
-            width: 308px;
-        }
-        border-radius: 4px;
-        padding: 8px 16px;
-    }
-    .japan-order {
-        width: 208px;
-        @include media-breakpoint-down(md) {
-            width: 308px;
-        }
-        border-radius: 4px;
-        padding: 8px 16px;
     }
 }
 

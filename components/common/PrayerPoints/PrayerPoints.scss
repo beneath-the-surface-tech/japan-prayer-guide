@@ -9,21 +9,9 @@
     }
 }
 
-.prayerSubtitle {
-    font-family: $font-family-secondary;
-    font-weight: 700;
-    font-size: 20px;
-}
-
-.prayer-title {
-    font-family: $font-family-secondary;
-    font-weight: 700;
-    font-size: 24px;
-}
-
 #topic-prayer-featured {
     .card-body {
-        background-color: white;
+        background-color: design-color("white");
         @include media-breakpoint-up(xl) {
             max-width: 550px;
         }

@@ -637,7 +637,7 @@ lint check on `main` at launch, and the matching check once it is reliable.
 | `components/common/DownloadablesGrid/DownloadablesGrid.tsx` | Modify | Cards use `btn-resource`, including the disabled state |
 | `components/common/LinkFromJson.tsx` | Modify | Uses a link role |
 | `styles/home.scss` | Modify | Removes the text and button rules of `.home-order-section` |
-| `styles/booklet.scss` | Modify | Removes the font from `.choose-language` and `.menu-items`. Their size and colour stay, excepted under question 7 |
+| `styles/booklet.scss` | Modify | `.choose-language` and `.menu-items` keep their size and colour, excepted under question 7 |
 
 ### Files: pages (steps 8 to 13)
 

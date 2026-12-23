@@ -72,18 +72,18 @@ export default function PrayerPoints({ topicTrans, displayStyle }: prayerProps) 
                     {showTitle && (
                         <Card.Text
                             data-testid={"prayer-points-title"}
-                            className="px-2 pb-2 fs-2 border-bottom border-grey prayer-title"
+                            className="type-subsection-title px-2 pb-2 border-bottom border-grey"
                         >
                             <Trans t={topicTrans} i18nKey="title" />
                         </Card.Text>
                     )}
-                    <Card.Text className="fs-3 prayerSubtitle d-flex align-items-center gap-2 text-secondary-5">
+                    <Card.Text className="type-card-label d-flex align-items-center gap-2 text-secondary-5">
                         <Image alt="praying hands" src="/icons/prayer.png" style={{ height: "20px" }} />
                         <Trans t={t} i18nKey="prayerSummary.subtitle" />
                     </Card.Text>
 
                     <div
-                        className="bullet-points-wrapper"
+                        className="type-prose bullet-points-wrapper"
                         dangerouslySetInnerHTML={{ __html: prayerPoints }}
                         data-testid={"prayer-points-points"}
                     />
@@ -100,7 +100,7 @@ export default function PrayerPoints({ topicTrans, displayStyle }: prayerProps) 
                                 <Trans t={t} i18nKey="prayerSummary.readMore" />
                             </Button>
                             <Card.Text
-                                className="mt-3 w-100 mx-auto text-center text-decoration-underline text-secondary-5 fw-bold fs-4 feature-view-all"
+                                className="type-link-small text-secondary-5 text-center w-100 mt-3 mx-auto feature-view-all"
                                 style={{ cursor: "pointer" }}
                                 onClick={() => router.push("topics/all", "topics/all", { locale: i18n.language })}
                                 tabIndex={0}

@@ -23,13 +23,13 @@ exports[`Prayer Points Snapshot test 1`] = `
             data-testid="prayer-points-body"
           >
             <p
-              class="px-2 pb-2 fs-2 border-bottom border-grey prayer-title card-text"
+              class="type-subsection-title px-2 pb-2 border-bottom border-grey card-text"
               data-testid="prayer-points-title"
             >
               title
             </p>
             <p
-              class="fs-3 prayerSubtitle d-flex align-items-center gap-2 text-secondary-5 card-text"
+              class="type-card-label d-flex align-items-center gap-2 text-secondary-5 card-text"
             >
               <img
                 alt="praying hands"
@@ -40,7 +40,7 @@ exports[`Prayer Points Snapshot test 1`] = `
               prayerSummary.subtitle
             </p>
             <div
-              class="bullet-points-wrapper"
+              class="type-prose bullet-points-wrapper"
               data-testid="prayer-points-points"
             >
               A,B
@@ -52,7 +52,7 @@ exports[`Prayer Points Snapshot test 1`] = `
               prayerSummary.readMore
             </button>
             <p
-              class="mt-3 w-100 mx-auto text-center text-decoration-underline text-secondary-5 fw-bold fs-4 feature-view-all card-text"
+              class="type-link-small text-secondary-5 text-center w-100 mt-3 mx-auto feature-view-all card-text"
               style="cursor: pointer;"
               tabindex="0"
             >
@@ -82,13 +82,13 @@ exports[`Prayer Points Snapshot test 1`] = `
           data-testid="prayer-points-body"
         >
           <p
-            class="px-2 pb-2 fs-2 border-bottom border-grey prayer-title card-text"
+            class="type-subsection-title px-2 pb-2 border-bottom border-grey card-text"
             data-testid="prayer-points-title"
           >
             title
           </p>
           <p
-            class="fs-3 prayerSubtitle d-flex align-items-center gap-2 text-secondary-5 card-text"
+            class="type-card-label d-flex align-items-center gap-2 text-secondary-5 card-text"
           >
             <img
               alt="praying hands"
@@ -99,7 +99,7 @@ exports[`Prayer Points Snapshot test 1`] = `
             prayerSummary.subtitle
           </p>
           <div
-            class="bullet-points-wrapper"
+            class="type-prose bullet-points-wrapper"
             data-testid="prayer-points-points"
           >
             A,B
@@ -111,7 +111,7 @@ exports[`Prayer Points Snapshot test 1`] = `
             prayerSummary.readMore
           </button>
           <p
-            class="mt-3 w-100 mx-auto text-center text-decoration-underline text-secondary-5 fw-bold fs-4 feature-view-all card-text"
+            class="type-link-small text-secondary-5 text-center w-100 mt-3 mx-auto feature-view-all card-text"
             style="cursor: pointer;"
             tabindex="0"
           >
