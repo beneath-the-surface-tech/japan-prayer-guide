@@ -2,8 +2,7 @@
 // Names follow the sheet: "header-5" is Header 5, "body-bold-3" is Body (Paragraph) Bold 3.
 // Pages do not use these directly. They use the roles in type-roles.scss.
 
-// PROVISIONAL: the sheet gives line heights for quotes only. These are the site's current
-// values, until Sarah answers question 5 in docs/designs/design-system-consolidation.md.
+// The sheet gives line heights for quotes. The design team chose these for everything else.
 $heading-line-height: 1.2;
 $body-line-height: 1.5;
 

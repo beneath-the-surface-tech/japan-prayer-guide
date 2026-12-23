@@ -1,9 +1,9 @@
 {
     "about": "What each text role should look like, copied by hand from the design sheet. Do not copy these from styles/tokens: this file is what catches a mistake there. Changing a value changes the official design, so ask first.",
-    "provisional": "startsAt and lineHeight are the site's values from before the refactor, until Sarah answers questions 1 and 5 in docs/designs/design-system-consolidation.md.",
+    "notInTheSheet": "lineHeight: 1.2 for headings and 1.5 for body text, confirmed by the design team on 23 December 2026.",
     "startsAt": {
-        "tablet": 768,
-        "desktop": 1280
+        "tablet": 431,
+        "desktop": 769
     },
     "lineHeight": {
         "Aleo": 1.2,
@@ -227,5 +227,9 @@
             },
             "underline": true
         }
+    },
+    "linkHover": {
+        "secondary-5": "primary-blue",
+        "white": "grey-3"
     }
 }

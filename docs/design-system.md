@@ -64,16 +64,14 @@ In a stylesheet, use `design-color("grey-2")`. In TypeScript, use
 | In the sheet | Use |
 |---|---|
 | Primary Medium | `<Button>` or `<Link className="btn btn-primary">` |
-| Secondary Medium | `<Button variant="secondary">` or `btn btn-secondary` |
+| Secondary (Navy) Medium | `<Button variant="secondary">` or `btn btn-secondary` |
+| Secondary (White) Medium | `<Button variant="secondary-white">` or `btn btn-secondary-white`, on dark backgrounds |
 | Resource Large, Medium and Small | `btn btn-resource`, which picks the size for the screen |
-| Tertiary | A text link: `type-link`, `type-link-body` or `type-link-small` |
+| Tertiary | A text link: `type-link`, `type-link-body` or `type-link-small`, with `text-secondary-5` or `text-white`. The hover colour comes with it |
 
 Add classes for the space around a button or its width, but not for its colour,
 border, padding or text. The sheet's other sizes are not used on any page, so they
 are not built.
-
-`btn-secondary-on-dark` is not in the sheet. It keeps the white button at the end of
-the Home page readable until the design question about it is answered.
 
 ## Where things are
 
@@ -129,14 +127,27 @@ style is meant to change.
     Keep topic content to bold, italics, links, headings and lists.
 *   Whether a new section is well designed, only that it uses the official styles.
 
-## Still waiting for a design answer
+## Screen sizes
 
-These use the site's earlier values and are marked `PROVISIONAL` in the code. The
-questions are in the
-[specification](./designs/design-system-consolidation.md#open-questions).
+| | Text changes at | Page layout changes at |
+|---|---|---|
+| Phone to tablet | 431px | 768px |
+| Tablet to desktop | 769px | 1280px |
 
-*   The widths where text changes size: 768px and 1280px
-*   Line heights: 1.2 for headings and 1.5 for body text
-*   The white button on the dark band (Home)
-*   Capitals and wide spacing for Bible references
-*   Photo captions, and everything listed as not covered in `design-exceptions.json`
+The text widths come from the sheet. Layout still uses the site's earlier widths.
+
+## Decided, but not in the sheet
+
+*   Line heights are 1.2 for headings and 1.5 for body text.
+*   Bible references are always in capitals.
+*   Navigation, footer, timeline and the other parts named in `design-exceptions.json`
+    keep their own look.
+
+## Still open
+
+See the [specification](./designs/design-system-consolidation.md#open-questions).
+
+*   Photo captions keep their current look.
+*   Disabled Resource buttons use a Grayscale 1 background, not the sheet's Grayscale 4,
+    because the label could hardly be read.
+*   Spacing, cards and form fields are being worked out by the design team.

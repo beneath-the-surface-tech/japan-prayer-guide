@@ -1,7 +1,7 @@
 # Design System Consolidation
 
 *   **Author:** Tommy Jung
-*   **Status:** Proposed. Becomes Approved when questions 1, 2, 4 and 5 are answered
+*   **Status:** Approved. Questions 1 to 12 were answered on 2026-12-23
 *   **Date:** 2026-12-22
 
 --------------------------------------------------------------------------------
@@ -77,51 +77,13 @@ decision about how much formatting Retool content may carry.
 *   Redesigning pages, or changing layout, images or wording.
 *   Changing topic content in Retool, or how it is fetched.
 *   Replacing Bootstrap or Material UI.
-*   Restyling elements the sheet does not cover, unless Sarah's answers to
-    questions 6 to 8 bring them in.
+*   Restyling elements the sheet does not cover.
 *   Changing the live site in stages. Nothing reaches `main` before the review.
 
 ## Open Questions
 
-None of these are assumed in this document. Questions 1, 2, 4 and 5 block building
-the parts they name.
-
-**For Sarah: needed before building**
-
-1.  **Screen sizes.** The sheet's mobile size ends at 375px, but most current
-    phones are 390 to 430px wide and would get the tablet styles. Should mobile
-    run to 767px, as it does now? Should desktop styles start at 769px, as in the
-    sheet, or at 1280px, as they mostly do now? *Blocks all text styles.*
-2.  **"Learn more about the prayer initiative" button (Home).** The sheet's blue
-    text on the dark grey band has a contrast of 1.04 to 1, close to invisible.
-    Should the current white version become a named style? *Blocks that button.*
-3.  **Disabled buttons.** Small and Extra small Primary have the same colour for
-    text and background. Should the background be Grayscale 4, like Large and
-    Medium? Does the same apply to the Secondary border? *Blocks nothing in this
-    project, because the sheet uses neither size on any page.*
-4.  **"prayer initiative" in Japanese (row 133).** Does Header 4 / 5 / 7 mean
-    desktop / tablet / mobile? *Blocks that heading.*
-5.  **Line heights.** Only quote styles have them. What should headings and body
-    text use? Most of the site has 1.2 and 1.5 today. *Blocks header and body
-    styles.*
-
-**For Sarah: scope and confirmations**
-
-6.  **Spacing, cards and form fields.** Should these be standardised too, and if
-    so, who approves the values?
-7.  **Elements with no style in the sheet.** Navigation, footer, language
-    dropdown options, the timeline, the photo viewer, "Video coming soon!" and
-    the 404 page: assign styles, or leave as they are?
-8.  **Hover, focus and pressed states.** The sheet has hover for Primary and
-    Secondary only. What should text links and Resource buttons do, and can the
-    current focus ring stay?
-9.  **Bible references.** Keep the capitals and wide letter spacing?
-10. **Button text.** Is Grayscale 1 intended instead of the current pure white?
-11. **Quote Body Italic.** Is the sheet correct where it differs from the site?
-12. **Low-contrast greys.** Are Grayscale 6 placeholders (4.17 to 1) and
-    Grayscale 5 disabled Resource buttons (2.39 to 1) acceptable?
-
-**For the project**
+None of these are assumed in this document. The numbers are kept from earlier
+versions, because the code refers to them.
 
 13. **After launch, which one wins: the sheet or the code?** To be asked of Sarah.
     Either she edits the sheet and the code is updated to match, or the sheet is
@@ -129,10 +91,38 @@ the parts they name.
     that shows every text style, button and colour. Launch does not depend on the
     answer, and the style page can be added later.
 14. **Retool formatting.** Should topic content be limited to basic formatting
-    such as bold, italics and links?
+    such as bold, italics and links? Some references carry their own text colours.
 15. **Photo captions (for Sarah).** The sheet gives them the dark Text colour, but
     they appear on the photo viewer's black background, where that is nearly
-    invisible. Should they be White? *Blocks captions.*
+    invisible. Should they be White? *Captions keep their current look until then.*
+16. **Disabled Resource buttons (for Sarah).** The sheet now gives them a Grayscale 4
+    background. With Grayscale 5 text the contrast is 1.45 to 1, so the label is
+    close to invisible, and "Presentation slides" is disabled on every topic page.
+    The answer to question 12 was to keep them as they are. *They keep the
+    Grayscale 1 background until this is confirmed.*
+17. **Layout widths (for Sarah).** Text now changes at the sheet's widths, but page
+    layout and the infographics still change at 768px and 1280px. Between 769 and
+    1279px, which includes most tablets, visitors get desktop text in the tablet
+    layout. Should the layout and infographics move to the sheet's widths too?
+
+## Answered Questions
+
+Answered by the design team on 23 December 2026.
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Screen sizes | Mobile up to 430px, tablet 431 to 768px, desktop from 769px. The sheet was changed |
+| 2 | Button on the dark band | A white Secondary button was added to the sheet |
+| 3 | Disabled buttons | The background is Grayscale 4 at every size. The sheet had a typo |
+| 4 | "prayer initiative" in Japanese | Header 4 on desktop, 5 on tablet, 7 on mobile |
+| 5 | Line heights | 1.2 for headings and 1.5 for body text |
+| 6 | Spacing, cards and form fields | They will be standardised. The design team is working on the values |
+| 7 | Elements with no style in the sheet | They keep their current look |
+| 8 | Hover, focus and pressed states | Hover colours for text links were added to the sheet. The rest stays as it was |
+| 9 | Bible references | Always in capitals |
+| 10 | Button text | White. The sheet was changed |
+| 11 | Quote Body Italic | The sheet is correct |
+| 12 | Low-contrast greys | Both are acceptable for now |
 
 ## Critical User Journeys (CUJs)
 
@@ -200,7 +190,7 @@ A new folder, `styles/tokens/`, holds the only definitions of:
 *   **Text steps**: Header 1 to 8, Subheader 1 to 5, and the other rows of the
     Font styles tab, each with font, weight, size and line height.
 *   **Text screen sizes**: where mobile, tablet and desktop styles begin.
-    *Values depend on question 1.*
+    These are the sheet's widths: 431px and 769px.
 
 They are Sass maps, because Bootstrap needs the values when it is compiled. The
 same maps also produce CSS variables, so the few components that set colours in
@@ -253,7 +243,7 @@ These 20 roles cover every text style that Sheet1 assigns:
 *   **Tertiary buttons are links.** The sheet defines them only by link style and
     colour, so they use the link roles.
 *   **Japanese.** Roles keep the same sizes. Verses are not italic. "prayer
-    initiative" uses the page title role in Japanese, if question 4 is confirmed.
+    initiative" uses the page title role in Japanese.
 *   **Raw HTML from Retool** cannot carry our classes. A `type-prose` wrapper
     applies the body, minor title and link roles to the paragraphs, lists,
     headings and links inside it.
@@ -267,7 +257,8 @@ Bootstrap's button settings are given the sheet's values:
 | Sheet | In code | Notes |
 |---|---|---|
 | Primary Medium | `btn btn-primary` | Hover turns Primary Blue |
-| Secondary Medium | `btn btn-secondary` | Redefined as outlined. Bootstrap's own is solid |
+| Secondary (Navy) Medium | `btn btn-secondary` | Redefined as outlined. Bootstrap's own is solid |
+| Secondary (White) Medium | `btn btn-secondary-white` | For dark backgrounds |
 | Resource Large / Medium / Small | `btn btn-resource` | One class that changes with screen size, as Sheet1 uses it |
 
 *   Links that act as buttons use the same classes, including the order module.
@@ -548,25 +539,24 @@ Each row is one step on the `design-system` branch, which starts from `main`.
 | 3 | Lint check, with every current file on the exceptions list | None | 2 |
 | 4 | Matching check, and "before" screenshots of `main` | None | 2 |
 | 5 | Fonts and default text colour | Every page | 2 |
-| 6 | Buttons | Every page | 2; question 2 for one button |
+| 6 | Buttons | Every page | 2 |
 | 7 | Shared parts: order module, prayer points, resource cards, links | Several pages | 5, 6 |
 | 8 | Home | Home | 7 |
 | 9 | Topics | Topics | 7 |
 | 10 | Booklet | Booklet | 7 |
 | 11 | Resources | Resources | 7 |
-| 12 | About | About | 7; question 4 for its title |
+| 12 | About | About | 7 |
 | 13 | Topic page | All topic pages | 7 |
 | 14 | Documentation, AI instructions, "after" screenshots | None | 8 to 13 |
 | 15 | Merge the pull request into `main` | Live site | Sarah's approval |
 
-**Progress.** Steps 1 to 14 are built, using the provisional values below. Every
-row of Sheet1 that has a style is checked and matches, except the two waiting for
-questions 2 and 15. Step 15 waits for the answers and the visual review.
+**Progress.** Steps 1 to 14 are built, with the answers of 23 December applied.
+Every row of Sheet1 that has a style is checked and matches, except photo captions
+(question 15). Disabled Resource buttons differ on purpose (question 16). Step 15
+waits for the visual review.
 
-**While questions 1 and 5 are open**, steps 2 to 13 use today's values:
-text changes at 768px and 1280px, headings have a line height of 1.2 and body text
-1.5. They sit in one file, marked as provisional. The UX review cannot start until
-Sarah has answered and those values are final.
+**Next.** Spacing, cards and form fields follow once the design team has set the
+values. They need their own section in this document first.
 
 Steps 8 to 13 mostly touch separate files. Shared stylesheets are the exception,
 noted below.
@@ -578,9 +568,9 @@ noted below.
 | `styles/tokens/_colors.scss` | Create | The 19 sheet colours as one map. Replaces the values in `variables.scss` |
 | `styles/tokens/_fonts.scss` | Create | Heading and body fonts, English and Japanese |
 | `styles/tokens/_type-scale.scss` | Create | Every row of the Font styles tab: font, weight, italic, size, line height |
-| `styles/tokens/_type-screens.scss` | Create | Where tablet and desktop text begins. Holds the provisional values |
+| `styles/tokens/_type-screens.scss` | Create | Where tablet and desktop text begins |
 | `styles/tokens/_index.scss` | Create | Loads the four files. Outputs no CSS, so any stylesheet can load it |
-| `styles/type-roles.scss` | Create | The 20 roles, `type-prose` and the CSS variables, built from the definitions. Bible references keep their capitals and wide spacing until question 9 is answered |
+| `styles/type-roles.scss` | Create | The 20 roles, `type-prose` and the CSS variables, built from the definitions |
 | `styles/buttons.scss` | Create | Primary, Secondary and Resource values, set through Bootstrap's button settings |
 | `styles/variables.scss` | Modify | Takes colours and fonts from the tokens. Drops Proxima Nova and the paragraph sizes. Sets the default text colour. Bootstrap's layout sizes stay as they are. `$font-sizes` stays only while excepted files use it |
 | `styles/main.scss` | Modify | Loads the new files. Replaces the Japanese `!important` font rule. Removes `.subheading` once Resources has moved to roles (step 11) |
@@ -641,7 +631,7 @@ lint check on `main` at launch, and the matching check once it is reliable.
 | `components/common/DownloadablesGrid/DownloadablesGrid.tsx` | Modify | Cards use `btn-resource`, including the disabled state |
 | `components/common/LinkFromJson.tsx` | Modify | Uses a link role |
 | `styles/home.scss` | Modify | Removes the text and button rules of `.home-order-section` |
-| `styles/booklet.scss` | Modify | `.choose-language` and `.menu-items` keep their size and colour, excepted under question 7 |
+| `styles/booklet.scss` | Modify | `.choose-language` and `.menu-items` keep their size and colour, because the sheet does not cover them |
 
 ### Files: pages (steps 8 to 13)
 
@@ -658,7 +648,7 @@ In each stylesheet, text rules are deleted and layout rules stay.
 | 10 | `components/image-pagination/ImagePagination.tsx` | Colour code replaced with the shared colour |
 | 11 | `pages/resources.tsx`, `styles/resources.scss` | All text, both link styles and both buttons |
 | 11 | `components/resources/DownloadTypeFlexCol/DownloadTypeFlexCol.tsx`, `components/resources/TutorialFlexCol/TutorialFlexCol.tsx` | Subsection titles and paragraphs |
-| 12 | `pages/about.tsx`, `styles/about.scss` | All text. The title's Japanese role follows question 4. Verse italics move into the role |
+| 12 | `pages/about.tsx`, `styles/about.scss` | All text. The Japanese title has its own role. Verse italics move into the role |
 | 13 | `pages/topics/[topicPage].tsx`, `styles/topicPage.scss` | Title, quote, source, article, footnote, previous and next links |
 | 13 | `components/topic/CollapseBlock.tsx` | "Photo gallery" and "More facts" titles |
 | 13 | `components/topic/PrayerResponse/PrayerResponse.tsx`, `PrayerResponse.scss` | Titles, paragraphs, form text and Submit |
@@ -670,8 +660,8 @@ In each stylesheet, text rules are deleted and layout rules stay.
 
 ### Files: left as they are, on the exceptions list
 
-These have styles the sheet does not cover. They change only if Sarah's answer to
-question 7 brings them in:
+These have styles the sheet does not cover. The design team decided they keep their
+current look:
 
 *   `components/Footer.tsx`, `styles/footer.scss`
 *   `components/ToggleHeader.tsx`, `styles/navbar.scss`
@@ -718,7 +708,7 @@ question 7 brings them in:
 *   **By hand**: move through every button and form with the keyboard, and open one
     topic page on a real phone.
 *   **Before merging**: no page from steps 7 to 13 is left on the
-    exceptions list; questions 1, 2, 4 and 5 are answered; Sarah has approved the
+    exceptions list; Sarah has approved the
     preview; and every element on the matching list matches, or has an exception she approved in
     writing.
 

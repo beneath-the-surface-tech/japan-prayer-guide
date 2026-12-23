@@ -67,6 +67,7 @@
     }
 
     .home-invite-inner {
+        max-width: 100%;
         max-height: $carousel-image-height;
         aspect-ratio: $carousel-image-ratio + 0.3;
         @include media-breakpoint-down(xl) {

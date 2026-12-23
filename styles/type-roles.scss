@@ -172,11 +172,24 @@ $type-roles: (
     }
 }
 
-// PROVISIONAL: the sheet does not mention the capitals and wide spacing the site uses for
-// Bible references. Kept until Sarah answers question 9.
+// Bible references are always in capitals, with wide spacing. The design team confirmed this;
+// it is not in the sheet.
 .type-verse-source {
     text-transform: uppercase;
     letter-spacing: 1.8px;
+}
+
+// Links change colour on hover ("Tertiary" on the "Button styles" tab). Bootstrap's colour
+// classes use !important, so these have to as well.
+.type-link,
+.type-link-body,
+.type-link-small {
+    &.text-secondary-5:hover {
+        color: design-color("primary-blue") !important;
+    }
+    &.text-white:hover {
+        color: design-color("grey-3") !important;
+    }
 }
 
 // The hint inside an empty form field
@@ -205,5 +218,9 @@ $type-roles: (
     a {
         @include type-role("link-body");
         color: design-color("secondary-5");
+
+        &:hover {
+            color: design-color("primary-blue");
+        }
     }
 }

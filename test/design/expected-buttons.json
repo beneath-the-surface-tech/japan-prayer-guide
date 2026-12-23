@@ -1,18 +1,19 @@
 {
     "about": "What each button should look like, copied by hand from the \"Button styles\" tab of the design sheet. Changing a value changes the official design, so ask first.",
+    "differsFromTheSheet": "resource, disabled: the sheet says background grey-4. Kept at grey-1 until the design team answers question 16.",
     "buttons": {
         "primary": {
             "role": "label",
-            "colour": "grey-1",
+            "colour": "white",
             "background": "secondary-5",
             "padding": [8, 24],
             "corners": 4,
             "hover": {
-                "colour": "grey-1",
+                "colour": "white",
                 "background": "primary-blue"
             },
             "disabled": {
-                "colour": "grey-1",
+                "colour": "white",
                 "background": "grey-4"
             }
         },
@@ -23,12 +24,27 @@
             "padding": [8, 24],
             "corners": 4,
             "hover": {
-                "colour": "grey-1",
+                "colour": "white",
                 "background": "secondary-5"
             },
             "disabled": {
                 "colour": "secondary-5",
                 "border": "grey-4"
+            }
+        },
+        "secondary-white": {
+            "role": "label",
+            "colour": "white",
+            "border": "white",
+            "padding": [8, 24],
+            "corners": 4,
+            "hover": {
+                "colour": "white",
+                "background": "secondary-5"
+            },
+            "disabled": {
+                "colour": "grey-5",
+                "border": "grey-5"
             }
         },
         "resource": {

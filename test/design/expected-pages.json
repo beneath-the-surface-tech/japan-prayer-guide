@@ -130,8 +130,7 @@
                 },
                 {
                     "text": "home:learnMoreAbout",
-                    "button": "secondary",
-                    "question": 2
+                    "button": "secondary-white"
                 }
             ],
             "states": [

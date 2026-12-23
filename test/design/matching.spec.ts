@@ -147,8 +147,21 @@ for (const { name, path, items, states } of expectedPages.pages as {
                 await page.mouse.move(0, 0)
             }
 
+            for (const [colour, hoverColour] of Object.entries(expectedRoles.linkHover)) {
+                const link = page.locator(`main [class*="type-link"].text-${colour}:visible`).first()
+                if (!(await link.count())) continue
+                await link.hover()
+                const found = await link.evaluate((el) => getComputedStyle(el).color)
+                const wanted = (expectedRoles.colours as Record<string, string>)[hoverColour]
+                const rgb = `rgb(${[1, 3, 5].map((at) => parseInt(wanted.slice(at, at + 2), 16)).join(", ")})`
+                if (found !== rgb) report.add(`${colour} link is ${found} on hover, should be ${hoverColour}`, 1440)
+                await page.mouse.move(0, 0)
+            }
+
             for (const state of states || []) {
                 await open[state.open](page)
+                // Away from anything that changes on hover
+                await page.mouse.move(0, 0)
                 await check(page, state.items, language, [1440, 800, 375].reverse(), report, true)
                 await page.setViewportSize({ width: 1440, height: 900 })
             }

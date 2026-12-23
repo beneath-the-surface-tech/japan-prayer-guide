@@ -217,7 +217,7 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
                         <Trans t={t} i18nKey="learnBlurb" />
                     </div>
                     <Link href="/about" locale={i18n.language}>
-                        <Button variant="secondary-on-dark" className="mt-2 mb-4">
+                        <Button variant="secondary-white" className="mt-2 mb-4">
                             <Trans t={t} i18nKey="learnMoreAbout" />
                         </Button>
                     </Link>
