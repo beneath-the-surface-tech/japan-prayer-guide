@@ -100,6 +100,17 @@ Nb: We aim to match the following naming conventions:
 -   Page files under `pages`: kebab-case ('-' delineated, lower case)
 -   Components under `components`: PascalCase (every word capitalized, no spaces)
 
+## Styling
+
+Text, colours and buttons come from one shared design system. Pages choose a named style,
+such as `type-section-title`, instead of setting their own sizes and colours. See the
+[design system guide](docs/design-system.md).
+
+```bash
+npm run lint:design                     # finds styles set by hand
+npm run build && npm run check:design   # compares the pages with the design sheet
+```
+
 ## Testing
 
 This project is tested with [BrowserStack](https://www.browserstack.com/).

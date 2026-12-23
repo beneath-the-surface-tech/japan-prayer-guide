@@ -48,9 +48,9 @@ The full list is in
 
 1.  **The site matches the sheet.** Every element the sheet covers has the
     sheet's font, size, weight, colour and button style at every screen size, in
-    English and Japanese, including Sarah's comments. Measured by repeating the
-    108-element comparison and getting 108 matches, apart from exceptions Sarah
-    has approved in writing.
+    English and Japanese, including Sarah's comments. Measured by the
+    matching check, which covers every styled row of Sheet1, apart from exceptions
+    Sarah has approved in writing.
 2.  **Each style is defined once.** Colours, text styles, button styles and
     screen sizes each have one definition, under the same name as in the sheet.
     Changing a definition changes every place that uses it.
@@ -559,6 +559,10 @@ Each row is one step on the `design-system` branch, which starts from `main`.
 | 14 | Documentation, AI instructions, "after" screenshots | None | 8 to 13 |
 | 15 | Merge the pull request into `main` | Live site | Sarah's approval |
 
+**Progress.** Steps 1 to 14 are built, using the provisional values below. Every
+row of Sheet1 that has a style is checked and matches, except the two waiting for
+questions 2 and 15. Step 15 waits for the answers and the visual review.
+
 **While questions 1 and 5 are open**, steps 2 to 13 use today's values:
 text changes at 768px and 1280px, headings have a line height of 1.2 and body text
 1.5. They sit in one file, marked as provisional. The UX review cannot start until
@@ -580,7 +584,7 @@ noted below.
 | `styles/buttons.scss` | Create | Primary, Secondary and Resource values, set through Bootstrap's button settings |
 | `styles/variables.scss` | Modify | Takes colours and fonts from the tokens. Drops Proxima Nova and the paragraph sizes. Sets the default text colour. Bootstrap's layout sizes stay as they are. `$font-sizes` stays only while excepted files use it |
 | `styles/main.scss` | Modify | Loads the new files. Replaces the Japanese `!important` font rule. Removes `.subheading` once Resources has moved to roles (step 11) |
-| `pages/_document.js` | Modify | Requests only the weights the site uses, once every page has moved (step 14) |
+| `pages/_document.js` | Modify | Requests only the weights the site uses |
 
 ### Files: unused code (step 1)
 
@@ -676,8 +680,8 @@ question 7 brings them in:
 *   `components/topic/Timeline/Timeline.module.scss`, `Timeline.tsx` (era colours),
     `EraEvents.tsx`, `EventContent.tsx`, `StickyEraDescription.tsx`
 *   `components/GalleryComponents/LightBox/LightBox.tsx`,
-    `Carousel/Carousel.tsx`, `Carousel/carouselStyles.scss`,
-    `Mosaic/Mosaic.tsx`, `Mosaic/mosaicStyles.scss`, `SinglePhoto/SinglePhoto.tsx`
+    `Carousel/carouselStyles.scss`, `Mosaic/mosaicStyles.scss`. The line above the
+    photos in `Carousel.tsx`, `Mosaic.tsx` and `SinglePhoto.tsx` does use a role
 *   `components/icons/index.tsx` (icon colours)
 *   `app/not-found.js`, `pages/404.tsx`, `pages/not-found.tsx`
 *   `components/dev/ClearCacheButton.tsx` (developers only)
@@ -715,7 +719,7 @@ question 7 brings them in:
     topic page on a real phone.
 *   **Before merging**: no page from steps 7 to 13 is left on the
     exceptions list; questions 1, 2, 4 and 5 are answered; Sarah has approved the
-    preview; and all 108 elements match, or have an exception she approved in
+    preview; and every element on the matching list matches, or has an exception she approved in
     writing.
 
 --------------------------------------------------------------------------------

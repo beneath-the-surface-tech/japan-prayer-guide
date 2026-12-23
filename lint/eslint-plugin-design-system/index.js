@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-var-requires */
 // Lint rules that keep page code on the design system.
-// The guide is docs/designs/design-system-consolidation.md.
+// The guide is docs/design-system.md.
 const fs = require("fs")
 const path = require("path")
 

@@ -80,7 +80,7 @@ async function main() {
     const problems = compare(found, files, (file) => fs.existsSync(path.join(root, file)))
     if (problems.length) {
         console.error(problems.join("\n\n"))
-        console.error("\nThe text roles and colours are in styles/type-roles.scss and styles/tokens/.")
+        console.error("\nSee docs/design-system.md for the text roles, colours and buttons.")
         process.exitCode = 1
         return
     }
