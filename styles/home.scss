@@ -27,43 +27,23 @@
         max-width: 1128px;
     }
     h1 {
-        font-family: $font-family-secondary;
-        font-size: 60px;
         margin-top: -10px;
         margin-bottom: 30px;
         @include media-breakpoint-down(xl) {
-            font-size: 52px;
             margin-top: -9px;
             margin-bottom: 26px;
         }
         @include media-breakpoint-down(md) {
-            font-size: 40px;
             margin-top: -8px;
             margin-bottom: 22px;
-        }
-    }
-    h2 {
-        font-family: $font-family-secondary;
-        font-size: 34px;
-        @include media-breakpoint-down(xl) {
-            font-size: 32px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 24px;
         }
     }
 }
 
 .home-main-blurb {
     max-width: 1128px;
-    font-size: 28px;
-    font-family: $font-family-secondary;
     @include media-breakpoint-down(xl) {
-        font-size: 24px;
         max-width: 920px;
-    }
-    @include media-breakpoint-down(md) {
-        font-size: 18px;
     }
 }
 
@@ -146,34 +126,10 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
     @include media-breakpoint-down(lg) {
         background-size: auto
     }
-    h2 {
-        font-family: $font-family-secondary;
-        font-weight: 300;
-    }
-    h3 {
-        text-transform: uppercase;
-        letter-spacing: 1.8px;
-        font-size: 18px;
-        @include media-breakpoint-down(xl) {
-            font-size: 16px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 14px;
-        }
-    }
 }
 
 .home-call-to-action {
     max-width: 900px;
-    p {
-        font-size: $home-paragraph-text;
-        @include media-breakpoint-down(xl) {
-            font-size: $home-paragraph-text-tablet;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: $home-paragraph-text-mobile;
-        }
-    }
 }
 
 #featuredTopicSection {
@@ -231,9 +187,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
             height: 240px;
             width: 169px;
         }
-    }
-    a {
-        font-weight: 700;
     }
 }
 

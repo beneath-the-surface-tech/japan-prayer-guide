@@ -2,13 +2,8 @@
     "about": "What may still break the design system rules. files: how many times a file may break the lint rules (npm run lint:design). pages: pages not moved yet, so the matching check expects them to fail (npm run check:design). elements: text that needs no role. Lower a number or remove an entry as things improve. Adding an entry or raising a number changes what the site allows, so ask first.",
     "files": [
         {
-            "path": "pages/index.tsx",
-            "violations": 2,
-            "reason": "Moves to the design system in step 8"
-        },
-        {
             "path": "styles/home.scss",
-            "violations": 31,
+            "violations": 9,
             "reason": "Moves to the design system in step 8"
         },
         {
@@ -163,10 +158,6 @@
         }
     ],
     "pages": [
-        {
-            "path": "/",
-            "reason": "Moves to the design system in step 8"
-        },
         {
             "path": "/topics/all",
             "reason": "Moves to the design system in step 9"
