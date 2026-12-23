@@ -245,7 +245,7 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
                             >
                                 <div className="d-inline-flex">
                                     <Link
-                                        className="text-white text-center bg-secondary-5 border-secondary-5 btn btn-primary topic-btn"
+                                        className="btn btn-primary topic-btn"
                                         href={byTopicBtnUrl}
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -315,7 +315,7 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
                         <Trans>{bookletRedirectHeading}</Trans>
                     </h1>
                     <Link href="/booklet" locale={i18n.language}>
-                        <Button className="bg-secondary-5 border-secondary-5 px-3 fw-bold">
+                        <Button>
                             <Trans>{bookletRedirectBtnText}</Trans>
                         </Button>
                     </Link>
@@ -336,7 +336,7 @@ const PageNotReady: React.FC<{ t: TFunction }> = ({ t }) => {
                 <Trans t={t} i18nKey="message" />
             </div>
             <Link href={"/"}>
-                <Button className="text-secondary-5 border-secondary-5 bg-white">
+                <Button variant="secondary">
                     <Trans t={t} i18nKey="back" />
                 </Button>
             </Link>

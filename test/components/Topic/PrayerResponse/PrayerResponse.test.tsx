@@ -59,7 +59,7 @@ describe("Responding in Prayer", () => {
         expect(feedbackLabel?.getAttribute("placeholder")).toBe("response.feedbackTextPlaceholder")
         expect(feedbackEmail?.type).toBe("email")
 
-        expect(feedbackSubmit).toHaveClass("fw-bold", "px-3", "btn", "btn-outline-primary")
+        expect(feedbackSubmit).toHaveClass("btn", "btn-secondary")
         expect(feedbackSubmit?.textContent).toBe("response.feedbackSubmit")
     })
 })

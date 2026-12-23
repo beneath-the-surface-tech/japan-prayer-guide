@@ -215,7 +215,7 @@ exports[`Topic Downloadables Snapshot test 1`] = `
           target="_blank"
         >
           <button
-            class="align-self-center w-100 mt-4 px-3 text-white bg-secondary-5 border-secondary-5 fw-bold fs-4 border-0 btn btn-primary"
+            class="align-self-center w-100 mt-4 btn btn-primary"
             type="button"
           >
             downloads.downloadAllBtn
@@ -435,7 +435,7 @@ exports[`Topic Downloadables Snapshot test 1`] = `
         target="_blank"
       >
         <button
-          class="align-self-center w-100 mt-4 px-3 text-white bg-secondary-5 border-secondary-5 fw-bold fs-4 border-0 btn btn-primary"
+          class="align-self-center w-100 mt-4 btn btn-primary"
           type="button"
         >
           downloads.downloadAllBtn

@@ -23,17 +23,17 @@
         },
         {
             "path": "components/common/PrayerPoints/PrayerPoints.tsx",
-            "violations": 9,
+            "violations": 4,
             "reason": "Moves to the design system in step 7"
         },
         {
             "path": "pages/index.tsx",
-            "violations": 18,
+            "violations": 2,
             "reason": "Moves to the design system in step 8"
         },
         {
             "path": "styles/home.scss",
-            "violations": 40,
+            "violations": 39,
             "reason": "Moves to the design system in step 8"
         },
         {
@@ -57,19 +57,9 @@
             "reason": "Moves to the design system in step 10"
         },
         {
-            "path": "pages/booklet.tsx",
-            "violations": 2,
-            "reason": "Moves to the design system in step 10"
-        },
-        {
             "path": "styles/booklet.scss",
-            "violations": 36,
+            "violations": 35,
             "reason": "Moves to the design system in step 10"
-        },
-        {
-            "path": "pages/resources.tsx",
-            "violations": 10,
-            "reason": "Moves to the design system in step 11"
         },
         {
             "path": "styles/main.scss",
@@ -78,7 +68,7 @@
         },
         {
             "path": "styles/resources.scss",
-            "violations": 39,
+            "violations": 35,
             "reason": "Moves to the design system in step 11"
         },
         {
@@ -108,7 +98,7 @@
         },
         {
             "path": "components/topic/PrayerResponse/PrayerResponse.tsx",
-            "violations": 5,
+            "violations": 3,
             "reason": "Moves to the design system in step 13"
         },
         {
@@ -133,12 +123,12 @@
         },
         {
             "path": "components/topic/TopicDownloadables/TopicDownloadables.scss",
-            "violations": 5,
+            "violations": 3,
             "reason": "Moves to the design system in step 13"
         },
         {
             "path": "components/topic/TopicDownloadables/TopicDownloadables.tsx",
-            "violations": 8,
+            "violations": 1,
             "reason": "Moves to the design system in step 13"
         },
         {

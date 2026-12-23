@@ -70,7 +70,7 @@ const PrayerResponse = ({ topicTrans }: { topicTrans: TFunction }) => {
                                 <Form.Group className="mb-3">
                                     <Form.Control type="email" name="email" placeholder={emailPlaceholder} />
                                 </Form.Group>
-                                <Button variant="outline-primary" className="fw-bold px-3" type="submit">
+                                <Button variant="secondary" type="submit">
                                     <Trans t={common} i18nKey="response.feedbackSubmit" />
                                 </Button>
                             </Form>

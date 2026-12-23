@@ -83,7 +83,7 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
                                 <Trans t={t} i18nKey="heroHeading" />
                             </h1>
                             <Link href="/topics/all" locale={i18n.language}>
-                                <Button className="fw-bold text-white my-3 bg-secondary-5 border-secondary-5 hero-button">
+                                <Button className="my-3 hero-button">
                                     <Trans t={t} i18nKey="titleButton" />
                                 </Button>
                             </Link>
@@ -195,7 +195,7 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
           </Container> */}
 
                     <Link href="/resources" locale={i18n.language}>
-                        <Button className="fw-bold coming-soon-button fs-4 bg-secondary-5 text-white px-3 text-center border-secondary-5 mt-3 mb-3 w-100">
+                        <Button className="coming-soon-button mt-3 mb-3 w-100">
                             <Trans t={t} i18nKey="comingSoon" />
                         </Button>
                     </Link>
@@ -217,7 +217,7 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
                         <Trans t={t} i18nKey="learnBlurb" />
                     </div>
                     <Link href="/about" locale={i18n.language}>
-                        <Button className="fw-bold fs-4 text-nowrap border-white px-3 text-white text-center bg-grey-7 mt-2 mb-4">
+                        <Button variant="secondary-on-dark" className="mt-2 mb-4">
                             <Trans t={t} i18nKey="learnMoreAbout" />
                         </Button>
                     </Link>

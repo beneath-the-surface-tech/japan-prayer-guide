@@ -46,7 +46,7 @@ exports[`Prayer Points Snapshot test 1`] = `
               A,B
             </div>
             <button
-              class="feature-button fs-4 fw-bold bg-white text-secondary-5 text-center border-secondary-5 mt-3 mb-2 btn btn-primary"
+              class="feature-button mt-3 mb-2 btn btn-secondary"
               type="button"
             >
               prayerSummary.readMore
@@ -105,7 +105,7 @@ exports[`Prayer Points Snapshot test 1`] = `
             A,B
           </div>
           <button
-            class="feature-button fs-4 fw-bold bg-white text-secondary-5 text-center border-secondary-5 mt-3 mb-2 btn btn-primary"
+            class="feature-button mt-3 mb-2 btn btn-secondary"
             type="button"
           >
             prayerSummary.readMore

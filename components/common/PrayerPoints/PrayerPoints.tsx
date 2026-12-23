@@ -91,8 +91,8 @@ export default function PrayerPoints({ topicTrans, displayStyle }: prayerProps) 
                     {buttonPrompts && (
                         <>
                             <Button
-                                className="feature-button fs-4 fw-bold bg-white text-secondary-5 text-center border-secondary-5 mt-3 mb-2"
-                                variant="primary"
+                                className="feature-button mt-3 mb-2"
+                                variant="secondary"
                                 onClick={() =>
                                     router.push(featuredTopicUrl, featuredTopicUrl, { locale: i18n.language })
                                 }

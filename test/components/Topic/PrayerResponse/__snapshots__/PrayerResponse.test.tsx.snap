@@ -85,7 +85,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                     />
                   </div>
                   <button
-                    class="fw-bold px-3 btn btn-outline-primary"
+                    class="btn btn-secondary"
                     type="submit"
                   >
                     response.feedbackSubmit
@@ -179,7 +179,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                   />
                 </div>
                 <button
-                  class="fw-bold px-3 btn btn-outline-primary"
+                  class="btn btn-secondary"
                   type="submit"
                 >
                   response.feedbackSubmit

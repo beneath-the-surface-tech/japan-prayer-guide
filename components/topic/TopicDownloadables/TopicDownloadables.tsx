@@ -55,10 +55,7 @@ export default function TopicDownloadables({ topicTrans }: downloadProps) {
                 target="_blank"
                 rel="noopener noreferrer"
             >
-                <Button
-                    className="align-self-center w-100 mt-4 px-3 text-white bg-secondary-5 border-secondary-5 fw-bold fs-4 border-0"
-                    variant="primary"
-                >
+                <Button className="align-self-center w-100 mt-4" variant="primary">
                     <Trans t={t} i18nKey="downloads.downloadAllBtn" />
                 </Button>
             </Link>
