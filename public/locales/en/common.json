@@ -57,6 +57,8 @@
         "infographicsLabel": "Infographics",
         "photographyLabel": "Photography",
         "pdfLabel": "PDF files",
+        "topicInfographicsLabel": "Infographic",
+        "topicPdfLabel": "PDF file",
         "prayerPtsLabel": "Prayer points",
         "prayerVidLabel": "Prayer recording",
         "slidesLabel": "Presentation slides",

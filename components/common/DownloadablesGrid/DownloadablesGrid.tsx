@@ -12,6 +12,8 @@ interface downloadProps {
     photographyUrl?: string
     pdfUrl?: string
     slidesUrl?: string
+    infographicsLabel?: string
+    pdfLabel?: string
     rowCount?: number
     smRowCount?: number
     xlRowCount?: number
@@ -62,15 +64,17 @@ export default function DownloadablesGrid({
     photographyUrl = "",
     pdfUrl = "",
     slidesUrl = "",
+    infographicsLabel,
+    pdfLabel,
     rowCount = 1,
     smRowCount = 2,
     xlRowCount,
 }: downloadProps) {
     const { t } = useTranslation("common")
 
-    const infographicsLabel = t("downloads.infographicsLabel")
+    const resolvedInfographicsLabel = infographicsLabel ?? t("downloads.infographicsLabel")
     const photographyLabel = t("downloads.photographyLabel")
-    const pdfLabel = t("downloads.pdfLabel")
+    const resolvedPdfLabel = pdfLabel ?? t("downloads.pdfLabel")
     const slidesLabel = t("downloads.slidesLabel")
 
     return (
@@ -83,11 +87,11 @@ export default function DownloadablesGrid({
         >
             <ResourceCard
                 icon={<RiDonutChartFill />}
-                label={infographicsLabel}
+                label={resolvedInfographicsLabel}
                 link={infographicsUrl}
                 disabled={infographicsUrl === ""}
             />
-            <ResourceCard icon={<RiFile3Line />} label={pdfLabel} link={pdfUrl} disabled={pdfUrl === ""} />
+            <ResourceCard icon={<RiFile3Line />} label={resolvedPdfLabel} link={pdfUrl} disabled={pdfUrl === ""} />
             <ResourceCard
                 icon={<RiImageFill />}
                 label={photographyLabel}
