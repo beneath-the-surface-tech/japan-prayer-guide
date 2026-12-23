@@ -107,7 +107,10 @@ export const Mosaic = ({ images, blocks, uncropped, subTitle, alwaysDesktop = fa
 
     return (
         <>
-            <p className="gallerySubtitle" style={{ marginBottom: "-20px", marginLeft: "1px", marginTop: "8px" }}>
+            <p
+                className="type-body gallerySubtitle"
+                style={{ marginBottom: "-20px", marginLeft: "1px", marginTop: "8px" }}
+            >
                 {subTitle}
             </p>
             <div className="flex-column" style={{ display: "flex", alignItems: "center" }}>

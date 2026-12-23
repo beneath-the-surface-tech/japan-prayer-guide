@@ -17,12 +17,14 @@ exports[`Topic Downloadables Snapshot test 1`] = `
           class="mb-3 mb-md-0 container"
         >
           <h2
-            class="fw-bold text-primary mt-4 mb-3"
+            class="type-section-title text-primary-blue mt-4 mb-3"
             data-testid="topic-downloadables-title"
           >
             downloads.title
           </h2>
-          <p>
+          <p
+            class="type-body"
+          >
             downloads.description
           </p>
         </div>
@@ -197,12 +199,14 @@ exports[`Topic Downloadables Snapshot test 1`] = `
         class="mb-3 mb-md-0 container"
       >
         <h2
-          class="fw-bold text-primary mt-4 mb-3"
+          class="type-section-title text-primary-blue mt-4 mb-3"
           data-testid="topic-downloadables-title"
         >
           downloads.title
         </h2>
-        <p>
+        <p
+          class="type-body"
+        >
           downloads.description
         </p>
       </div>

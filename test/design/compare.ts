@@ -37,7 +37,8 @@ export function differences(item: Item, look: Look, language: string, width: num
     const height = role.lineHeights
         ? role.lineHeights[screen]
         : role.sizes[screen] * (lineHeight[roleName] ?? lineHeight[role.font])
-    check("line height", look.lineHeight, height)
+    // Browsers choose the line height of the hint in a one-line field themselves
+    if (!item.placeholder) check("line height", look.lineHeight, height)
 
     if (!button) {
         checkColour("colour", look.colour, item.colour!)

@@ -59,10 +59,10 @@ export default function RelatedContent({ topicTrans }: relatedProps) {
             className="d-flex flex-column my-3 my-md-4"
         >
             <Container className="d-flex flex-row gap-4 align-items-center">
-                <h1 data-testid={"related-content-title"} className="text-primary my-4 fs-1 fw-bold">
+                <h1 data-testid={"related-content-title"} className="type-section-title text-primary-blue my-4">
                     <Trans t={common} i18nKey="relatedTopics.heading" />
                 </h1>
-                <Link href={"/topics/all"} className="text-secondary" locale={i18n.language}>
+                <Link href={"/topics/all"} className="type-link text-secondary-5" locale={i18n.language}>
                     <Trans t={common} i18nKey="relatedTopics.viewAll" />
                 </Link>
             </Container>
@@ -94,7 +94,7 @@ export default function RelatedContent({ topicTrans }: relatedProps) {
                                 />
                             </Card.Body>
                             <Card.Body className="m-2 p-1">
-                                <p>
+                                <p className="type-body text-body mb-0">
                                     <Trans>{topic}</Trans>
                                 </p>
                             </Card.Body>

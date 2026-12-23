@@ -179,11 +179,18 @@ $type-roles: (
     letter-spacing: 1.8px;
 }
 
+// The hint inside an empty form field
+.type-field::placeholder {
+    color: design-color("grey-6");
+    opacity: 1;
+}
+
 // For HTML that comes from Retool, where we cannot add classes to each element.
 .type-prose {
     @include type-role("body");
 
-    p,
+    // An element that has its own role keeps it
+    p:not([class*="type-"]),
     li {
         @include type-role("body");
     }

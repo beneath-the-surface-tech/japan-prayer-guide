@@ -14,6 +14,8 @@ export interface Item {
     button?: string
     colour?: string
     italic?: "en"
+    // Only on pages in this language
+    language?: string
     question?: number
 }
 

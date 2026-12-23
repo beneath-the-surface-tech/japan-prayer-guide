@@ -45,7 +45,7 @@
         }
         object-fit: cover;
         object-position: 50% 50%;
-        background-color: rgba(0, 34, 102, 0.3);
+        background-color: rgba($primary, 0.3);
         background-size: cover;
         background-position: center;
         background-blend-mode: multiply;

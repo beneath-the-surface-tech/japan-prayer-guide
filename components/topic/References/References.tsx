@@ -21,12 +21,13 @@ export const ReferencesSection = ({ localeRef }: { localeRef: string }) => {
     const { t: topicCommon } = useTranslation("topic-pages")
 
     const linkLabel: string = topicCommon("references")
-    const references = topic("references")
+    // Notes in the references are paragraphs with nothing but italics. The design sheet makes them smaller.
+    const references = topic("references").replace(/<p>(\s*<em>[^<]*<\/em>\s*)<\/p>/g, '<p class="type-small">$1</p>')
 
     return (
         <div className="d-flex align-items-center gap-2 mt-4 mb-2">
             <Info />
-            <a className="fw-bold text-secondary-5 cursor-pointer" onClick={() => setOpen(true)}>
+            <a className="type-link text-secondary-5 cursor-pointer" onClick={() => setOpen(true)}>
                 {linkLabel}
             </a>
             <Modal
@@ -57,9 +58,11 @@ export const ReferencesSection = ({ localeRef }: { localeRef: string }) => {
                                     <Cross />
                                 </span>
                             </div>
-                            <div className="slideUp-title">{i18n.language === "ja" ? "参考資料" : "References"}</div>
+                            <div className="type-subsection-title text-primary-blue">
+                                {i18n.language === "ja" ? "参考資料" : "References"}
+                            </div>
                             <hr className="mt-3 mb-4" />
-                            <div className={"references-from-retool"}>
+                            <div className="type-prose references-from-retool">
                                 {references && <div dangerouslySetInnerHTML={{ __html: references }} />}
                             </div>
                         </div>

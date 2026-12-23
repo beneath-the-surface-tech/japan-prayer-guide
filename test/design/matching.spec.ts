@@ -16,7 +16,7 @@ widths.sort((a, b) => a - b)
 
 // DESIGN_CHECK_ALL=1 reports every mismatch, including on pages that have not moved yet
 const checkAll = !!process.env.DESIGN_CHECK_ALL
-const pending = new Set(exceptions.pages.map((page) => page.path))
+const pending = new Set((exceptions.pages as { path: string }[]).map((page) => page.path))
 const exempt = exceptions.elements.map((element) => element.selector)
 
 // Collects problems, and says each one once with the widths where it happens
@@ -42,7 +42,7 @@ async function openPage(page: Page, path: string) {
 
 async function check(page: Page, items: Item[], language: string, at: number[], report: Report, looseText: boolean) {
     // Items waiting for an answer from Sarah are not judged
-    const decided = items.filter((item) => !item.question)
+    const decided = items.filter((item) => !item.question && (!item.language || item.language === language))
     for (const width of at) {
         await page.setViewportSize({ width, height: 900 })
         await page.waitForTimeout(150)

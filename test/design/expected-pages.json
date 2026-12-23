@@ -810,9 +810,16 @@
                             "colour": "text"
                         },
                         {
-                            "selector": ".references-modal p",
+                            "selector": ".references-modal p:not(.type-small)",
                             "role": "body",
                             "colour": "text"
+                        },
+                        {
+                            "match": "^Listed in order of initial appearance",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en",
+                            "language": "en"
                         }
                     ]
                 }

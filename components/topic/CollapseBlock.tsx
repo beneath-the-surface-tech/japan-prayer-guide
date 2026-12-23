@@ -1,6 +1,5 @@
 import React, { ReactNode } from "react"
 import { Collapse, Container } from "react-bootstrap"
-import Button from "react-bootstrap/Button"
 import { RiArrowDownSLine, RiArrowUpSLine } from "react-icons/ri"
 
 interface feedbackProps {
@@ -33,15 +32,16 @@ const CollapseBlock = ({ title, children, startOpened = false, galleryType = "mo
     return (
         <Container>
             {!disableAccordion && <hr className="mb-4" />}
-            <Button
-                className={"collapse-label fs-2 fw-bold lh-sm ps-0 " + (disableAccordion && "pt-4")}
+            <button
+                type="button"
+                className={"collapse-label type-subsection-title text-primary-blue" + (disableAccordion ? " pt-4" : "")}
                 onClick={clickHandler}
                 aria-controls="collapse-block"
                 aria-expanded={openCollapse}
                 style={{ cursor: disableAccordion ? "default" : "pointer" }}
             >
                 {title} {renderChevron()}
-            </Button>
+            </button>
             <Collapse in={openCollapse}>
                 <Container className="p-0" id="collapse-block">
                     {children}

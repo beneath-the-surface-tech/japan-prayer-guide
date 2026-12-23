@@ -1,9 +1,5 @@
 .gallerySubtitle {
     margin-left: -10px;
-    font-size: 20px;
-    @include media-breakpoint-down(med) {
-        font-size: 18px;
-    }
 }
 
 .gallerySpreadImage {
@@ -50,7 +46,7 @@
     box-sizing: border-box;
     z-index: 10;
     width: 100%;
-    background-color: white;
+    background-color: design-color("white");
     height: 56px;
     box-shadow: 4px 4px 8px 2px rgba(0, 0, 0, 0.25);
 }
@@ -80,10 +76,6 @@
 }
 
 .gallery-title {
-    font-size: 18px;
-    font-family: $font-family-secondary;
-    color: #002266;
-    font-weight: 700;
     display: flex;
     align-items: center;
     gap: 16px;
@@ -95,14 +87,8 @@
 
 .gallery-divider {
     height: 20px;
-    border: 1px solid #002266;
+    border: 1px solid design-color("primary-blue");
     width: 0px;
-}
-
-.gallery-number {
-    color: black;
-    font-size: 14px;
-    font-weight: 400;
 }
 
 .image-pagination-button {
@@ -152,7 +138,7 @@
     top: 0;
     left: 0;
     opacity: 0;
-    background-color: black;
+    background-color: design-color("black");
     height: calc(100% - 20px);
     width: calc(100% - 20px);
     transition: all 0.3s ease;
@@ -178,7 +164,7 @@
     top: 0;
     left: 0;
     opacity: 0.7;
-    background-color: black;
+    background-color: design-color("black");
     height: calc(100% - 20px);
     width: calc(100% - 20px);
     transition: all 0.3s ease;
@@ -193,27 +179,16 @@
         width: calc(100% - 6px);
         margin: 0;
     }
-    .galleryMoreNumber {
-        color: white;
-        font-family: $font-family-secondary;
-        font-size: 40px;
-        @include media-breakpoint-down(xl) {
-            font-size: 52px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 32px;
-        }
-    }
 }
 
 .lightbox {
     height: 100vh;
-    background: #000;
+    background: design-color("black");
     width: 100%;
     box-sizing: content-box;
 
     svg {
-        color: #ffffff;
+        color: design-color("white");
     }
 
     .lightbox-container {
@@ -227,7 +202,7 @@
         height: 30px;
         display: flex;
         justify-content: space-between;
-        color: #ffffff;
+        color: design-color("white");
     }
 
     .headRight {
@@ -258,7 +233,7 @@
         display: flex;
         justify-content: space-between;
         flex-direction: column;
-        color: #ffffff;
+        color: design-color("white");
         position: relative;
         height: calc(100% - 80px);
         gap: 16px;
@@ -292,7 +267,7 @@
     .imgTall {
         width: auto;
         @include media-breakpoint-down(sm) {
-            height: calc(100% - 120px)!important;
+            height: calc(100% - 120px) !important;
         }
     }
 
@@ -301,15 +276,15 @@
         min-width: 700px;
         @include media-breakpoint-down(lg) {
             width: 100%;
-            min-width: 0px!important;
+            min-width: 0px !important;
         }
     }
 
     .imgTall.low-res {
         min-width: 300px;
         @include media-breakpoint-down(sm) {
-            height: calc(100% - 120px)!important;
-            min-width: 0px!important;
+            height: calc(100% - 120px) !important;
+            min-width: 0px !important;
         }
     }
 
@@ -333,10 +308,10 @@
         }
 
         span {
-            color: white!important;
+            color: design-color("white") !important;
         }
         em {
-            color: white!important;
+            color: design-color("white") !important;
         }
     }
 
@@ -354,7 +329,7 @@
         transition: all 0.2s ease;
         height: 30px;
         width: 30px;
-        background-color: white;
+        background-color: design-color("white");
         opacity: 0.6;
     }
 

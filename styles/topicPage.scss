@@ -41,13 +41,7 @@
 }
 
 .hero-title {
-    font-family: $font-family-secondary;
-    font-size: 52px;
-    @include media-breakpoint-down(md) {
-        font-size: 40px;
-    }
     @include media-breakpoint-down(sm) {
-        font-size: 32px;
         max-width: 343px;
     }
 }
@@ -82,21 +76,6 @@
     }
 }
 
-.quote {
-    font-family: $font-family-secondary;
-    font-size: 28px;
-    @include media-breakpoint-down(md) {
-        font-size: 24px;
-    }
-}
-
-.main-content {
-    font-size: 1.125rem;
-    p {
-        font-size: 1.125rem;
-    }
-}
-
 .prev-next-buttons {
     @include media-breakpoint-up(xl) {
         max-width: 1176px;
@@ -108,10 +87,10 @@
 // -------------------------
 
 button.collapse-label {
-    font-family: $font-family-secondary;
-    background-color: transparent !important;
-    color: $primary !important;
-    border-color: white !important;
+    padding: 6px 0;
+    border: 0;
+    background: none;
+    text-align: left;
 }
 
 hr {

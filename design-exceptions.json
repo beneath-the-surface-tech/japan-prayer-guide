@@ -2,74 +2,19 @@
     "about": "What may still break the design system rules. files: how many times a file may break the lint rules (npm run lint:design). pages: pages not moved yet, so the matching check expects them to fail (npm run check:design). elements: text that needs no role. Lower a number or remove an entry as things improve. Adding an entry or raising a number changes what the site allows, so ask first.",
     "files": [
         {
-            "path": "styles/home.scss",
-            "violations": 1,
-            "reason": "Moves to the design system in step 8"
-        },
-        {
             "path": "styles/booklet.scss",
-            "violations": 7,
-            "reason": "Moves to the design system in step 10"
+            "violations": 6,
+            "reason": "Not covered by the design sheet (question 7): language dropdown"
         },
         {
             "path": "components/GalleryComponents/Gallery/galleryStyles.scss",
-            "violations": 28,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/CollapseBlock.tsx",
-            "violations": 5,
-            "reason": "Moves to the design system in step 13"
+            "violations": 3,
+            "reason": "Photo captions, until Sarah answers question 15"
         },
         {
             "path": "components/topic/PrayerResponse/PrayerResponse.scss",
-            "violations": 15,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/PrayerResponse/PrayerResponse.tsx",
-            "violations": 3,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/References/References.scss",
-            "violations": 17,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/References/References.tsx",
-            "violations": 1,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/RelatedContent/RelatedContent.tsx",
             "violations": 2,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/RelatedContent/RelatedContentStyles.scss",
-            "violations": 5,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/TopicDownloadables/TopicDownloadables.scss",
-            "violations": 2,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "components/topic/TopicDownloadables/TopicDownloadables.tsx",
-            "violations": 1,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "pages/topics/[topicPage].tsx",
-            "violations": 4,
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "styles/topicPage.scss",
-            "violations": 11,
-            "reason": "Moves to the design system in step 13"
+            "reason": "Not covered by the design sheet (question 7): \"Video coming soon!\""
         },
         {
             "path": "components/Footer.tsx",
@@ -117,16 +62,7 @@
             "reason": "Not covered by the design sheet (question 7): navigation"
         }
     ],
-    "pages": [
-        {
-            "path": "/topics/harmony",
-            "reason": "Moves to the design system in step 13"
-        },
-        {
-            "path": "/topics/prayer-for-spiritual-breakthrough",
-            "reason": "Moves to the design system in step 13"
-        }
-    ],
+    "pages": [],
     "elements": [
         {
             "selector": "nav.navbar",

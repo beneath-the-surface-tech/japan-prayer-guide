@@ -53,7 +53,7 @@ describe("Responding in Prayer", () => {
         const feedbackSubmit = feedbackSection.querySelector('button[type="submit"]')
 
         expect(responseTitle?.textContent).toBe("response.title")
-        expect(responseTitle).toHaveClass("fw-bold", "text-primary")
+        expect(responseTitle).toHaveClass("type-section-title", "text-primary-blue")
 
         expect(feedbackTitle?.textContent).toBe("response.recordingLabel")
         expect(feedbackLabel?.getAttribute("placeholder")).toBe("response.feedbackTextPlaceholder")

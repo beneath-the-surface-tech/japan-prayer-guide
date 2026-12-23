@@ -236,7 +236,7 @@
 
 .slick-next::before,
 .slick-prev::before {
-    color: black !important;
+    color: design-color("black") !important;
 }
 
 @include media-breakpoint-down(sm) {

@@ -16,17 +16,17 @@ const PrayerResponse = ({ topicTrans }: { topicTrans: TFunction }) => {
     return (
         <Container fluid id="prayer-response" data-testid="prayer-response" className="pb-5">
             <Container>
-                <h2 className="fw-bold text-primary">
+                <h2 className="type-section-title text-primary-blue">
                     <Trans t={common} i18nKey="response.title" />
                 </h2>
-                <p className="mt-3">
+                <p className="type-body mt-3">
                     <Trans t={common} i18nKey="response.blurb0" />
                 </p>
-                <p>
+                <p className="type-body">
                     <Trans t={common} i18nKey="response.blurb1" />
                 </p>
 
-                <h3 className="mb-3 fw-bold">
+                <h3 className="type-subsection-title mb-3">
                     <Trans t={common} i18nKey="response.recordingLabel" />
                 </h3>
                 <div className="video-embed" style={!couldLoadVideo ? { paddingBottom: "0px", height: "350px" } : {}}>
@@ -55,20 +55,26 @@ const PrayerResponse = ({ topicTrans }: { topicTrans: TFunction }) => {
                     </Col>
                     <Col lg={6} md={12}>
                         <Container data-testid="feedback" fluid className="px-0 pt-0">
-                            <p className="reflections-submission-heading fw-bold mt-0">
+                            <p className="type-subsection-title mt-0">
                                 <Trans t={common} i18nKey="response.feedbackLabel" />
                             </p>
                             <Form action="https://formbold.com/s/67Gj1" method="POST" className="mt-3">
                                 <Form.Group className="mb-2">
                                     <Form.Control
                                         as="textarea"
+                                        className="type-field"
                                         name="message"
                                         placeholder={textPlaceholder}
                                         style={{ height: "100px" }}
                                     />
                                 </Form.Group>
                                 <Form.Group className="mb-3">
-                                    <Form.Control type="email" name="email" placeholder={emailPlaceholder} />
+                                    <Form.Control
+                                        type="email"
+                                        name="email"
+                                        className="type-field"
+                                        placeholder={emailPlaceholder}
+                                    />
                                 </Form.Group>
                                 <Button variant="secondary" type="submit">
                                     <Trans t={common} i18nKey="response.feedbackSubmit" />
