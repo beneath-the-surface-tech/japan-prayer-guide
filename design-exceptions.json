@@ -1,0 +1,200 @@
+{
+    "about": "Files that may still break the design system rules, and how many times. Checked by: npm run lint:design. Lower a number or remove an entry as a file improves. Adding an entry or raising a number changes what the site allows, so ask first.",
+    "files": [
+        {
+            "path": "components/common/DownloadablesGrid/DownloadablesGrid.tsx",
+            "violations": 1,
+            "reason": "Moves to the design system in step 7"
+        },
+        {
+            "path": "components/common/LinkFromJson.tsx",
+            "violations": 1,
+            "reason": "Moves to the design system in step 7"
+        },
+        {
+            "path": "components/common/OrderBook.tsx",
+            "violations": 29,
+            "reason": "Moves to the design system in step 7"
+        },
+        {
+            "path": "components/common/PrayerPoints/PrayerPoints.scss",
+            "violations": 7,
+            "reason": "Moves to the design system in step 7"
+        },
+        {
+            "path": "components/common/PrayerPoints/PrayerPoints.tsx",
+            "violations": 9,
+            "reason": "Moves to the design system in step 7"
+        },
+        {
+            "path": "pages/index.tsx",
+            "violations": 18,
+            "reason": "Moves to the design system in step 8"
+        },
+        {
+            "path": "styles/home.scss",
+            "violations": 40,
+            "reason": "Moves to the design system in step 8"
+        },
+        {
+            "path": "components/topic/StickyNav/StickyNav.scss",
+            "violations": 2,
+            "reason": "Moves to the design system in step 9"
+        },
+        {
+            "path": "components/topic/StickyNav/StickyNav.tsx",
+            "violations": 2,
+            "reason": "Moves to the design system in step 9"
+        },
+        {
+            "path": "styles/topicNav.scss",
+            "violations": 14,
+            "reason": "Moves to the design system in step 9"
+        },
+        {
+            "path": "components/image-pagination/ImagePagination.tsx",
+            "violations": 2,
+            "reason": "Moves to the design system in step 10"
+        },
+        {
+            "path": "pages/booklet.tsx",
+            "violations": 2,
+            "reason": "Moves to the design system in step 10"
+        },
+        {
+            "path": "styles/booklet.scss",
+            "violations": 36,
+            "reason": "Moves to the design system in step 10"
+        },
+        {
+            "path": "pages/resources.tsx",
+            "violations": 10,
+            "reason": "Moves to the design system in step 11"
+        },
+        {
+            "path": "styles/main.scss",
+            "violations": 6,
+            "reason": "Moves to the design system in step 11"
+        },
+        {
+            "path": "styles/resources.scss",
+            "violations": 39,
+            "reason": "Moves to the design system in step 11"
+        },
+        {
+            "path": "pages/about.tsx",
+            "violations": 2,
+            "reason": "Moves to the design system in step 12"
+        },
+        {
+            "path": "styles/about.scss",
+            "violations": 22,
+            "reason": "Moves to the design system in step 12"
+        },
+        {
+            "path": "components/GalleryComponents/Gallery/galleryStyles.scss",
+            "violations": 28,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/CollapseBlock.tsx",
+            "violations": 5,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/PrayerResponse/PrayerResponse.scss",
+            "violations": 15,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/PrayerResponse/PrayerResponse.tsx",
+            "violations": 5,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/References/References.scss",
+            "violations": 17,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/References/References.tsx",
+            "violations": 1,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/RelatedContent/RelatedContent.tsx",
+            "violations": 2,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/RelatedContent/RelatedContentStyles.scss",
+            "violations": 5,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/TopicDownloadables/TopicDownloadables.scss",
+            "violations": 5,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/topic/TopicDownloadables/TopicDownloadables.tsx",
+            "violations": 8,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "pages/topics/[topicPage].tsx",
+            "violations": 4,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "styles/topicPage.scss",
+            "violations": 13,
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "components/Footer.tsx",
+            "violations": 18,
+            "reason": "Not covered by the design sheet (question 7): footer"
+        },
+        {
+            "path": "components/GalleryComponents/Carousel/carouselStyles.scss",
+            "violations": 3,
+            "reason": "Not covered by the design sheet (question 7): photo viewer"
+        },
+        {
+            "path": "components/GalleryComponents/Mosaic/mosaicStyles.scss",
+            "violations": 3,
+            "reason": "Not covered by the design sheet (question 7): photo viewer"
+        },
+        {
+            "path": "components/icons/index.tsx",
+            "violations": 13,
+            "reason": "Not covered by the design sheet (question 7): icon colours"
+        },
+        {
+            "path": "components/topic/Timeline/EraEvents.tsx",
+            "violations": 3,
+            "reason": "Not covered by the design sheet (question 7): timeline"
+        },
+        {
+            "path": "components/topic/Timeline/Timeline.module.scss",
+            "violations": 31,
+            "reason": "Not covered by the design sheet (question 7): timeline"
+        },
+        {
+            "path": "components/topic/Timeline/Timeline.tsx",
+            "violations": 10,
+            "reason": "Not covered by the design sheet (question 7): timeline"
+        },
+        {
+            "path": "styles/footer.scss",
+            "violations": 7,
+            "reason": "Not covered by the design sheet (question 7): footer"
+        },
+        {
+            "path": "styles/navbar.scss",
+            "violations": 14,
+            "reason": "Not covered by the design sheet (question 7): navigation"
+        }
+    ]
+}

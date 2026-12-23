@@ -6,6 +6,26 @@
         "eslint:recommended",
         "plugin:@typescript-eslint/recommended"
     ],
-    "plugins": ["prettier"],
-    "rules": { "@typescript-eslint/no-unused-vars": ["error"], "@typescript-eslint/no-explicit-any": "off" }
+    "plugins": ["prettier", "design-system"],
+    "rules": {
+        "@typescript-eslint/no-unused-vars": ["error"],
+        "@typescript-eslint/no-explicit-any": "off",
+        "design-system/no-hard-coded-colours": "error",
+        "design-system/no-inline-text-styles": "error",
+        "design-system/no-size-classes": "error",
+        "design-system/known-text-role": "error",
+        "design-system/no-button-overrides": "error"
+    },
+    "overrides": [
+        {
+            "files": ["lint/**", "test/lint/**", "stylelint.config.js"],
+            "rules": {
+                "design-system/no-hard-coded-colours": "off",
+                "design-system/no-inline-text-styles": "off",
+                "design-system/no-size-classes": "off",
+                "design-system/known-text-role": "off",
+                "design-system/no-button-overrides": "off"
+            }
+        }
+    ]
 }

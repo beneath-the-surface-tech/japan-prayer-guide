@@ -280,6 +280,7 @@ Runs on every pull request in about a minute. It fails on:
 *   colour codes, fonts, font sizes, weights and line heights outside
     `styles/tokens/`, in stylesheets or in `style` attributes;
 *   Bootstrap's size and weight classes (`fs-4`, `fw-bold`, `display-1`);
+*   letter spacing set by hand;
 *   a `type-` class that does not exist;
 *   colour, font or padding classes on a button.
 
@@ -287,9 +288,14 @@ Bold and italic words inside a sentence stay allowed, since Sarah's comments ask
 for them.
 
 **Exceptions.** Elements the sheet does not cover, such as the navigation, footer
-and timeline, are listed by file in one exceptions list with a reason. During the
-refactor, pages not yet moved are on it too, and each page's step removes it.
-At launch only the uncovered elements remain.
+and timeline, are in one list, `design-exceptions.json`, with a reason for each
+file and the number of times it may break the rules. A listed file that gets worse
+fails, so an exception does not allow new one-off styles. A file that no longer
+needs its entry also fails until the entry is removed, so the list cannot go
+stale. During the refactor, files not yet moved are on the list too, and each step
+removes its own. At launch only the uncovered elements remain.
+
+"Ignore this rule" comments in the code do not switch the check off.
 
 **A limit.** The check reads code as written. A class name assembled while the
 page runs can escape it. The matching check sees the result in the browser.
@@ -582,8 +588,9 @@ stay.
 
 | File | Action | What and why |
 |---|---|---|
-| `package.json`, `package-lock.json` | Modify | Adds Playwright and `postcss-scss` (lets the lint tool read Sass) for development, and the commands `lint:styles`, `check:design` and `screenshots` |
+| `package.json`, `package-lock.json` | Modify | Adds Playwright and `postcss-scss` (lets the lint tool read Sass) for development, and the commands `lint:design`, `check:design` and `screenshots` |
 | `stylelint.config.js` | Create | Blocks hard-coded colours, fonts, sizes, weights and line heights outside `styles/tokens/`, `type-roles.scss` and `buttons.scss` |
+| `lint/check-design.js` | Create | Runs both lint tools on every file and compares the result with the exceptions list. This is `npm run lint:design` |
 | `lint/eslint-plugin-design-system/package.json`, `index.js` | Create | Rules for page code: no inline text styles or colour codes, no `fs-`/`fw-`/`display-` classes, no unknown `type-` class, no styling classes on buttons |
 | `test/lint/designSystemRules.test.ts` | Create | Shows that each rule catches a bad example and allows a good one |
 | `.eslintrc.json` | Modify | Turns the new rules on. The Vercel build already runs this lint, so a violation also stops the preview |
@@ -594,6 +601,7 @@ stay.
 | `test/design/expected-pages.json` | Create | For each Sheet1 row: page, how to find the element, role and colour |
 | `test/design/matching.spec.ts` | Create | The three checks from section 5 of the plan |
 | `test/design/screenshots.spec.ts` | Create | Takes full-page images for the UX review |
+| `jest.setup.js` | Modify | Lets the lint rule tests run without a browser window |
 | `jest.config.ts` | Modify | Tells the existing test tool to skip `test/design/`, which it cannot run |
 | `.gitignore` | Modify | Ignores Playwright reports and screenshots |
 | `.github/workflows/design-checks.yaml` | Create | Three jobs: lint, matching, and the warning comment on official style changes. Finds the pull request's preview address through GitHub, waits for it, and reports a pass when only wording changed |
