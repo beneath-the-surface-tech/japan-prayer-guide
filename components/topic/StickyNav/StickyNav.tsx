@@ -93,10 +93,10 @@ export const StickyNav = ({ tabs }: StickyNavProps) => {
                             <a
                                 key={tab.refId}
                                 className={
-                                    "px-3 my-0 text-decoration-none fw-normal w-100" +
+                                    "px-3 my-0 text-decoration-none w-100" +
                                     (selected === tab.refId
-                                        ? " border-bottom border-secondary-5 border-3 text-secondary-5 fw-bold"
-                                        : "")
+                                        ? " type-body-strong border-bottom border-secondary-5 border-3 text-secondary-5"
+                                        : " type-body text-body")
                                 }
                                 onClick={() => scrollToCustomPosition(tab.refId)}
                                 data-testid={"topic-nav-link" + idx}

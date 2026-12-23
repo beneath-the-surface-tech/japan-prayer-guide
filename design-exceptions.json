@@ -7,21 +7,6 @@
             "reason": "Moves to the design system in step 8"
         },
         {
-            "path": "components/topic/StickyNav/StickyNav.scss",
-            "violations": 2,
-            "reason": "Moves to the design system in step 9"
-        },
-        {
-            "path": "components/topic/StickyNav/StickyNav.tsx",
-            "violations": 2,
-            "reason": "Moves to the design system in step 9"
-        },
-        {
-            "path": "styles/topicNav.scss",
-            "violations": 14,
-            "reason": "Moves to the design system in step 9"
-        },
-        {
             "path": "components/image-pagination/ImagePagination.tsx",
             "violations": 2,
             "reason": "Moves to the design system in step 10"
@@ -158,10 +143,6 @@
         }
     ],
     "pages": [
-        {
-            "path": "/topics/all",
-            "reason": "Moves to the design system in step 9"
-        },
         {
             "path": "/booklet",
             "reason": "Moves to the design system in step 10"

@@ -63,14 +63,14 @@ export default function Overview() {
                         isMainImage={true}
                     />
                     <Container className="d-flex flex-column align-items-center justify-content-center h-100 topics-header-container">
-                        <h1 className="text-black px-3 pb-2 topic-nav-hero-title">
+                        <h1 className="type-page-title px-3 pb-2 topic-nav-hero-title">
                             <Trans>{heading}</Trans>
                         </h1>
                         {heroSubtext.map((text) => (
                             <p
                                 key={text}
                                 style={{ whiteSpace: "pre-line" }}
-                                className="text-black text-center topic-nav-hero-subtitle coming-soon"
+                                className="type-body text-center topic-nav-hero-subtitle"
                             >
                                 <Trans>{text}</Trans>
                             </p>
