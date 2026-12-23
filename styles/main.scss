@@ -28,7 +28,7 @@
 }
 
 .bottom-grey-border {
-    border-bottom: 1px #d6dde6 solid;
+    border-bottom: 1px design-color("grey-3") solid;
 }
 
 .page-section {
@@ -42,18 +42,6 @@
     @include media-breakpoint-down(md) {
         padding-top: 40px;
         padding-bottom: 40px;
-    }
-}
-
-.subheading {
-    font-family: $font-family-base;
-    font-size: 32px;
-
-    @include media-breakpoint-down(lg) {
-        font-size: 24px;
-    }
-    @include media-breakpoint-down(sm) {
-        font-size: 20px;
     }
 }
 

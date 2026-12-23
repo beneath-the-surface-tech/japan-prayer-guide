@@ -183,10 +183,10 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
                 />
 
                 <div className="resources-content-container d-flex flex-column align-items-center">
-                    <h1 className="px-4 px-md-5 px-lg-4 text-white text-center">
+                    <h1 className="type-page-title px-4 px-md-5 px-lg-4 text-white text-center">
                         <Trans>{heroHeader}</Trans>
                     </h1>
-                    <p className="subtext px-4 px-md-5 px-lg-4 text-white text-center">
+                    <p className="type-body subtext px-4 px-md-5 px-lg-4 text-white text-center">
                         <Trans>{heroSubtitle}</Trans>
                     </p>
                 </div>
@@ -195,7 +195,7 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
             {/* 'Download by' section */}
             <div id="downloadBy" className="w-100 d-flex align-items-center flex-column page-section">
                 <div className="resources-content-container">
-                    <p className="text-left">
+                    <p className="type-body text-left">
                         <Trans
                             components={[
                                 <LinkFromJson key="copyrightText0" href={copyrightUrl} />,
@@ -226,7 +226,7 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
                                 />
                                 <p className="mt-2">
                                     <Link
-                                        className="text-secondary-5 text-decoration-underline mb-4"
+                                        className="type-link-body text-secondary-5 mb-4"
                                         href={YOUTUBE_URL}
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -262,10 +262,10 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
             {/* 'How to' section */}
             <div id="tutorial" className="bg-secondary-2 w-100 d-flex align-items-center flex-column page-section">
                 <div className="resources-content-container">
-                    <h1 className="mb-2 pb-2 text-primary text-center">
+                    <h1 className="type-section-title mb-2 pb-2 text-primary-blue text-center">
                         <Trans>{tutHeading}</Trans>
                     </h1>
-                    <p className="text-center">
+                    <p className="type-body text-center">
                         <Trans>{tutDescription}</Trans>
                     </p>
                     <div className="container-gap d-flex flex-xl-row flex-column justify-content-center align-items-start mt-3">
@@ -295,10 +295,10 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
                             {/* <FaRegFile style={{ width: "5rem", height: "5rem" }} /> */}
                         </div>
                         <div className="reference-text flex-grow-1 ms-md-3 ms-0">
-                            <h1 className="text-primary">
+                            <h1 className="type-section-title text-primary-blue">
                                 <Trans>{referencesHeading}</Trans>
                             </h1>
-                            <p>
+                            <p className="type-body">
                                 <Trans components={[<LinkFromJson key="referencesDescription" href="/" />]}>
                                     {referencesDescription}
                                 </Trans>
@@ -311,7 +311,7 @@ const Resources: React.FC<{ t: TFunction; i18n: I18n }> = ({ t, i18n }) => {
             {/* Booklet banner section */}
             <section className="redirect-section d-flex align-items-center" title={bookletImgAltText}>
                 <div className="resources-content-container text-center text-white">
-                    <h1 className="mb-sm-3 mb-md-4">
+                    <h1 className="type-section-title mb-sm-3 mb-md-4">
                         <Trans>{bookletRedirectHeading}</Trans>
                     </h1>
                     <Link href="/booklet" locale={i18n.language}>
@@ -329,10 +329,10 @@ const PageNotReady: React.FC<{ t: TFunction }> = ({ t }) => {
     return (
         <Container className="w-100 d-flex flex-column align-items-center justify-content-center gap-4 sorryContainer text-center">
             <img alt={"We're sorry"} src="/sorry.png" height="150" />
-            <div className="text-center sorryTitle">
+            <div className="type-section-title text-center">
                 <Trans t={t} i18nKey="title" />
             </div>
-            <div className="text-center sorryMsg">
+            <div className="type-body text-center">
                 <Trans t={t} i18nKey="message" />
             </div>
             <Link href={"/"}>
