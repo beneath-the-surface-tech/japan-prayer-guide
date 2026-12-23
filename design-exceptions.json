@@ -7,13 +7,8 @@
             "reason": "Moves to the design system in step 8"
         },
         {
-            "path": "components/image-pagination/ImagePagination.tsx",
-            "violations": 2,
-            "reason": "Moves to the design system in step 10"
-        },
-        {
             "path": "styles/booklet.scss",
-            "violations": 35,
+            "violations": 7,
             "reason": "Moves to the design system in step 10"
         },
         {
@@ -143,10 +138,6 @@
         }
     ],
     "pages": [
-        {
-            "path": "/booklet",
-            "reason": "Moves to the design system in step 10"
-        },
         {
             "path": "/resources",
             "reason": "Moves to the design system in step 11"

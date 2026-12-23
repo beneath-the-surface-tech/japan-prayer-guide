@@ -145,14 +145,14 @@ const Booklet: React.FC = () => {
                             </Col>
                             <Col className="d-flex align-items-center">
                                 <div className="book-text">
-                                    <h1>
+                                    <h1 className="type-page-title">
                                         <Trans t={t} i18nKey="heading" />
                                     </h1>
-                                    <p className="book-subheading">
+                                    <p className="type-minor-title book-subheading">
                                         <Trans t={t} i18nKey="subheading" />
                                     </p>
                                     {introTextParagraphs.map((text: string, idx: number) => (
-                                        <p key={idx + text} className="book-introText">
+                                        <p key={idx + text} className="type-body book-introText">
                                             <Trans>{text}</Trans>
                                         </p>
                                     ))}
@@ -176,7 +176,7 @@ const Booklet: React.FC = () => {
                 <OrderBookV2 />
                 <section className="redirect-section d-flex align-items-center" style={{ height: "25rem" }}>
                     <Container className="text-center">
-                        <h1>
+                        <h1 className="type-section-title">
                             <Trans t={t} i18nKey="prayerRedirectHeading" />
                         </h1>
                         <Link href="/topics/all" locale={i18n.language}>

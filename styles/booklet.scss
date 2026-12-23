@@ -96,49 +96,14 @@
             width: 1000px;
 
             text-align: left;
-            color: #ffffff;
+            color: design-color("white");
             max-width: 900px;
-            letter-spacing: 0em;
-            font-family: $font-family-secondary;
-            h1 {
-                font-size: 40px;
-                font-weight: 700;
-                line-height: 48px;
-                @include media-breakpoint-down(xl) {
-                    font-size: 32px;
-                    line-height: 38px;
-                }
 
-                @include media-breakpoint-down(md) {
-                    font-size: 24px;
-                    line-height: 28px;
-                }
-            }
             .book-subheading {
-                font-size: $home-paragraph-text + 2;
-                font-weight: 700;
-                line-height: 24px;
                 margin-bottom: 30px;
-                @include media-breakpoint-down(xl) {
-                    font-size: $home-paragraph-text-tablet + 2;
-                    line-height: 21.6px;
-                }
-                @include media-breakpoint-down(md) {
-                    font-size: $home-paragraph-text-mobile + 2;
-                    line-height: 17px;
-                }
             }
             .book-introText {
-                font-family: $font-family-base;
-                font-weight: 400;
                 max-width: 896px;
-                font-size: $home-paragraph-text - 1px;
-                @include media-breakpoint-down(xl) {
-                    font-size: $home-paragraph-text-tablet - 1px;
-                }
-                @include media-breakpoint-down(md) {
-                    font-size: $home-paragraph-text-mobile - 1px;
-                }
             }
         }
     }
@@ -170,18 +135,11 @@
         background-size: 100% 133%;
 
         h1 {
-            font-family: $font-family-secondary;
-            font-size: 18px;
             padding-bottom: 1rem;
 
             @include media-breakpoint-up(xl) {
                 padding-bottom: 1.5rem;
             }
-            font-family: $font-family-secondary;
-            font-size: 40px;
-            // font-weight: 700;
-            line-height: 28px;
-            letter-spacing: 0em;
             text-align: center;
         }
     }
