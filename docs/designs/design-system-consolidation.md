@@ -130,6 +130,9 @@ the parts they name.
     answer, and the style page can be added later.
 14. **Retool formatting.** Should topic content be limited to basic formatting
     such as bold, italics and links?
+15. **Photo captions (for Sarah).** The sheet gives them the dark Text colour, but
+    they appear on the photo viewer's black background, where that is nearly
+    invisible. Should they be White? *Blocks captions.*
 
 ## Critical User Journeys (CUJs)
 
@@ -302,17 +305,30 @@ page runs can escape it. The matching check sees the result in the browser.
 
 ### 5. Matching check
 
-A Playwright script opens the preview site and visits eight kinds of page: Home,
-Topics, Booklet, Resources, About, one topic page, the Christianity topic with
-its timeline, and the 404 page. It does so in English and Japanese, at mobile,
-tablet and desktop widths. It fails when:
+A Playwright script opens the preview site and visits seven pages: Home, Topics,
+Booklet, Resources, About, one topic page ("Harmony", which has a gallery, a
+footnote and an infographic) and the topic with the timeline ("Prayer for
+spiritual breakthrough"). The 404 page has no styles in the sheet, so it is not
+visited. Each page is checked in English and Japanese at nine widths, on both
+sides of every width where text or layout changes. The order module's five
+languages, the photo gallery and the references panel are opened and checked too.
+It fails when:
 
 1.  a role's font, size, weight, line height or colour, or a button's padding,
-    corners or background, differs from the expected value;
-2.  an element listed in the sheet uses a different role or colour from the one
-    assigned;
+    corners, background or hover colours, differs from the expected value;
+2.  an element listed in the sheet looks different from the role and colour
+    assigned to it;
 3.  visible text has no role and is not on the exceptions list. This is how new
-    sections get noticed.
+    sections get noticed;
+4.  text it was told to check is no longer on the page.
+
+Elements are found by their wording key, not their styling, so the list works in
+both languages and survives changes to the design.
+
+Pages not moved yet are listed under `pages` in `design-exceptions.json`. They are
+expected to mismatch, but still fail for reason 4, and fail once they match until
+their entry is removed. Elements waiting for an answer from Sarah are marked with
+the question number and are not judged.
 
 **The expected values are a second copy, on purpose.** If the script read them
 from `styles/tokens/`, a wrong value there would be compared with itself and
@@ -321,8 +337,9 @@ pass. Changing a style therefore means editing two files.
 **When it runs.** On pull requests that change code or styles, against that pull
 request's Vercel preview. Wording-only changes skip it. Failures are retried
 twice. It starts as a warning and becomes required after 20 runs in a row without
-a false alarm. Expected time is 3 to 6 minutes in total; this is an estimate
-until the script exists.
+a false alarm. The check itself takes about 25 seconds on a laptop; with setup and
+waiting for the preview, 3 to 6 minutes is still an estimate until it has run on
+GitHub.
 
 **Protecting it.** An AI tool could make the check pass by editing the expected
 values instead of fixing the page. When a pull request changes the expected
@@ -598,11 +615,13 @@ stay.
 | `playwright.config.ts` | Create | Preview address, retries and screen widths |
 | `test/design/expected-roles.json` | Create | Expected values for each role, typed in from the sheet, not from the tokens |
 | `test/design/expected-buttons.json` | Create | Expected button values, including hover |
-| `test/design/expected-pages.json` | Create | For each Sheet1 row: page, how to find the element, role and colour |
-| `test/design/matching.spec.ts` | Create | The three checks from section 5 of the plan |
+| `test/design/expected-pages.json` | Create | For each Sheet1 row: page, wording key, role and colour |
+| `test/design/measure.ts` | Create | Finds each element on the real page and reads how the browser shows it |
+| `test/design/compare.ts` | Create | Lists the differences from the expected values in plain words |
+| `test/design/matching.spec.ts` | Create | The four checks from section 5 of the plan |
 | `test/design/screenshots.spec.ts` | Create | Takes full-page images for the UX review |
 | `jest.setup.js` | Modify | Lets the lint rule tests run without a browser window |
-| `jest.config.ts` | Modify | Tells the existing test tool to skip `test/design/`, which it cannot run |
+| `jest.config.ts` | Modify | Tells the existing test tool to skip `test/design/`, which it cannot run, and other copies of the project in `.claude/` |
 | `.gitignore` | Modify | Ignores Playwright reports and screenshots |
 | `.github/workflows/design-checks.yaml` | Create | Three jobs: lint, matching, and the warning comment on official style changes. Finds the pull request's preview address through GitHub, waits for it, and reports a pass when only wording changed |
 
@@ -690,8 +709,8 @@ question 7 brings them in:
     `fontSize: 19` or a page title where a section title belongs, and confirm that
     it fails with a clear message.
 *   **Each page**: the matching check passes in English and Japanese at 360, 375,
-    390, 768, 1024, 1280 and 1440px, and on both sides of each width where text or
-    layout switches.
+    390, 1024 and 1440px, and on both sides of each width where text or layout
+    switches.
 *   **By hand**: move through every button and form with the keyboard, and open one
     topic page on a real phone.
 *   **Before merging**: no page from steps 7 to 13 is left on the

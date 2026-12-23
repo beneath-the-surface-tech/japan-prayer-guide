@@ -8,6 +8,8 @@
     "format": "prettier --write '**/*.{ts,tsx,jsx}'",
     "lint": "NODE_OPTIONS='--require reflect-metadata' next lint",
     "lint:design": "node lint/check-design.js",
+    "check:design": "playwright test --project matching",
+    "screenshots": "playwright test --project screenshots",
     "start": "NODE_OPTIONS='--require reflect-metadata' next start",
     "test": "jest",
     "updateSnapshot": "jest --updateSnapshot"
@@ -52,6 +54,7 @@
   },
   "devDependencies": {
     "@jest/globals": "^29.4.2",
+    "@playwright/test": "^1.66.1",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
     "@types/i18next": "^13.0.0",

@@ -1,0 +1,50 @@
+{
+    "about": "What each button should look like, copied by hand from the \"Button styles\" tab of the design sheet. Changing a value changes the official design, so ask first.",
+    "buttons": {
+        "primary": {
+            "role": "label",
+            "colour": "grey-1",
+            "background": "secondary-5",
+            "padding": [8, 24],
+            "corners": 4,
+            "hover": {
+                "colour": "grey-1",
+                "background": "primary-blue"
+            },
+            "disabled": {
+                "colour": "grey-1",
+                "background": "grey-4"
+            }
+        },
+        "secondary": {
+            "role": "label",
+            "colour": "secondary-5",
+            "border": "secondary-5",
+            "padding": [8, 24],
+            "corners": 4,
+            "hover": {
+                "colour": "grey-1",
+                "background": "secondary-5"
+            },
+            "disabled": {
+                "colour": "secondary-5",
+                "border": "grey-4"
+            }
+        },
+        "resource": {
+            "role": "body-strong",
+            "colour": "secondary-5",
+            "background": "secondary-1",
+            "paddingTop": {
+                "mobile": 16,
+                "tablet": 24,
+                "desktop": 24
+            },
+            "corners": 4,
+            "disabled": {
+                "colour": "grey-5",
+                "background": "grey-1"
+            }
+        }
+    }
+}

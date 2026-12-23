@@ -1,5 +1,5 @@
 {
-    "about": "Files that may still break the design system rules, and how many times. Checked by: npm run lint:design. Lower a number or remove an entry as a file improves. Adding an entry or raising a number changes what the site allows, so ask first.",
+    "about": "What may still break the design system rules. files: how many times a file may break the lint rules (npm run lint:design). pages: pages not moved yet, so the matching check expects them to fail (npm run check:design). elements: text that needs no role. Lower a number or remove an entry as things improve. Adding an entry or raising a number changes what the site allows, so ask first.",
     "files": [
         {
             "path": "components/common/DownloadablesGrid/DownloadablesGrid.tsx",
@@ -195,6 +195,70 @@
             "path": "styles/navbar.scss",
             "violations": 14,
             "reason": "Not covered by the design sheet (question 7): navigation"
+        }
+    ],
+    "pages": [
+        {
+            "path": "/",
+            "reason": "Moves to the design system in step 8"
+        },
+        {
+            "path": "/topics/all",
+            "reason": "Moves to the design system in step 9"
+        },
+        {
+            "path": "/booklet",
+            "reason": "Moves to the design system in step 10"
+        },
+        {
+            "path": "/resources",
+            "reason": "Moves to the design system in step 11"
+        },
+        {
+            "path": "/about",
+            "reason": "Moves to the design system in step 12"
+        },
+        {
+            "path": "/topics/harmony",
+            "reason": "Moves to the design system in step 13"
+        },
+        {
+            "path": "/topics/prayer-for-spiritual-breakthrough",
+            "reason": "Moves to the design system in step 13"
+        }
+    ],
+    "elements": [
+        {
+            "selector": "nav.navbar",
+            "reason": "Not covered by the design sheet (question 7): navigation"
+        },
+        {
+            "selector": "[data-testid^=footer]",
+            "reason": "Not covered by the design sheet (question 7): footer"
+        },
+        {
+            "selector": "[role=combobox], [role=listbox]",
+            "reason": "Not covered by the design sheet (question 7): language dropdown"
+        },
+        {
+            "selector": "[class*=Timeline_timeline__]",
+            "reason": "Not covered by the design sheet (question 7): timeline"
+        },
+        {
+            "selector": ".no-video",
+            "reason": "Not covered by the design sheet (question 7): \"Video coming soon!\""
+        },
+        {
+            "selector": ".lightbox-header",
+            "reason": "Not covered by the design sheet (question 7): photo viewer counter"
+        },
+        {
+            "selector": ".lightbox-body h1",
+            "reason": "Photo captions, until Sarah answers question 15"
+        },
+        {
+            "selector": ".visually-hidden",
+            "reason": "Only read out by screen readers"
         }
     ]
 }

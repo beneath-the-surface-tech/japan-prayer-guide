@@ -18,3 +18,100 @@ jobs:
                   cache: npm
             - run: npm ci
             - run: npm run lint:design
+
+    # Opens the pull request's preview site and compares it with the design sheet
+    matching:
+        name: Design matching
+        runs-on: ubuntu-latest
+        timeout-minutes: 20
+        permissions:
+            contents: read
+            deployments: read
+            pull-requests: read
+        env:
+            GH_TOKEN: ${{ github.token }}
+            REPO: ${{ github.repository }}
+            SHA: ${{ github.event.pull_request.head.sha }}
+            NUMBER: ${{ github.event.pull_request.number }}
+        steps:
+            - name: See whether anything but wording changed
+              id: changes
+              run: |
+                  files=$(gh api --paginate "repos/$REPO/pulls/$NUMBER/files" --jq '.[].filename')
+                  if echo "$files" | grep -qvE '^(public/locales/|docs/|.*\.md$)'; then
+                      echo "run=true" >> "$GITHUB_OUTPUT"
+                  else
+                      echo "Only wording changed, so there is nothing to compare."
+                  fi
+            - if: steps.changes.outputs.run
+              uses: actions/checkout@v4
+              with:
+                  # The same commit as the preview, so wording and expected values agree
+                  ref: ${{ github.event.pull_request.head.sha }}
+            - if: steps.changes.outputs.run
+              uses: actions/setup-node@v4
+              with:
+                  node-version-file: .nvmrc
+                  cache: npm
+            - if: steps.changes.outputs.run
+              run: npm ci && npx playwright install --with-deps --only-shell chromium
+            - name: Wait for the preview site
+              if: steps.changes.outputs.run
+              run: |
+                  for attempt in $(seq 1 60); do
+                      for id in $(gh api "repos/$REPO/deployments?sha=$SHA" --jq '.[].id'); do
+                          url=$(gh api "repos/$REPO/deployments/$id/statuses" --jq '[.[] | select(.state == "success")][0].environment_url // ""')
+                          if [ -n "$url" ]; then
+                              echo "BASE_URL=$url" >> "$GITHUB_ENV"
+                              echo "Preview: $url"
+                              exit 0
+                          fi
+                      done
+                      sleep 10
+                  done
+                  echo "::error::The preview site was not ready within 10 minutes. Check the Vercel build."
+                  exit 1
+            - if: steps.changes.outputs.run
+              run: npm run check:design
+
+    # Asks whether Sarah wanted it when the official styles, or the checks, are changed
+    official-styles:
+        name: Official styles notice
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        permissions:
+            contents: read
+            pull-requests: write
+        env:
+            GH_TOKEN: ${{ github.token }}
+            NUMBER: ${{ github.event.pull_request.number }}
+            REPO: ${{ github.repository }}
+        steps:
+            - uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+            - run: |
+                  marker="<!-- official-styles -->"
+                  # What the pull request changes, compared with the branch it goes into
+                  changes=$(git diff --unified=0 HEAD^1 HEAD -- test/design/ design-exceptions.json styles/tokens/ lint/ stylelint.config.js .eslintrc.json playwright.config.ts .github/)
+                  previous=$(gh api --paginate "repos/$REPO/issues/$NUMBER/comments" --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n 1)
+                  if [ -z "$changes" ]; then
+                      if [ -n "$previous" ]; then gh api -X DELETE "repos/$REPO/issues/comments/$previous"; fi
+                      exit 0
+                  fi
+                  {
+                      echo "$marker"
+                      echo "**This changes the official styles or the checks. Did Sarah ask for it?**"
+                      echo
+                      echo "Lines starting with - are the old values and + are the new ones."
+                      echo
+                      echo '~~~~diff'
+                      echo "$changes" | grep -E '^[-+]' | grep -v '^---' | head -n 60 | cut -c1-200
+                      echo '~~~~'
+                      if [ "$(echo "$changes" | grep -cE '^[-+]')" -gt 60 ]; then echo "Only the first 60 lines are shown."; fi
+                  } > comment.md
+                  if [ -n "$previous" ]; then
+                      gh api -X PATCH "repos/$REPO/issues/comments/$previous" -F body=@comment.md
+                  else
+                      gh pr comment "$NUMBER" --repo "$REPO" --body-file comment.md
+                  fi
