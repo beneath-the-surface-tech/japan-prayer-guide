@@ -1,0 +1,9 @@
+// Where text switches from mobile to tablet styles, and from tablet to desktop styles.
+// These are separate from Bootstrap's $grid-breakpoints, which control page layout.
+//
+// PROVISIONAL: these are the site's current widths, not the sheet's, until Sarah answers
+// question 1 in docs/designs/design-system-consolidation.md.
+$type-screens: (
+    "tablet": 768px,
+    "desktop": 1280px,
+);

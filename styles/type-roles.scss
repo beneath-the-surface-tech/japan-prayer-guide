@@ -1,0 +1,202 @@
+// Text roles: one class per kind of text, covering mobile, tablet and desktop.
+// See docs/designs/design-system-consolidation.md for where each one is used.
+
+// The definitions as CSS variables, for components that set styles in TypeScript.
+:root {
+    @each $name, $value in $design-colors {
+        --color-#{$name}: #{$value};
+    }
+    --font-heading: #{$font-heading};
+    --font-body: #{$font-body};
+}
+
+:root:lang(ja) {
+    --font-heading: #{$font-japanese};
+    --font-body: #{$font-japanese};
+}
+
+// Each role names a step in the type scale for each screen size.
+$type-roles: (
+    "hero-eyebrow": (
+        mobile: "subheader-1",
+        tablet: "header-8",
+        desktop: "header-6",
+    ),
+    "hero-title": (
+        mobile: "header-5",
+        tablet: "header-3",
+        desktop: "header-2",
+    ),
+    "page-title": (
+        mobile: "header-7",
+        tablet: "header-5",
+        desktop: "header-4",
+    ),
+    "section-title": (
+        mobile: "header-8",
+        tablet: "header-7",
+        desktop: "header-5",
+    ),
+    "subsection-title": (
+        mobile: "subheader-2",
+        tablet: "subheader-1",
+        desktop: "header-8",
+    ),
+    "minor-title": (
+        mobile: "subheader-3",
+        tablet: "subheader-2",
+        desktop: "subheader-1",
+    ),
+    "card-label": (
+        mobile: "subheader-3",
+        tablet: "subheader-2",
+        desktop: "subheader-2",
+    ),
+    "gallery-title": (
+        mobile: "subheader-3",
+        tablet: "subheader-3",
+        desktop: "subheader-3",
+    ),
+    "lead-quote": (
+        mobile: "quote-body-regular-6",
+        tablet: "quote-body-regular-4",
+        desktop: "quote-body-regular-3",
+    ),
+    "verse": (
+        mobile: "quote-body-italic-6",
+        tablet: "quote-body-italic-5",
+        desktop: "quote-body-italic-4",
+    ),
+    "verse-source": (
+        mobile: "quote-source-4",
+        tablet: "quote-source-3",
+        desktop: "quote-source-2",
+    ),
+    "body": (
+        mobile: "body-3",
+        tablet: "body-2",
+        desktop: "body-1",
+    ),
+    "body-strong": (
+        mobile: "body-bold-3",
+        tablet: "body-bold-2",
+        desktop: "body-bold-1",
+    ),
+    "label": (
+        mobile: "body-bold-3",
+        tablet: "body-bold-3",
+        desktop: "body-bold-3",
+    ),
+    "field": (
+        mobile: "body-3",
+        tablet: "body-3",
+        desktop: "body-3",
+    ),
+    "small": (
+        mobile: "body-4",
+        tablet: "body-4",
+        desktop: "body-4",
+    ),
+    "caption": (
+        mobile: "caption-1",
+        tablet: "caption-1",
+        desktop: "caption-1",
+    ),
+    "link-body": (
+        mobile: "link-3",
+        tablet: "link-2",
+        desktop: "link-1",
+    ),
+    "link": (
+        mobile: "link-3",
+        tablet: "link-3",
+        desktop: "link-3",
+    ),
+    "link-small": (
+        mobile: "link-4",
+        tablet: "link-4",
+        desktop: "link-4",
+    ),
+);
+
+@function type-step($name) {
+    @if not map-has-key($type-scale, $name) {
+        @error "Unknown type step \"#{$name}\". Use a name from styles/tokens/_type-scale.scss";
+    }
+    @return map-get($type-scale, $name);
+}
+
+@mixin type-role($role) {
+    @if not map-has-key($type-roles, $role) {
+        @error "Unknown text role \"#{$role}\". Use one of: #{map-keys($type-roles)}";
+    }
+    $steps: map-get($type-roles, $role);
+    $mobile: type-step(map-get($steps, mobile));
+    $italic: map-get($mobile, italic);
+
+    // The font, weight and slant are the same at every size, so they are set once.
+    font-family: var(--font-#{map-get($mobile, font)});
+    font-weight: map-get($mobile, weight);
+    font-style: if($italic, italic, normal);
+    font-size: map-get($mobile, size);
+    line-height: map-get($mobile, line-height);
+    @if map-get($mobile, underline) {
+        text-decoration: underline;
+    }
+    // Japanese text is never slanted.
+    @if $italic {
+        &:lang(ja) {
+            font-style: normal;
+        }
+    }
+
+    @each $screen, $min-width in $type-screens {
+        $step: type-step(map-get($steps, $screen));
+        @each $property in (font, weight, italic, underline) {
+            @if map-get($step, $property) != map-get($mobile, $property) {
+                @error "Role \"#{$role}\" changes #{$property} between screen sizes";
+            }
+        }
+        @if $step != $mobile {
+            @media (min-width: $min-width) {
+                font-size: map-get($step, size);
+                line-height: map-get($step, line-height);
+            }
+        }
+    }
+}
+
+@each $role, $steps in $type-roles {
+    .type-#{$role} {
+        @include type-role($role);
+    }
+}
+
+// PROVISIONAL: the sheet does not mention the capitals and wide spacing the site uses for
+// Bible references. Kept until Sarah answers question 9.
+.type-verse-source {
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+}
+
+// For HTML that comes from Retool, where we cannot add classes to each element.
+.type-prose {
+    @include type-role("body");
+
+    p,
+    li {
+        @include type-role("body");
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @include type-role("minor-title");
+    }
+    a {
+        @include type-role("link-body");
+        color: design-color("secondary-5");
+    }
+}

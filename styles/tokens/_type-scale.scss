@@ -1,0 +1,62 @@
+// Every text step in the design system ("Font styles" tab of the design sheet).
+// Names follow the sheet: "header-5" is Header 5, "body-bold-3" is Body (Paragraph) Bold 3.
+// Pages do not use these directly. They use the roles in type-roles.scss.
+
+// PROVISIONAL: the sheet gives line heights for quotes only. These are the site's current
+// values, until Sarah answers question 5 in docs/designs/design-system-consolidation.md.
+$heading-line-height: 1.2;
+$body-line-height: 1.5;
+
+// prettier-ignore
+$type-scale: (
+    "header-1": (font: heading, weight: 700, size: 72px, line-height: $heading-line-height),
+    "header-2": (font: heading, weight: 700, size: 60px, line-height: $heading-line-height),
+    "header-3": (font: heading, weight: 700, size: 52px, line-height: $heading-line-height),
+    "header-4": (font: heading, weight: 700, size: 48px, line-height: $heading-line-height),
+    "header-5": (font: heading, weight: 700, size: 40px, line-height: $heading-line-height),
+    "header-6": (font: heading, weight: 700, size: 34px, line-height: $heading-line-height),
+    "header-7": (font: heading, weight: 700, size: 32px, line-height: $heading-line-height),
+    "header-8": (font: heading, weight: 700, size: 24px, line-height: $heading-line-height),
+    "subheader-1": (font: heading, weight: 700, size: 22px, line-height: $heading-line-height),
+    "subheader-2": (font: heading, weight: 700, size: 20px, line-height: $heading-line-height),
+    "subheader-3": (font: heading, weight: 700, size: 18px, line-height: $heading-line-height),
+    "subheader-4": (font: heading, weight: 700, size: 16px, line-height: $heading-line-height),
+    "subheader-5": (font: heading, weight: 700, size: 14px, line-height: $heading-line-height),
+    "quote-body-italic-1": (font: heading, weight: 400, size: 34px, line-height: 46px, italic: true),
+    "quote-body-italic-2": (font: heading, weight: 400, size: 32px, line-height: 44px, italic: true),
+    "quote-body-italic-3": (font: heading, weight: 400, size: 28px, line-height: 42px, italic: true),
+    "quote-body-italic-4": (font: heading, weight: 400, size: 24px, line-height: 34px, italic: true),
+    "quote-body-italic-5": (font: heading, weight: 400, size: 20px, line-height: 28px, italic: true),
+    "quote-body-italic-6": (font: heading, weight: 400, size: 18px, line-height: 26px, italic: true),
+    "quote-body-italic-7": (font: heading, weight: 400, size: 16px, line-height: 24px, italic: true),
+    "quote-body-italic-8": (font: heading, weight: 400, size: 14px, line-height: 22px, italic: true),
+    "quote-body-regular-1": (font: heading, weight: 400, size: 34px, line-height: 46px),
+    "quote-body-regular-2": (font: heading, weight: 400, size: 32px, line-height: 44px),
+    "quote-body-regular-3": (font: heading, weight: 400, size: 28px, line-height: 42px),
+    "quote-body-regular-4": (font: heading, weight: 400, size: 24px, line-height: 34px),
+    "quote-body-regular-5": (font: heading, weight: 400, size: 20px, line-height: 28px),
+    "quote-body-regular-6": (font: heading, weight: 400, size: 18px, line-height: 26px),
+    "quote-body-regular-7": (font: heading, weight: 400, size: 16px, line-height: 24px),
+    "quote-body-regular-8": (font: heading, weight: 400, size: 14px, line-height: 22px),
+    "quote-source-1": (font: body, weight: 600, size: 24px, line-height: $heading-line-height),
+    "quote-source-2": (font: body, weight: 600, size: 18px, line-height: $heading-line-height),
+    "quote-source-3": (font: body, weight: 600, size: 16px, line-height: $heading-line-height),
+    "quote-source-4": (font: body, weight: 600, size: 14px, line-height: $heading-line-height),
+    "body-bold-1": (font: body, weight: 700, size: 20px, line-height: $body-line-height),
+    "body-bold-2": (font: body, weight: 700, size: 18px, line-height: $body-line-height),
+    "body-bold-3": (font: body, weight: 700, size: 16px, line-height: $body-line-height),
+    "body-bold-4": (font: body, weight: 700, size: 14px, line-height: $body-line-height),
+    "body-bold-5": (font: body, weight: 700, size: 12px, line-height: $body-line-height),
+    "body-1": (font: body, weight: 400, size: 20px, line-height: $body-line-height),
+    "body-2": (font: body, weight: 400, size: 18px, line-height: $body-line-height),
+    "body-3": (font: body, weight: 400, size: 16px, line-height: $body-line-height),
+    "body-4": (font: body, weight: 400, size: 14px, line-height: $body-line-height),
+    "body-5": (font: body, weight: 400, size: 12px, line-height: $body-line-height),
+    "caption-1": (font: body, weight: 400, size: 12px, line-height: $body-line-height),
+    "caption-2": (font: body, weight: 400, size: 10px, line-height: $body-line-height),
+    "link-1": (font: body, weight: 600, size: 20px, line-height: $body-line-height, underline: true),
+    "link-2": (font: body, weight: 600, size: 18px, line-height: $body-line-height, underline: true),
+    "link-3": (font: body, weight: 600, size: 16px, line-height: $body-line-height, underline: true),
+    "link-4": (font: body, weight: 600, size: 14px, line-height: $body-line-height, underline: true),
+    "link-5": (font: body, weight: 600, size: 12px, line-height: $body-line-height, underline: true),
+);

@@ -61,3 +61,6 @@
         font-size: 20px;
     }
 }
+
+// Text roles come last, so they win over older rules of equal strength
+@import "./type-roles.scss";
