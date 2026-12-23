@@ -1,40 +1,6 @@
 @import "../node_modules/bootstrap/scss/functions";
 @import "../node_modules/bootstrap/scss/variables";
 
-#prayForJapanSection {
-    .offset-pad-bottom {
-        padding-bottom: 10rem !important;
-
-        @include media-breakpoint-up(md) {
-            padding-bottom: 20rem !important;
-        }
-    }
-
-    .offset-up {
-        position: relative;
-        top: -10rem;
-
-        @include media-breakpoint-up(md) {
-            top: -20rem;
-        }
-    }
-
-    .offset-remove-bottom {
-        margin-bottom: -10rem;
-
-        @include media-breakpoint-up(md) {
-            margin-bottom: -20rem;
-        }
-    }
-
-    #placeholder-image {
-        background-color: #868686;
-        @include media-breakpoint-up(xl) {
-            height: 600px;
-        }
-    }
-}
-
 .home-hero {
     z-index: -1;
     width: 100%;
@@ -355,12 +321,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
 
 .home-common-blurb {
     max-width: 900px;
-}
-
-.home-download-card {
-    border-radius: 10px;
-    box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.1);
-    aspect-ratio: 1.69;
 }
 
 .home-logo-crane {

@@ -556,7 +556,7 @@ noted below.
 | `styles/type-roles.scss` | Create | The 20 roles and `type-prose`, built from the definitions |
 | `styles/buttons.scss` | Create | Primary, Secondary and Resource values, set through Bootstrap's button settings |
 | `styles/variables.scss` | Modify | Takes colours from the tokens. Drops Proxima Nova and the paragraph sizes. Sets the default text colour. Bootstrap's layout sizes stay as they are. `$font-sizes` stays only while excepted files use it |
-| `styles/main.scss` | Modify | Loads the new files. Replaces the Japanese `!important` font rule. Removes `.subheading` and unused placeholders |
+| `styles/main.scss` | Modify | Loads the new files. Replaces the Japanese `!important` font rule. Removes `.subheading` once Resources has moved to roles (step 11) |
 | `pages/_document.js` | Modify | Requests only the weights the sheet uses, once Proxima Nova is gone |
 
 ### Files: unused code (step 1)
@@ -571,10 +571,12 @@ No page or component imports these, so they are deleted instead of restyled:
 | `components/topic/ImageGroup.tsx`, `components/topic/Timeline/TimelineBar.tsx` | Delete |
 | `components/common/OrderBook.tsx` | Modify: remove the old `OrderBook` function; pages use only `OrderBookV2` |
 
-Rules in `about.scss`, `booklet.scss`, `References.scss`, `topicNav.scss` and
-`footer.scss` that match nothing in the code are removed in the same step.
-Each is checked first against class names assembled in code and against topic
-content from Retool.
+Rules that match nothing in the code or in the built pages, including topic content
+from Retool, are removed in the same step from `about.scss`, `booklet.scss`,
+`footer.scss`, `home.scss`, `main.scss`, `topicNav.scss`, `galleryStyles.scss`,
+`PrayerPoints.scss`, `PrayerResponse.scss` and `References.scss`. The `slick-`
+rules in `home.scss` look unused but style the related topics carousel, so they
+stay.
 
 ### Files: checks (steps 3, 4)
 

@@ -24,16 +24,6 @@
 
 // Misc
 
-.placeholder-image {
-    height: 400px;
-    background-color: #868686;
-}
-
-#placeholder-image {
-    height: 400px;
-    background-color: #868686;
-}
-
 .no-max-container {
     @include media-breakpoint-down(xl) {
         max-width: 98%;

@@ -1,14 +1,6 @@
 @import "../node_modules/bootstrap/scss/functions";
 @import "../node_modules/bootstrap/scss/variables";
 
-#overview-nav {
-    transition: all 0.1s ease;
-    height: 50px;
-    @include media-breakpoint-down(md) {
-        height: 56px;
-    }
-}
-
 .topic-nav-hero {
     z-index: -1;
     width: 100%;
@@ -51,17 +43,6 @@
     }
     @include media-breakpoint-down(md) {
         font-size: $home-paragraph-text-mobile - 1px;
-    }
-}
-
-.topic-nav-tab {
-    cursor: pointer;
-    font-size: 19px;
-    @include media-breakpoint-down(md) {
-        font-size: 16px;
-    }
-    @include media-breakpoint-down(sm) {
-        font-size: 14px;
     }
 }
 
