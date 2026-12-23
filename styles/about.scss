@@ -3,16 +3,6 @@
 
 // About Page Classes
 #about {
-    .about-h1-header {
-        font-family: $font-family-secondary;
-        font-size: 40px;
-        @include media-breakpoint-down(xl) {
-            font-size: 32px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 24px;
-        }
-    }
 
     .about-body-text {
         max-width: 900px;
@@ -30,33 +20,21 @@
         }
 
         h1 {
-            font-size: 60px;
-            font-family: $font-family-secondary;
             max-width: 1120px;
             margin-top: -10px;
             margin-bottom: 32px;
             @include media-breakpoint-down(xl) {
-                font-size: 52px;
                 margin-top: -9px;
                 margin-bottom: 32px;
             }
             @include media-breakpoint-down(md) {
-                font-size: 40px;
                 margin-top: -8px;
                 margin-bottom: 32px;
             }
         }
 
         h2 {
-            font-size: 34px;
-            font-family: $font-family-secondary;
             max-width: 1120px;
-            @include media-breakpoint-down(xl) {
-                font-size: 32px;
-            }
-            @include media-breakpoint-down(md) {
-                font-size: 24px;
-            }
         }
     }
 
@@ -97,33 +75,8 @@
 
     .about-verse {
         max-width: 900px;
-        font-family: $font-family-secondary;
-
-        .about-passage-location {
-            font-family: $font-family-base;
-        }
-
-        h2 {
-            font-family: $font-family-secondary;
-            font-style: italic;
-            font-weight: 300;
-            line-height: 1.5;
-        }
-
-        h3 {
-            text-transform: uppercase;
-            letter-spacing: 1.8px;
-            font-size: 18px;
-
-            @include media-breakpoint-down(xl) {
-                font-size: 16px;
-            }
-
-            @include media-breakpoint-down(md) {
-                font-size: 14px;
-            }
-        }
     }
+
     .about-logos-container {
         gap: 4.5rem !important;
         @include media-breakpoint-down(xl) {

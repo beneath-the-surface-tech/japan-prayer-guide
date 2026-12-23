@@ -3,23 +3,13 @@
     "files": [
         {
             "path": "styles/home.scss",
-            "violations": 9,
+            "violations": 1,
             "reason": "Moves to the design system in step 8"
         },
         {
             "path": "styles/booklet.scss",
             "violations": 7,
             "reason": "Moves to the design system in step 10"
-        },
-        {
-            "path": "pages/about.tsx",
-            "violations": 2,
-            "reason": "Moves to the design system in step 12"
-        },
-        {
-            "path": "styles/about.scss",
-            "violations": 22,
-            "reason": "Moves to the design system in step 12"
         },
         {
             "path": "components/GalleryComponents/Gallery/galleryStyles.scss",
@@ -128,10 +118,6 @@
         }
     ],
     "pages": [
-        {
-            "path": "/about",
-            "reason": "Moves to the design system in step 12"
-        },
         {
             "path": "/topics/harmony",
             "reason": "Moves to the design system in step 13"
