@@ -73,7 +73,7 @@
         },
         {
             "path": "styles/main.scss",
-            "violations": 6,
+            "violations": 5,
             "reason": "Moves to the design system in step 11"
         },
         {

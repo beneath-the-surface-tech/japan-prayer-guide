@@ -1,12 +1,16 @@
 @import "../node_modules/bootstrap/scss/functions";
+
+// The design system's definitions
+@import "./tokens/index";
+
+// Set before Bootstrap's own variables, because it works out other values from this one
+$body-color: design-color("text");
+
 @import "../node_modules/bootstrap/scss/variables";
 
 // ------------------------
 // Bootstrap overrides
 // ------------------------
-
-// The design system's definitions
-@import "./tokens/index";
 
 // Short names for the colours used in stylesheets
 $primary: design-color("primary-blue");
@@ -45,11 +49,9 @@ $font-sizes: (
     6: 0.8rem,
 );
 
-// Proxima Nova / Open Sans - sub-heading, body copy, quote source
-// Adelle / Aleo - heading, quote body
-$font-family-base: "Proxima Nova", "Open Sans", "sans-serif";
-$font-family-secondary: "Aleo", "adelle", "serif";
-$font-family-ja: "Noto Sans JP", "Noto Sans", "Open Sans", "sans-serif";
+// The fonts are in tokens/_fonts.scss. These switch to the Japanese font on Japanese pages.
+$font-family-base: var(--font-body);
+$font-family-secondary: var(--font-heading);
 
 // From design library, please prefer media-breakpoint-up/down/only/between to target certain breakpoints
 // See also: https://getbootstrap.com/docs/5.2/layout/breakpoints/#media-queries

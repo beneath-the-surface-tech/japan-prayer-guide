@@ -578,9 +578,9 @@ noted below.
 | `styles/tokens/_index.scss` | Create | Loads the four files. Outputs no CSS, so any stylesheet can load it |
 | `styles/type-roles.scss` | Create | The 20 roles, `type-prose` and the CSS variables, built from the definitions. Bible references keep their capitals and wide spacing until question 9 is answered |
 | `styles/buttons.scss` | Create | Primary, Secondary and Resource values, set through Bootstrap's button settings |
-| `styles/variables.scss` | Modify | Takes colours from the tokens. Drops Proxima Nova and the paragraph sizes. Sets the default text colour. Bootstrap's layout sizes stay as they are. `$font-sizes` stays only while excepted files use it |
+| `styles/variables.scss` | Modify | Takes colours and fonts from the tokens. Drops Proxima Nova and the paragraph sizes. Sets the default text colour. Bootstrap's layout sizes stay as they are. `$font-sizes` stays only while excepted files use it |
 | `styles/main.scss` | Modify | Loads the new files. Replaces the Japanese `!important` font rule. Removes `.subheading` once Resources has moved to roles (step 11) |
-| `pages/_document.js` | Modify | Requests only the weights the sheet uses, once Proxima Nova is gone |
+| `pages/_document.js` | Modify | Requests only the weights the site uses, once every page has moved (step 14) |
 
 ### Files: unused code (step 1)
 

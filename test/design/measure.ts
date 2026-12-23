@@ -87,19 +87,16 @@ export const measure = (page: Page, items: Item[], exempt: string[]) =>
                 return test(clean(own.map((node) => node.textContent).join(" ")))
             }
 
-            const deepest = (found: Element[]) => {
+            // The innermost elements that say it. In <h1><i>Title</i></h1> the heading carries the style, but the same
+            // words in italics inside a longer paragraph are not a title, so those are left out.
+            const deepest = (found: Element[], test: (text: string) => boolean) => {
                 const inner = found.filter((el) => !found.some((other) => other !== el && el.contains(other)))
-                // <h1><i>Title</i></h1>: the heading is what carries the style
-                return [
-                    ...new Set(
-                        inner.map((el) => {
-                            let at = el
-                            while (["B", "EM", "I", "STRONG"].includes(at.tagName) && at.parentElement)
-                                at = at.parentElement
-                            return at
-                        }),
-                    ),
-                ]
+                const carriers = inner.map((el) => {
+                    let at = el
+                    while (["B", "EM", "I", "STRONG"].includes(at.tagName) && at.parentElement) at = at.parentElement
+                    return at
+                })
+                return [...new Set(carriers)].filter((el) => says(el, test))
             }
 
             const find = (item: any): { wanted: string; elements: Element[] }[] => {
@@ -112,10 +109,13 @@ export const measure = (page: Page, items: Item[], exempt: string[]) =>
                     const selector = item.placeholder || item.selector
                     return [{ wanted: selector, elements: [...document.querySelectorAll(selector)].filter(inScope) }]
                 }
-                const all = [...document.body.querySelectorAll("*")].filter(inScope)
+                const all = [...document.body.querySelectorAll("*")].filter(visible)
                 const search = (wanted: string, test: (text: string) => boolean) => ({
                     wanted,
-                    elements: deepest(all.filter((el) => says(el, test))),
+                    elements: deepest(
+                        all.filter((el) => says(el, test)),
+                        test,
+                    ).filter(inScope),
                 })
                 if (item.match) return [search(item.match, (text) => new RegExp(item.match).test(text))]
                 return wording(item.text).map((wanted) => {
