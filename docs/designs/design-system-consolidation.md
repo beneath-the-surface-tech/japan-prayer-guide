@@ -665,8 +665,7 @@ current look:
 
 *   `components/Footer.tsx`, `styles/footer.scss`
 *   `components/ToggleHeader.tsx`, `styles/navbar.scss`
-*   `components/LanguageSwitcher.tsx`. Nothing on `main` uses it, but the unmerged
-    branch `copilot/restore-language-toggles` does, so it is kept
+*   `components/LanguageSwitcher.tsx`
 *   `components/topic/Timeline/Timeline.module.scss`, `Timeline.tsx` (era colours),
     `EraEvents.tsx`, `EventContent.tsx`, `StickyEraDescription.tsx`
 *   `components/GalleryComponents/LightBox/LightBox.tsx`,

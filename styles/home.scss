@@ -220,18 +220,18 @@
     max-width: 900px;
 }
 
-.home-logo-crane {
-    @include media-breakpoint-down(md) {
-        height: 72px;
-        width: 72px;
-    }
+.home-logo {
+    max-width: 100%;
+    height: auto;
 }
 
-.home-logo-text {
-    max-width: 300px;
-    @include media-breakpoint-down(md) {
-        height: 40px;
-        width: 149px;
+@include media-breakpoint-down(md) {
+    .home-logo-en {
+        width: 262.5px;
+    }
+
+    .home-logo-ja {
+        width: 214.5px;
     }
 }
 

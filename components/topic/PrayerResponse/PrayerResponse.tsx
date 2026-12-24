@@ -20,10 +20,7 @@ const PrayerResponse = ({ topicTrans }: { topicTrans: TFunction }) => {
                     <Trans t={common} i18nKey="response.title" />
                 </h2>
                 <p className="type-body mt-3">
-                    <Trans t={common} i18nKey="response.blurb0" />
-                </p>
-                <p className="type-body">
-                    <Trans t={common} i18nKey="response.blurb1" />
+                    <Trans t={common} i18nKey="response.blurb0" /> <Trans t={common} i18nKey="response.blurb1" />
                 </p>
 
                 <h3 className="type-subsection-title mb-3">

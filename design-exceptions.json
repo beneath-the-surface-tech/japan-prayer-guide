@@ -73,6 +73,10 @@
             "reason": "Keeps its own look, as the design team decided on 23 December 2026: footer"
         },
         {
+            "selector": "#language-switch",
+            "reason": "Keeps its own look, as the design team decided on 23 December 2026: language switcher in the menu and footer"
+        },
+        {
             "selector": "[role=combobox], [role=listbox]",
             "reason": "Keeps its own look, as the design team decided on 23 December 2026: language dropdown"
         },

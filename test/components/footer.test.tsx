@@ -50,7 +50,7 @@ describe("Footer", () => {
 
         for (const footerId of ["footer", "footer-2"]) {
             const icons = screen.getByTestId(footerId).querySelectorAll(".footer-icon svg")
-            expect(icons).toHaveLength(3)
+            expect(icons).toHaveLength(2)
             for (const icon of icons) {
                 expect(icon).toHaveAttribute("width", "25px")
                 expect(icon).toHaveAttribute("height", "25px")
@@ -64,6 +64,11 @@ describe("Footer", () => {
         // expect(copyright).toHaveTextContent("Copyright © 2021 Beneath the Surface. All rights reserved.");
         // Can't seem to make it render the right text content
         expect(copyright).toHaveTextContent(`footer.copyright ${new Date().getFullYear()}`)
+    })
+
+    test("Renders a language switcher in both footer layouts", () => {
+        render(<Footer />)
+        expect(screen.getAllByTestId("language-switcher")).toHaveLength(2)
     })
 
     test("Certain components have a max-width (so that they are not too stretched in desktop view", () => {

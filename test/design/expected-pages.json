@@ -627,11 +627,6 @@
                     "colour": "text"
                 },
                 {
-                    "text": "common:response.blurb1",
-                    "role": "body",
-                    "colour": "text"
-                },
-                {
                     "text": "common:response.recordingLabel",
                     "role": "subsection-title",
                     "colour": "text"
@@ -871,11 +866,6 @@
                 },
                 {
                     "text": "common:response.blurb0",
-                    "role": "body",
-                    "colour": "text"
-                },
-                {
-                    "text": "common:response.blurb1",
                     "role": "body",
                     "colour": "text"
                 },
