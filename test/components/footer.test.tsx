@@ -50,7 +50,7 @@ describe("Footer", () => {
 
         for (const footerId of ["footer", "footer-2"]) {
             const icons = screen.getByTestId(footerId).querySelectorAll(".footer-icon svg")
-            expect(icons).toHaveLength(3)
+            expect(icons).toHaveLength(2)
             for (const icon of icons) {
                 expect(icon).toHaveAttribute("width", "25px")
                 expect(icon).toHaveAttribute("height", "25px")
