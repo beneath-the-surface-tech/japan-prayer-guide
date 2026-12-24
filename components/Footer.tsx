@@ -2,7 +2,6 @@ import React from "react"
 import Container from "react-bootstrap/Container"
 import Row from "react-bootstrap/Row"
 import { BsInstagram, BsYoutube } from "react-icons/bs"
-import { FaAmazon } from "react-icons/fa"
 import Link from "next/link"
 import { Col } from "react-bootstrap"
 import { Trans, useTranslation } from "next-i18next"
@@ -12,7 +11,6 @@ import craneLogo from "../public/wire-logo.png"
 export default function Footer() {
     const { t, i18n } = useTranslation("common")
     const youtubeUrl: string = t("footer.youtubeUrl", "")
-    const amazonUrl: string = t("footer.amazonUrl", "")
     const instaUrl: string = t("footer.instaUrl", "")
     const isJapanese = i18n.language.startsWith("ja")
     const copyright = t("footer.copyright", { year: new Date().getFullYear() })
@@ -47,14 +45,6 @@ export default function Footer() {
                                 aria-label="YouTube"
                             >
                                 <BsYoutube size="25px" />
-                            </a>
-                            <a
-                                className="text-white footer-icon"
-                                href={amazonUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <FaAmazon size="25px" />
                             </a>
                             <a
                                 className="text-white footer-icon"
@@ -115,15 +105,6 @@ export default function Footer() {
                                     rel="noopener noreferrer"
                                 >
                                     <BsYoutube size="25px" />
-                                </a>
-                                <a
-                                    className="text-white footer-icon"
-                                    href={amazonUrl}
-                                    aria-label="Amazon"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    <FaAmazon size="25px" />
                                 </a>
                                 <a
                                     className="text-white footer-icon"
