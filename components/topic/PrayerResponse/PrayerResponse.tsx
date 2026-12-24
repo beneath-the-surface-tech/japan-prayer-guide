@@ -21,8 +21,7 @@ const PrayerResponse = ({ topicTrans }: { topicTrans: TFunction }) => {
                 </h2>
                 <p className="mt-3">
                     <Trans t={common} i18nKey="response.blurb0" />
-                </p>
-                <p>
+                    {" "}
                     <Trans t={common} i18nKey="response.blurb1" />
                 </p>
 

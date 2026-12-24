@@ -22,8 +22,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
             class="mt-3"
           >
             response.blurb0
-          </p>
-          <p>
+             
             response.blurb1
           </p>
           <h3
@@ -116,8 +115,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
           class="mt-3"
         >
           response.blurb0
-        </p>
-        <p>
+           
           response.blurb1
         </p>
         <h3
