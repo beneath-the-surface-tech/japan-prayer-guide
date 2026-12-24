@@ -12,11 +12,11 @@ import { LowHighImage } from "../components/LowHighImage"
 import Image from "next/image"
 import bannerHeroHighRes from "../public/photos/home/hp_hero.png"
 import bannerHeroLowRes from "../public//photos/home/hp_hero_LowRes.jpg"
-import btsCrane from "../public/photos/home/hp_crane.png"
 import coverEN from "../public/photos/home/hp_cover-en.jpg"
 import coverJA from "../public/photos/home/hp_cover-ja.jpg"
 import * as nextI18nextConfig from "../next-i18next.config"
 import AppHeader from "../components/common/AppHeader"
+import { shareImages } from "@/lib/shareImage"
 
 const carouselImages: { src: string; title: string }[] = [
     {
@@ -34,8 +34,6 @@ const carouselImages: { src: string; title: string }[] = [
 ]
 
 export const getStaticProps = async ({ locale }: { locale: string }) => {
-    // schedule is from featured-topics.json
-    // minor comment for test
     const featuredTopicRef: string = "topics/" + getFeaturedTopic(getSchedule())
 
     return {
@@ -61,12 +59,7 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
 
     return (
         <div>
-            <AppHeader
-                title={webpageTitle}
-                description={metaDescription}
-                pageType="website"
-                image={bannerHeroHighRes.src}
-            />
+            <AppHeader title={webpageTitle} description={metaDescription} pageType="website" image={shareImages.home} />
 
             <main id="home" role="main">
                 <ToggleHeader />
@@ -210,13 +203,12 @@ const Home = ({ featuredTopicRef }: { featuredTopicRef: string }) => {
                 {/* Beneath the Surface initiative - About snippet */}
                 <div className="w-100 bg-grey-7 p-3 p-md-5 d-flex flex-column align-items-center">
                     <div className="d-flex gap-3 align-items-center justify-content-center w-100 mt-2 mb-1 pb-1">
-                        <Image alt="BTS Crane" src={btsCrane} className="home-logo-crane" />
                         <Image
-                            alt="BTS Logo"
-                            src={`/photos/home/hp_logo_${i18n.language}.png`}
-                            width="238"
-                            height="64"
-                            className="home-logo-text"
+                            alt={i18n.language === "ja" ? "御心が地にもなるように" : "Beneath the Surface"}
+                            src={`/photos/home/hp_logo_${i18n.language === "ja" ? "ja" : "en"}.svg`}
+                            width={i18n.language === "ja" ? 286 : 350}
+                            height={96}
+                            className={`home-logo home-logo-${i18n.language === "ja" ? "ja" : "en"}`}
                         />
                     </div>
                     <div className="home-common-blurb common-p text-center text-white my-3 w-100">

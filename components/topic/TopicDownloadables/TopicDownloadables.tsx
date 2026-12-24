@@ -40,8 +40,11 @@ export default function TopicDownloadables({ topicTrans }: downloadProps) {
                     photographyUrl={photographyUrl}
                     pdfUrl={pdfUrl}
                     slidesUrl={slidesUrl}
-                    rowCount={4}
+                    infographicsLabel={t("downloads.topicInfographicsLabel")}
+                    pdfLabel={t("downloads.topicPdfLabel")}
+                    rowCount={1}
                     smRowCount={1}
+                    xlRowCount={4}
                 />
             </Container>
             <Link

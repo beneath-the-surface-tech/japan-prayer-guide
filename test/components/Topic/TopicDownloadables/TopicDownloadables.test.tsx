@@ -67,7 +67,7 @@ describe("Topic Downloadables", () => {
         expect(topicDownloadablesTitle).toHaveClass("text-primary", "mt-4", "mb-3", "fw-bold")
 
         expect(topicDownloadablesLinks.length).toBe(4)
-        expect(topicDownloadablesLinks[0]).toHaveTextContent("downloads.infographicsLabel")
+        expect(topicDownloadablesLinks[0]).toHaveTextContent("downloads.topicInfographicsLabel")
         expect(topicDownloadablesLinks[0]).toHaveClass("col")
         expect(topicDownloadablesLinks[0].children[0].getAttribute("href")).toBe("value")
     })
@@ -86,7 +86,7 @@ describe("Topic Downloadables", () => {
         const { getByText } = render(<TopicDownloadables topicTrans={t} />)
 
         const topicDownloadablesLinks = screen.getByTestId("topic-downloadables-links").children
-        const enabledCard = getByText("downloads.infographicsLabel")
+        const enabledCard = getByText("downloads.topicInfographicsLabel")
         expect(enabledCard.parentNode).not.toHaveClass("disabled")
         expect(topicDownloadablesLinks[0].children[0].getAttribute("href")).toBe("url1")
 

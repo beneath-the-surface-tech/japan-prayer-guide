@@ -1,13 +1,19 @@
 import { mapById } from "./objects"
 import type { PageEntity } from "../entities"
+import { isDevEnvironment, isPagePublished } from "./publishing"
 import fs from "fs/promises"
 import path from "path"
 
+export function findTopicPage(pages: PageEntity[], localePath: string) {
+    const topic = localePath.split("/").slice(1).join("/").replace(".json", "")
+
+    return pages.find((page) => page.path.includes(topic))
+}
+
 export function getTopicLocaleData(pages: PageEntity[], localePath: string) {
     const locale = localePath.split("/").shift()
-    const topic = localePath.split("/").slice(1).join("/").replace(".json", "")
     const pagesMap = mapById(pages)
-    const topicPage = pages.find((page) => page.path.includes(topic))
+    const topicPage = findTopicPage(pages, localePath)
     const topicLocale = topicPage?.topics.find((topic) => topic.locale === locale)
     const relatedPages = topicPage?.relatedPages.map((related) => related.relatedPageId)
     const related = relatedPages?.reduce(
@@ -109,28 +115,26 @@ export async function getTopicsOverviewLocaleData(pages: PageEntity[], localePat
     const pagesSorted = pages.sort((a, b) => parseInt(a.topicNumber) - parseInt(b.topicNumber))
     const cultureTopics = pagesSorted.filter((page) => page.category === "culture")
     const churchTopics = pagesSorted.filter((page) => page.category === "church")
-    const isDevEnv = process.env.IS_DEV_ENV === "true" || isDev
+    const isDevEnv = isDevEnvironment() || isDev
 
     topicOverview.cultureTopics = cultureTopics.map((topic) => {
         const topicLocale = topic.topics.find((topic) => topic.locale === locale)
-        const isDevLive = typeof topic.isDevLive === "boolean" ? topic.isDevLive : topic.isLive
 
         return {
             label: topicLocale?.title,
             link: topic.path,
-            disabled: isDevEnv ? !isDevLive : !topic.isLive,
+            disabled: !isPagePublished(topic, isDevEnv),
             image: topic.heroPhoto,
             blurDataUrl: topic.blurDataUrl ? topic.blurDataUrl : "none",
         }
     })
     topicOverview.churchTopics = churchTopics.map((topic) => {
         const topicLocale = topic.topics.find((topic) => topic.locale === locale)
-        const isDevLive = typeof topic.isDevLive === "boolean" ? topic.isDevLive : topic.isLive
 
         return {
             label: topicLocale?.title,
             link: topic.path,
-            disabled: isDevEnv ? !isDevLive : !topic.isLive,
+            disabled: !isPagePublished(topic, isDevEnv),
             image: topic.heroPhoto,
             blurDataUrl: topic.blurDataUrl ? topic.blurDataUrl : "none",
         }

@@ -62,4 +62,14 @@ describe("Responding in Prayer", () => {
         expect(feedbackSubmit).toHaveClass("fw-bold", "px-3", "btn", "btn-outline-primary")
         expect(feedbackSubmit?.textContent).toBe("response.feedbackSubmit")
     })
+
+    test("Renders the response invitation as one paragraph", () => {
+        render(<PrayerResponse topicTrans={jest.fn() as any} />)
+        const responseSection = screen.getByTestId("prayer-response")
+        const blurb = responseSection.querySelector("h2")?.nextElementSibling
+
+        expect(blurb?.tagName).toBe("P")
+        expect(blurb?.textContent).toBe("response.blurb0 response.blurb1")
+        expect(blurb?.nextElementSibling?.tagName).toBe("H3")
+    })
 })

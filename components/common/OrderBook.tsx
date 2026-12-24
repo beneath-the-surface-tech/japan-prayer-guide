@@ -191,19 +191,19 @@ export function OrderBookV2() {
             <Container className="home-order-section bg-grey-1 d-flex flex-column align-items-center px-4">
                 <Link
                     className="fs-5 japan-order bg-grey-1 text-center text-secondary-5 border-secondary-5 fw-bold fs-5 mb-1 mt-4 p-2 text-decoration-none border rounded"
-                    href="https://frikirken.no/bonnekampanje-for-japan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <Trans t={t} i18nKey="order.learnMore" />
-                </Link>
-                <Link
-                    className="fs-4 text-secondary-5 fw-bold text-decoration-underline mt-1 mb-1"
                     href="https://frikirken.no/site/frikirken.no/files/under-overflaten.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
                     <Trans t={t} i18nKey="order.downloadThePDF" />
+                </Link>
+                <Link
+                    className="fs-4 text-secondary-5 fw-bold text-decoration-underline mt-1 mb-1"
+                    href="https://frikirken.no/bonnekampanje-for-japan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <Trans t={t} i18nKey="order.learnMore" />
                 </Link>
                 <h2 className="text-black fs-5 mb-2 d-flex align-items-center gap-1 mt-1 mb-4 font-italic">
                     <Trans t={t} i18nKey="order.norwegianBlurb" />

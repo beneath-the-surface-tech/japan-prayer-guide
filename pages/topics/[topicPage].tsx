@@ -14,6 +14,7 @@ import RelatedContent from "../../components/topic/RelatedContent/RelatedContent
 import nextI18nextConfig from "../../next-i18next.config"
 import { ReferencesSection } from "@/components/topic/References/References"
 import AppHeader from "../../components/common/AppHeader"
+import { topicShareImage } from "@/lib/shareImage"
 import Link from "next/link"
 import Timeline from "../../components/topic/Timeline/Timeline"
 
@@ -61,6 +62,12 @@ export const getStaticProps: GetStaticProps = async ({ params, locale }) => {
         return {
             props: {},
         }
+    }
+
+    // Only published topics are listed by the topic-paths API; anything else (e.g. a draft page) is a 404.
+    const topicPaths: string[] = await fetch(`${BASE_URL}/api/topic-paths`).then((response) => response.json())
+    if (!topicPaths.some((topicPath) => topicPath.endsWith(`/${params.topicPage}`))) {
+        return { notFound: true, revalidate: 1 }
     }
 
     // const topicId: string = params.topicPage
@@ -112,6 +119,7 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
     const uncropped: any[] = t("uncroppedPhotos", { returnObjects: true }) as any[]
 
     const heroPhoto: string = t("heroPhoto")
+    const shareImage = topicShareImage(heroPhoto)
     const heroFocus: string = t("heroFocus")
 
     const quote: string = t("quote.content")
@@ -145,7 +153,13 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
 
     return (
         <>
-            <AppHeader title={title} description={title} pageType="article" image={heroPhoto} />
+            <AppHeader
+                title={title}
+                description={title}
+                pageType="article"
+                image={shareImage ?? heroPhoto}
+                imageIsShareSize={shareImage !== null}
+            />
             <main role="main">
                 {/* Header Component */}
                 <ToggleHeader hideShadow={true} />

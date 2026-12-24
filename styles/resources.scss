@@ -181,11 +181,7 @@
 
                 @include media-breakpoint-down(xl) {
                     margin-top: 12px;
-                    width: 175px;
                     // height: 51px;
-                }
-                @include media-breakpoint-down(sm) {
-                    width: 100%;
                 }
             }
         }
@@ -258,6 +254,10 @@
                 margin-bottom: 1rem;
                 margin-left: auto;
                 margin-right: auto;
+
+                img {
+                    object-position: center -2px;
+                }
 
                 @include media-breakpoint-up(xl) {
                     height: 244px;
