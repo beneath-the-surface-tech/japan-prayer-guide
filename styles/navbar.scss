@@ -56,6 +56,14 @@ div.nav-item.dropdown {
     height: $dropdown-button-height;
 }
 
+.language-dropdown:has(> .nav-link:hover) {
+    border-color: var(--bs-nav-link-hover-color);
+}
+
+.language-dropdown:has(> .nav-link.show:hover) {
+    border-color: var(--bs-navbar-active-color);
+}
+
 #language-switch {
     button.navbar-toggler {
         border: none;
@@ -72,6 +80,14 @@ div.nav-item.dropdown {
             text-underline-offset: 4px;
         }
     }
+}
+
+.language-option-english {
+    font-family: $font-family-secondary !important;
+}
+
+.language-option-japanese {
+    font-family: $font-family-ja !important;
 }
 
 .selected-nav-link {
