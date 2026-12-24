@@ -74,6 +74,10 @@ div.nav-item.dropdown {
     }
 }
 
+.language-option-english {
+    font-family: $font-family-secondary !important;
+}
+
 .selected-nav-link {
     font-weight: 800;
     text-decoration: underline #4592cf 2px;

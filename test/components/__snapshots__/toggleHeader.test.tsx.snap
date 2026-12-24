@@ -158,7 +158,7 @@ exports[`ToggleHeader Snapshot test 1`] = `
                       type="button"
                     >
                       <a
-                        class="ms-auto text-white "
+                        class="ms-auto text-white language-option-english "
                         data-testid="link-english"
                         href="#english"
                         role="button"
@@ -369,7 +369,7 @@ exports[`ToggleHeader Snapshot test 1`] = `
                     type="button"
                   >
                     <a
-                      class="ms-auto text-white "
+                      class="ms-auto text-white language-option-english "
                       data-testid="link-english"
                       href="#english"
                       role="button"

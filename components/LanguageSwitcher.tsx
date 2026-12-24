@@ -36,7 +36,7 @@ const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({ onClickFunc }) => {
                     href="#english"
                     role="button"
                     onClick={() => actualOnClick("en")}
-                    className={`ms-auto text-white ${router.locale === "en" ? "active-language-link" : ""}`}
+                    className={`ms-auto text-white language-option-english ${router.locale === "en" ? "active-language-link" : ""}`}
                     data-testid="link-english"
                 >
                     English

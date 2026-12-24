@@ -164,7 +164,11 @@ const ToggleHeader: React.FC<HeaderProp> = ({ hideShadow = false }: HeaderProp) 
                                 </NavDropdown>
                             ) : (
                                 <NavDropdown title="日本語" className="d-none d-xl-flex align-items-center">
-                                    <NavDropdown.Item href="" onClick={() => handleLanguageChange("en")}>
+                                    <NavDropdown.Item
+                                        href=""
+                                        className="language-option-english"
+                                        onClick={() => handleLanguageChange("en")}
+                                    >
                                         English
                                     </NavDropdown.Item>
                                 </NavDropdown>
