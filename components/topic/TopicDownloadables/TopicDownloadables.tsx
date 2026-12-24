@@ -27,10 +27,13 @@ export default function TopicDownloadables({ topicTrans }: downloadProps) {
         >
             <div className="my-md-2"></div>
             <Container className="mb-3 mb-md-0">
-                <h2 data-testid={"topic-downloadables-title"} className="fw-bold text-primary mt-4 mb-3">
+                <h2
+                    data-testid={"topic-downloadables-title"}
+                    className="type-section-title text-primary-blue mt-4 mb-3"
+                >
                     <Trans t={t} i18nKey="downloads.title" />
                 </h2>
-                <p>
+                <p className="type-body">
                     <Trans t={t} i18nKey="downloads.description" />
                 </p>
             </Container>
@@ -55,10 +58,7 @@ export default function TopicDownloadables({ topicTrans }: downloadProps) {
                 target="_blank"
                 rel="noopener noreferrer"
             >
-                <Button
-                    className="align-self-center w-100 mt-4 px-3 text-white bg-secondary-5 border-secondary-5 fw-bold fs-4 border-0"
-                    variant="primary"
-                >
+                <Button className="align-self-center w-100 mt-4" variant="primary">
                     <Trans t={t} i18nKey="downloads.downloadAllBtn" />
                 </Button>
             </Link>

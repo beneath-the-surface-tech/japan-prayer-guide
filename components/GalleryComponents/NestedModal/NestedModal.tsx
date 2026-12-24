@@ -45,7 +45,7 @@ export const NestedModal = ({ images, subTitle, galleryTitle, imageText }: Neste
     return (
         <div>
             <div className="container" style={{ marginTop: "12px" }}>
-                <p className="gallerySubtitle">{subTitle}</p>
+                <p className="type-body gallerySubtitle">{subTitle}</p>
                 <Row className="galleryContainer" xl={4} sm={2} md={2} xs={2}>
                     {[...images].splice(0, 4).map((item, index) => {
                         if (index !== 3) {
@@ -74,7 +74,7 @@ export const NestedModal = ({ images, subTitle, galleryTitle, imageText }: Neste
                                         alt={item?.alt || item.title}
                                     />
                                     <div className="galleryMoreOverlay">
-                                        <div className="galleryMoreNumber">{`+${images.length - 3}`}</div>
+                                        <div className="type-page-title text-white">{`+${images.length - 3}`}</div>
                                     </div>
                                 </div>
                             )

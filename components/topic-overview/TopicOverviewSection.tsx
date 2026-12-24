@@ -27,7 +27,7 @@ export const TopicOverviewSection = ({ title, section, topics }: TopicOverviewPr
     return (
         <section>
             <Container id={section} className="no-max-container mt-4 mt-md-4">
-                <h1 className="topic-nav-section-title text-primary pt-4 px-1 px-md-2 mb-0">
+                <h1 className="type-section-title text-primary-blue pt-4 px-1 px-md-2 mb-0">
                     <Trans>{title}</Trans>
                 </h1>
             </Container>
@@ -73,7 +73,7 @@ export const TopicOverviewSection = ({ title, section, topics }: TopicOverviewPr
                                             )}
                                         </div>
                                         <Card.Body className="d-flex topic-nav-card-title p-0">
-                                            <p className={"m-0 " + (!isDisabled ? "" : "text-grey-6")}>
+                                            <p className={"type-body m-0 " + (!isDisabled ? "" : "text-grey-6")}>
                                                 <Trans>{topic.label}</Trans>
                                             </p>
                                         </Card.Body>

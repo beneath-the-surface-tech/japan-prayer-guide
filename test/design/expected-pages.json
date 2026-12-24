@@ -1,0 +1,978 @@
+{
+    "about": "Which role and colour each piece of text should have, one entry per row of Sheet1 in the design sheet. \"text\" is the wording key, so the check works in English and Japanese. Changing an entry changes the official design, so ask first. Adding an entry for new text is fine.",
+    "pages": [
+        {
+            "name": "Home",
+            "path": "/",
+            "items": [
+                {
+                    "text": "home:heroSubheading",
+                    "role": "hero-eyebrow",
+                    "colour": "white"
+                },
+                {
+                    "text": "home:heroHeading",
+                    "role": "hero-title",
+                    "colour": "white"
+                },
+                {
+                    "text": "home:titleButton",
+                    "button": "primary",
+                    "within": "#heroBannerSection"
+                },
+                {
+                    "text": "home:introText1",
+                    "role": "lead-quote",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "home:bibleVerse",
+                    "role": "verse",
+                    "colour": "white"
+                },
+                {
+                    "text": "home:bibleRef",
+                    "role": "verse-source",
+                    "colour": "white"
+                },
+                {
+                    "text": "home:introText2Subheading",
+                    "role": "section-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:introText2a",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:introText2b",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:featuredTopicTitle",
+                    "role": "section-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic:title",
+                    "role": "subsection-title",
+                    "colour": "text",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:prayerSummary.subtitle",
+                    "role": "card-label",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "topic:prayerSummary",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:prayerSummary.readMore",
+                    "button": "secondary",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:prayerSummary.viewAll",
+                    "role": "link-small",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "home:purchaseTitle",
+                    "role": "section-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:purchaseBlurb",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:purchasePreview",
+                    "role": "link",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "common:order.titleV2",
+                    "role": "subsection-title",
+                    "colour": "grey-7"
+                },
+                {
+                    "text": "common:order.blurbV2",
+                    "role": "label",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "home:downloadTitle",
+                    "role": "section-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:downloadBlurb",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "home:comingSoon",
+                    "button": "primary"
+                },
+                {
+                    "text": "home:learnBlurb",
+                    "role": "body",
+                    "colour": "white"
+                },
+                {
+                    "text": "home:learnMoreAbout",
+                    "button": "secondary-white"
+                }
+            ],
+            "states": [
+                {
+                    "open": "order-en",
+                    "items": [
+                        {
+                            "text": "common:order.blurb",
+                            "role": "label",
+                            "colour": "primary-blue"
+                        },
+                        {
+                            "text": "common:order.regions.*.text",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.prompt",
+                            "role": "link",
+                            "colour": "secondary-5"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ja",
+                    "items": [
+                        {
+                            "text": "common:order.warning",
+                            "role": "small",
+                            "colour": "text"
+                        },
+                        {
+                            "text": "common:order.form",
+                            "button": "primary"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ch",
+                    "items": [
+                        {
+                            "text": "common:order.learnMoreAndOrder",
+                            "button": "primary"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ga",
+                    "items": [
+                        {
+                            "text": "common:order.learnMoreAndOrder",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.viewOnline",
+                            "role": "link",
+                            "colour": "secondary-5"
+                        },
+                        {
+                            "text": "common:order.germanBlurb",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-no",
+                    "items": [
+                        {
+                            "text": "common:order.downloadThePDF",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.learnMore",
+                            "role": "link",
+                            "colour": "secondary-5",
+                            "not": "[data-testid=prayer-points-container]"
+                        },
+                        {
+                            "text": "common:order.norwegianBlurb",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Topics",
+            "path": "/topics/all",
+            "items": [
+                {
+                    "text": "topic-overview:heading",
+                    "role": "page-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic-overview:pageSubtitle.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic-overview:cultureHeading",
+                    "role": "body-strong",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-overview:churchHeading",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-overview:cultureHeading",
+                    "role": "section-title",
+                    "colour": "primary-blue",
+                    "not": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-overview:churchHeading",
+                    "role": "section-title",
+                    "colour": "primary-blue",
+                    "not": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-overview:cultureTopics.*.label",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic-overview:churchTopics.*.label",
+                    "role": "body",
+                    "colour": "text"
+                }
+            ]
+        },
+        {
+            "name": "Booklet",
+            "path": "/booklet",
+            "items": [
+                {
+                    "text": "booklet:heading",
+                    "role": "page-title",
+                    "colour": "white",
+                    "italic": "en"
+                },
+                {
+                    "text": "booklet:subheading",
+                    "role": "minor-title",
+                    "colour": "white",
+                    "italic": "en"
+                },
+                {
+                    "text": "booklet:introText.*",
+                    "role": "body",
+                    "colour": "white"
+                },
+                {
+                    "text": "common:order.titleV2",
+                    "role": "subsection-title",
+                    "colour": "grey-7"
+                },
+                {
+                    "text": "common:order.blurbV2",
+                    "role": "label",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "booklet:prayerRedirectHeading",
+                    "role": "section-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "booklet:prayerRedirectButtonText",
+                    "button": "primary"
+                }
+            ],
+            "states": [
+                {
+                    "open": "order-en",
+                    "items": [
+                        {
+                            "text": "common:order.blurb",
+                            "role": "label",
+                            "colour": "primary-blue"
+                        },
+                        {
+                            "text": "common:order.regions.*.text",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.prompt",
+                            "role": "link",
+                            "colour": "secondary-5"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ja",
+                    "items": [
+                        {
+                            "text": "common:order.warning",
+                            "role": "small",
+                            "colour": "text"
+                        },
+                        {
+                            "text": "common:order.form",
+                            "button": "primary"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ch",
+                    "items": [
+                        {
+                            "text": "common:order.learnMoreAndOrder",
+                            "button": "primary"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-ga",
+                    "items": [
+                        {
+                            "text": "common:order.learnMoreAndOrder",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.viewOnline",
+                            "role": "link",
+                            "colour": "secondary-5"
+                        },
+                        {
+                            "text": "common:order.germanBlurb",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en"
+                        }
+                    ]
+                },
+                {
+                    "open": "order-no",
+                    "items": [
+                        {
+                            "text": "common:order.downloadThePDF",
+                            "button": "primary"
+                        },
+                        {
+                            "text": "common:order.learnMore",
+                            "role": "link",
+                            "colour": "secondary-5",
+                            "not": "[data-testid=prayer-points-container]"
+                        },
+                        {
+                            "text": "common:order.norwegianBlurb",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Resources",
+            "path": "/resources",
+            "items": [
+                {
+                    "text": "resources:heroHeader",
+                    "role": "page-title",
+                    "colour": "white"
+                },
+                {
+                    "text": "resources:heroSubtitle",
+                    "role": "body",
+                    "colour": "white"
+                },
+                {
+                    "text": "resources:copyrightText",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "selector": "a[href*=\"creativecommons.org\"]",
+                    "role": "link-body",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "resources:byMediaHeading",
+                    "role": "subsection-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "resources:byMediaDescriptions.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "common:downloads.infographicsLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.pdfLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.photographyLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.slidesLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "resources:byPrayerVideos",
+                    "role": "link-body",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "resources:byTopicHeading",
+                    "role": "subsection-title",
+                    "colour": "primary-blue",
+                    "not": ".btn"
+                },
+                {
+                    "text": "resources:byTopicDescriptions.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "resources:byTopicBtn",
+                    "button": "primary",
+                    "within": ".btn"
+                },
+                {
+                    "text": "resources:tutHeading",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "resources:tutDescription",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "resources:tut1Heading",
+                    "role": "subsection-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "resources:tut1Descriptions.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "resources:tut2Heading",
+                    "role": "subsection-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "resources:tut2Descriptions.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "resources:referencesHeading",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "resources:referencesDescription",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "resources:bookletRedirectHeading",
+                    "role": "section-title",
+                    "colour": "white"
+                },
+                {
+                    "text": "resources:bookletRedirectButtonText",
+                    "button": "primary"
+                }
+            ]
+        },
+        {
+            "name": "About",
+            "path": "/about",
+            "items": [
+                {
+                    "text": "about:heroSubheader",
+                    "role": "hero-eyebrow",
+                    "colour": "white"
+                },
+                {
+                    "text": "about:heroHeader",
+                    "role": "hero-title",
+                    "colour": "white",
+                    "japaneseRole": "page-title"
+                },
+                {
+                    "text": "about:introTitle",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "about:introBlurb.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "about:contextTitle",
+                    "role": "section-title",
+                    "colour": "primary-blue",
+                    "italic": "en"
+                },
+                {
+                    "text": "about:contextBlurb.*",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "about:bible.content",
+                    "role": "verse",
+                    "colour": "white"
+                },
+                {
+                    "text": "about:bible.passageLocation",
+                    "role": "verse-source",
+                    "colour": "white"
+                },
+                {
+                    "text": "about:inviteTitle",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "about:inviteBlurb",
+                    "role": "body",
+                    "colour": "text"
+                }
+            ]
+        },
+        {
+            "name": "Topic page",
+            "path": "/topics/harmony",
+            "items": [
+                {
+                    "text": "topic:title",
+                    "role": "hero-title",
+                    "colour": "white",
+                    "not": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:prayerSummary.subtitle",
+                    "role": "card-label",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "topic:prayerSummary",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "topic-pages:nav.0.label",
+                    "role": "body-strong",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-pages:nav.1.label",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-pages:nav.2.label",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "common:response.title",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "common:response.blurb0",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "common:response.recordingLabel",
+                    "role": "subsection-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic:title",
+                    "role": "subsection-title",
+                    "colour": "text",
+                    "within": "#prayer-response [data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:response.feedbackLabel",
+                    "role": "subsection-title",
+                    "colour": "text"
+                },
+                {
+                    "placeholder": "textarea[name=message]",
+                    "role": "field",
+                    "colour": "grey-6"
+                },
+                {
+                    "placeholder": "input[name=email]",
+                    "role": "field",
+                    "colour": "grey-6"
+                },
+                {
+                    "text": "common:response.feedbackSubmit",
+                    "button": "secondary"
+                },
+                {
+                    "text": "common:downloads.title",
+                    "role": "section-title",
+                    "colour": "primary-blue",
+                    "within": "#topic-downloads"
+                },
+                {
+                    "text": "common:downloads.description",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "common:downloads.topicInfographicsLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.topicPdfLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.photographyLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.slidesLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.downloadAllBtn",
+                    "button": "primary"
+                },
+                {
+                    "text": "common:relatedTopics.heading",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "common:relatedTopics.viewAll",
+                    "role": "link",
+                    "colour": "secondary-5",
+                    "within": "#related-content-main"
+                },
+                {
+                    "text": "topic:related.labels.*",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "#related-content-main"
+                },
+                {
+                    "text": "topic-pages:previousTopic",
+                    "role": "link",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "topic-pages:nextTopic",
+                    "role": "link",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "topic:quote.content",
+                    "role": "lead-quote",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic:quote.source",
+                    "role": "small",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic:textBody",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic:textBodyAsterisk",
+                    "role": "small",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic-pages:galleryLabel",
+                    "role": "subsection-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic-pages:galleryClickInstructions",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "match": "^\\+\\d+$",
+                    "role": "page-title",
+                    "colour": "white"
+                },
+                {
+                    "text": "topic-pages:factsLabel",
+                    "role": "subsection-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic-pages:references",
+                    "role": "link",
+                    "colour": "secondary-5"
+                }
+            ],
+            "states": [
+                {
+                    "open": "gallery",
+                    "items": [
+                        {
+                            "text": "topic-pages:galleryLabel",
+                            "role": "gallery-title",
+                            "colour": "primary-blue",
+                            "within": "[role=presentation]"
+                        },
+                        {
+                            "text": "topic-pages:galleryImageText",
+                            "role": "small",
+                            "colour": "text",
+                            "within": "[role=presentation]"
+                        }
+                    ]
+                },
+                {
+                    "open": "caption",
+                    "items": [
+                        {
+                            "selector": ".lightbox-body h1",
+                            "role": "caption",
+                            "colour": "text",
+                            "question": 15
+                        }
+                    ]
+                },
+                {
+                    "open": "references",
+                    "items": [
+                        {
+                            "match": "^(References|参考資料)$",
+                            "role": "subsection-title",
+                            "colour": "primary-blue",
+                            "within": "[role=presentation]"
+                        },
+                        {
+                            "selector": ".references-modal h2",
+                            "role": "minor-title",
+                            "colour": "text"
+                        },
+                        {
+                            "selector": ".references-modal p:not(.type-small)",
+                            "role": "body",
+                            "colour": "text"
+                        },
+                        {
+                            "match": "^Listed in order of initial appearance",
+                            "role": "small",
+                            "colour": "text",
+                            "italic": "en",
+                            "language": "en"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Topic page with timeline",
+            "path": "/topics/prayer-for-spiritual-breakthrough",
+            "items": [
+                {
+                    "text": "topic:title",
+                    "role": "hero-title",
+                    "colour": "white",
+                    "not": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:prayerSummary.subtitle",
+                    "role": "card-label",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "topic:prayerSummary",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "topic-pages:nav.0.label",
+                    "role": "body-strong",
+                    "colour": "secondary-5",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-pages:nav.1.label",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "topic-pages:nav.2.label",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "[data-testid=topic-nav-links]"
+                },
+                {
+                    "text": "common:response.title",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "common:response.blurb0",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "common:response.recordingLabel",
+                    "role": "subsection-title",
+                    "colour": "text"
+                },
+                {
+                    "text": "topic:title",
+                    "role": "subsection-title",
+                    "colour": "text",
+                    "within": "#prayer-response [data-testid=prayer-points-container]"
+                },
+                {
+                    "text": "common:response.feedbackLabel",
+                    "role": "subsection-title",
+                    "colour": "text"
+                },
+                {
+                    "placeholder": "textarea[name=message]",
+                    "role": "field",
+                    "colour": "grey-6"
+                },
+                {
+                    "placeholder": "input[name=email]",
+                    "role": "field",
+                    "colour": "grey-6"
+                },
+                {
+                    "text": "common:response.feedbackSubmit",
+                    "button": "secondary"
+                },
+                {
+                    "text": "common:downloads.title",
+                    "role": "section-title",
+                    "colour": "primary-blue",
+                    "within": "#topic-downloads"
+                },
+                {
+                    "text": "common:downloads.description",
+                    "role": "body",
+                    "colour": "text"
+                },
+                {
+                    "text": "common:downloads.topicInfographicsLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.topicPdfLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.photographyLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.slidesLabel",
+                    "button": "resource"
+                },
+                {
+                    "text": "common:downloads.downloadAllBtn",
+                    "button": "primary"
+                },
+                {
+                    "text": "common:relatedTopics.heading",
+                    "role": "section-title",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "common:relatedTopics.viewAll",
+                    "role": "link",
+                    "colour": "secondary-5",
+                    "within": "#related-content-main"
+                },
+                {
+                    "text": "topic:related.labels.*",
+                    "role": "body",
+                    "colour": "text",
+                    "within": "#related-content-main"
+                },
+                {
+                    "text": "topic-pages:previousTopic",
+                    "role": "link",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "topic-pages:nextTopic",
+                    "role": "link",
+                    "colour": "secondary-5"
+                },
+                {
+                    "text": "topic:quote.content",
+                    "role": "lead-quote",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic:quote.source",
+                    "role": "small",
+                    "colour": "primary-blue"
+                },
+                {
+                    "text": "topic-pages:references",
+                    "role": "link",
+                    "colour": "secondary-5"
+                }
+            ]
+        }
+    ]
+}

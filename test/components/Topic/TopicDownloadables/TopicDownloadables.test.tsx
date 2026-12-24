@@ -64,7 +64,7 @@ describe("Topic Downloadables", () => {
         expect(topicDownloadablesCont).toHaveClass("d-flex", "flex-column", "my-3")
 
         expect(topicDownloadablesTitle).toHaveTextContent("downloads.title")
-        expect(topicDownloadablesTitle).toHaveClass("text-primary", "mt-4", "mb-3", "fw-bold")
+        expect(topicDownloadablesTitle).toHaveClass("type-section-title", "text-primary-blue", "mt-4", "mb-3")
 
         expect(topicDownloadablesLinks.length).toBe(4)
         expect(topicDownloadablesLinks[0]).toHaveTextContent("downloads.topicInfographicsLabel")

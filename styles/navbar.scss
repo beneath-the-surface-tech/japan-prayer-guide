@@ -52,7 +52,6 @@ $dropdown-button-height: 34px;
 div.nav-item.dropdown {
     border-radius: 0.25rem;
     border: 1px solid $secondary-5;
-    font-family: $font-family-secondary;
     height: $dropdown-button-height;
 }
 
@@ -71,7 +70,6 @@ div.nav-item.dropdown {
     }
 
     a {
-        font-family: $font-family-secondary;
         text-decoration: none;
 
         &.active-language-link {
@@ -82,12 +80,13 @@ div.nav-item.dropdown {
     }
 }
 
+// Each language is written in its own font, whichever language the page is in
 .language-option-english {
-    font-family: $font-family-secondary !important;
+    font-family: $font-heading !important;
 }
 
 .language-option-japanese {
-    font-family: $font-family-ja !important;
+    font-family: $font-japanese !important;
 }
 
 .selected-nav-link {

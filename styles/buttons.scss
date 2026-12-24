@@ -1,0 +1,89 @@
+// The buttons in the design system ("Button styles" tab of the design sheet).
+//
+//   Primary Medium     btn btn-primary     <Button variant="primary"> or <Link className="btn btn-primary">
+//   Secondary (Navy)   btn btn-secondary   Medium
+//   Secondary (White)  btn btn-secondary-white   Medium, for dark backgrounds
+//   Resource           btn btn-resource    Large, Medium or Small, depending on the screen
+//
+// Tertiary buttons are text links: use the type-link roles. The sheet's other sizes are not used on
+// any page, so they are not built. Bootstrap still handles keyboard focus and switching states.
+
+// Not in the sheet: the focus ring the site has always had, for people using a keyboard
+$button-focus-ring: 38, 67, 125;
+
+@mixin design-button($text, $background, $border) {
+    @include type-role("label");
+
+    --bs-btn-padding-x: 24px;
+    --bs-btn-padding-y: 8px;
+    --bs-btn-border-radius: 4px;
+    --bs-btn-color: #{$text};
+    --bs-btn-bg: #{$background};
+    --bs-btn-border-color: #{$border};
+    --bs-btn-focus-shadow-rgb: #{$button-focus-ring};
+    // The sheet has no fading: a disabled button has its own colours
+    --bs-btn-disabled-opacity: 1;
+}
+
+// The sheet has no pressed state, so a pressed button keeps its hover colours
+@mixin design-button-hover($text, $background) {
+    @each $state in (hover, active) {
+        --bs-btn-#{$state}-color: #{$text};
+        --bs-btn-#{$state}-bg: #{$background};
+        --bs-btn-#{$state}-border-color: #{$background};
+    }
+}
+
+@mixin design-button-disabled($text, $background, $border) {
+    --bs-btn-disabled-color: #{$text};
+    --bs-btn-disabled-bg: #{$background};
+    --bs-btn-disabled-border-color: #{$border};
+}
+
+.btn-primary {
+    @include design-button(design-color("white"), design-color("secondary-5"), design-color("secondary-5"));
+    @include design-button-hover(design-color("white"), design-color("primary-blue"));
+    @include design-button-disabled(design-color("white"), design-color("grey-4"), design-color("grey-4"));
+}
+
+.btn-secondary {
+    @include design-button(design-color("secondary-5"), transparent, design-color("secondary-5"));
+    @include design-button-hover(design-color("white"), design-color("secondary-5"));
+    @include design-button-disabled(design-color("secondary-5"), transparent, design-color("grey-4"));
+}
+
+// For dark backgrounds
+.btn-secondary-white {
+    @include design-button(design-color("white"), transparent, design-color("white"));
+    @include design-button-hover(design-color("white"), design-color("secondary-5"));
+    @include design-button-disabled(design-color("grey-5"), transparent, design-color("grey-5"));
+}
+
+.btn-resource {
+    @include design-button(design-color("secondary-5"), design-color("secondary-1"), transparent);
+    // The sheet has no hover for these
+    @include design-button-hover(design-color("secondary-5"), design-color("secondary-1"));
+    // The sheet now says grey-4 for the disabled background, but the text could hardly be read on it
+    // (1.45 to 1). Kept at grey-1 until the design team answers question 16.
+    @include design-button-disabled(design-color("grey-5"), design-color("grey-1"), transparent);
+    @include type-role("body-strong");
+
+    --bs-btn-border-width: 0;
+    --bs-btn-padding-x: 8px;
+    --bs-btn-padding-y: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.1);
+
+    @media (min-width: map-get($type-screens, "tablet")) {
+        --bs-btn-padding-y: 24px;
+    }
+
+    svg {
+        width: 1.75rem;
+        height: 1.75rem;
+        flex-shrink: 0;
+    }
+}

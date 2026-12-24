@@ -53,7 +53,7 @@ const Pager = ({ pages, activeIndex, onPrev, onNext, barDisplay, className }: Pa
                     <div
                         key={`${img.src.src}_${idx}`}
                         className="bar-display"
-                        style={activeIndex === idx ? { backgroundColor: "#285ABD" } : { backgroundColor: "#D6DDE6" }}
+                        style={{ backgroundColor: `var(--color-${activeIndex === idx ? "secondary-5" : "grey-3"})` }}
                     />
                 ))}
             </div>

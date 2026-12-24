@@ -53,10 +53,10 @@ function Gallery({
     return (
         <div className="image-gallery">
             <div className="gallery-header">
-                <div className="gallery-title">
+                <div className="gallery-title type-gallery-title text-primary-blue">
                     {galleryTitle}
                     <div className="gallery-divider"></div>
-                    <span className="gallery-number">{imageText}</span>
+                    <span className="type-small text-body">{imageText}</span>
                 </div>
                 <span className="cursor-pointer" onClick={() => setGallery(false)}>
                     <Cross />

@@ -17,22 +17,7 @@
 @import "./resources.scss";
 @import "./topicPage.scss";
 
-// Language support
-:lang(ja) {
-    font-family: $font-family-ja !important;
-}
-
 // Misc
-
-.placeholder-image {
-    height: 400px;
-    background-color: #868686;
-}
-
-#placeholder-image {
-    height: 400px;
-    background-color: #868686;
-}
 
 .no-max-container {
     @include media-breakpoint-down(xl) {
@@ -43,7 +28,7 @@
 }
 
 .bottom-grey-border {
-    border-bottom: 1px #d6dde6 solid;
+    border-bottom: 1px design-color("grey-3") solid;
 }
 
 .page-section {
@@ -60,14 +45,6 @@
     }
 }
 
-.subheading {
-    font-family: $font-family-base;
-    font-size: 32px;
-
-    @include media-breakpoint-down(lg) {
-        font-size: 24px;
-    }
-    @include media-breakpoint-down(sm) {
-        font-size: 20px;
-    }
-}
+// Text roles come last, so they win over older rules of equal strength
+@import "./type-roles.scss";
+@import "./buttons.scss";

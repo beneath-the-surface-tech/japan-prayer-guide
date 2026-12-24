@@ -1,40 +1,6 @@
 @import "../node_modules/bootstrap/scss/functions";
 @import "../node_modules/bootstrap/scss/variables";
 
-#prayForJapanSection {
-    .offset-pad-bottom {
-        padding-bottom: 10rem !important;
-
-        @include media-breakpoint-up(md) {
-            padding-bottom: 20rem !important;
-        }
-    }
-
-    .offset-up {
-        position: relative;
-        top: -10rem;
-
-        @include media-breakpoint-up(md) {
-            top: -20rem;
-        }
-    }
-
-    .offset-remove-bottom {
-        margin-bottom: -10rem;
-
-        @include media-breakpoint-up(md) {
-            margin-bottom: -20rem;
-        }
-    }
-
-    #placeholder-image {
-        background-color: #868686;
-        @include media-breakpoint-up(xl) {
-            height: 600px;
-        }
-    }
-}
-
 .home-hero {
     z-index: -1;
     width: 100%;
@@ -61,43 +27,23 @@
         max-width: 1128px;
     }
     h1 {
-        font-family: $font-family-secondary;
-        font-size: 60px;
         margin-top: -10px;
         margin-bottom: 30px;
         @include media-breakpoint-down(xl) {
-            font-size: 52px;
             margin-top: -9px;
             margin-bottom: 26px;
         }
         @include media-breakpoint-down(md) {
-            font-size: 40px;
             margin-top: -8px;
             margin-bottom: 22px;
-        }
-    }
-    h2 {
-        font-family: $font-family-secondary;
-        font-size: 34px;
-        @include media-breakpoint-down(xl) {
-            font-size: 32px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 24px;
         }
     }
 }
 
 .home-main-blurb {
     max-width: 1128px;
-    font-size: 28px;
-    font-family: $font-family-secondary;
     @include media-breakpoint-down(xl) {
-        font-size: 24px;
         max-width: 920px;
-    }
-    @include media-breakpoint-down(md) {
-        font-size: 18px;
     }
 }
 
@@ -121,6 +67,7 @@
     }
 
     .home-invite-inner {
+        max-width: 100%;
         max-height: $carousel-image-height;
         aspect-ratio: $carousel-image-ratio + 0.3;
         @include media-breakpoint-down(xl) {
@@ -169,9 +116,6 @@
     }
 }
 
-$home-paragraph-text: 20px;
-$home-paragraph-text-tablet: $home-paragraph-text - 1px;
-$home-paragraph-text-mobile: $home-paragraph-text - 2px;
 .home-verse-container {
     background-image: url('../public/patterns/Waves1.svg');
     background-size: cover;
@@ -180,34 +124,10 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
     @include media-breakpoint-down(lg) {
         background-size: auto
     }
-    h2 {
-        font-family: $font-family-secondary;
-        font-weight: 300;
-    }
-    h3 {
-        text-transform: uppercase;
-        letter-spacing: 1.8px;
-        font-size: 18px;
-        @include media-breakpoint-down(xl) {
-            font-size: 16px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 14px;
-        }
-    }
 }
 
 .home-call-to-action {
     max-width: 900px;
-    p {
-        font-size: $home-paragraph-text;
-        @include media-breakpoint-down(xl) {
-            font-size: $home-paragraph-text-tablet;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: $home-paragraph-text-mobile;
-        }
-    }
 }
 
 #featuredTopicSection {
@@ -229,18 +149,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
         }
     }
 
-    $bullet-point-factor: 1px;
-    .bullet-points-wrapper {
-        li {
-            font-size: $home-paragraph-text;
-            @include media-breakpoint-down(xl) {
-                font-size: $home-paragraph-text-tablet;
-            }
-            @include media-breakpoint-down(md) {
-                font-size: $home-paragraph-text-mobile;
-            }
-        }
-    }
 
     .feature-button {
         width: 100%;
@@ -252,7 +160,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
 
     .feature-button,
     .feature-view-all {
-        font-size: 14px;
         @include media-breakpoint-down(sm) {
             margin-bottom: 8px;
         }
@@ -279,9 +186,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
             width: 169px;
         }
     }
-    a {
-        font-weight: 700;
-    }
 }
 
 .home-order-section {
@@ -289,15 +193,12 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
     gap: 14px;
     h1 {
         z-index: 2;
-        font-family: $font-family-secondary;
         width: fit-content !important;
-        font-weight: 700;
-        font-size: 24px;
-        @include media-breakpoint-down(xl) {
-            font-size: 20px;
-        }
+    }
+    .order-button {
+        min-width: 208px;
         @include media-breakpoint-down(md) {
-            font-size: 18px;
+            width: 308px;
         }
     }
     .horizontal-bar {
@@ -307,22 +208,6 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
             top: -30px;
         }
     }
-    .region {
-        width: 208px;
-        @include media-breakpoint-down(md) {
-            width: 308px;
-        }
-        border-radius: 4px;
-        padding: 8px 16px;
-    }
-    .japan-order {
-        width: 208px;
-        @include media-breakpoint-down(md) {
-            width: 308px;
-        }
-        border-radius: 4px;
-        padding: 8px 16px;
-    }
 }
 
 .coming-soon-button {
@@ -331,36 +216,8 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
     }
 }
 
-.home-common-h1 {
-    font-size: 40px;
-    font-family: $font-family-secondary;
-    font-weight: 500;
-    @include media-breakpoint-down(xl) {
-        font-size: 32px;
-    }
-    @include media-breakpoint-down(md) {
-        font-size: 24px;
-    }
-}
-
-.common-p {
-    font-size: $home-paragraph-text;
-    @include media-breakpoint-down(xl) {
-        font-size: $home-paragraph-text-tablet;
-    }
-    @include media-breakpoint-down(md) {
-        font-size: $home-paragraph-text-mobile;
-    }
-}
-
 .home-common-blurb {
     max-width: 900px;
-}
-
-.home-download-card {
-    border-radius: 10px;
-    box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.1);
-    aspect-ratio: 1.69;
 }
 
 .home-logo {
@@ -380,7 +237,7 @@ $home-paragraph-text-mobile: $home-paragraph-text - 2px;
 
 .slick-next::before,
 .slick-prev::before {
-    color: black !important;
+    color: design-color("black") !important;
 }
 
 @include media-breakpoint-down(sm) {

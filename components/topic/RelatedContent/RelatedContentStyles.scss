@@ -1,18 +1,6 @@
 #related-content-main {
     position: relative;
-    h1 {
-        font-family: $font-family-secondary;
-    }
-    a {
-        font-family: $font-family-base;
-        color: $secondary-5!important;
-        font-weight: 600;
-    }
-    p {
-        text-decoration: none;
-        color: black;
-        font-weight: 400;
-    }
+
     .related-next,
     .related-prev {
         position: absolute;
@@ -50,7 +38,8 @@
 
 .related-topic-card {
     width: 365px;
-    height: 273px;
+    // Room for a topic name on two lines
+    min-height: 294px;
     box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.1);
     overflow: hidden;
     border-radius: 4px;
@@ -58,7 +47,7 @@
     &.disabled {
         cursor: not-allowed;
         opacity: 0.8;
-        
+
         img {
             filter: grayscale(100%);
         }

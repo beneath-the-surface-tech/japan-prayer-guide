@@ -1,39 +1,37 @@
 @import "../node_modules/bootstrap/scss/functions";
+
+// The design system's definitions
+@import "./tokens/index";
+
+// Set before Bootstrap's own variables, because it works out other values from this one
+$body-color: design-color("text");
+
 @import "../node_modules/bootstrap/scss/variables";
 
 // ------------------------
 // Bootstrap overrides
 // ------------------------
 
-// theme colors - include here also used in scss
-$primary: #002266;
-$secondary: #74b6ff;
-$secondary-5: #285abd;
-$grey-1: #f5f7fb;
-$grey-2: #ebf0f6;
-$grey-4: #bcc3cf;
-$grey-6: #727c96;
-$grey-7: #505c7c;
-$grey-8: #343F63;
+// Short names for the colours used in stylesheets
+$primary: design-color("primary-blue");
+$secondary: design-color("secondary-4");
+$secondary-5: design-color("secondary-5");
+$grey-1: design-color("grey-1");
+$grey-2: design-color("grey-2");
+$grey-4: design-color("grey-4");
+$grey-6: design-color("grey-6");
+$grey-7: design-color("grey-7");
+$grey-8: design-color("grey-8");
 
-// custom theme map - if set here, will be available as bootstrap theme, e.g, text-primary-blue
-$custom-colors: (
-    "primary": $primary,
-    "primary-blue": #002266,
-    "primary-dark": #2b2f37,
-    "secondary": $secondary,
-    "secondary-1": #f2f4f9,
-    "secondary-2": #dfeeff,
-    "secondary-3": #acd2ff,
-    "secondary-4": #74b6ff,
-    "secondary-5": $secondary-5,
-    "tertiary": #f46b59,
-    "grey-1": $grey-1,
-    "grey-2": $grey-2,
-    "grey-4": $grey-4,
-    "grey-6": $grey-6,
-    "grey-7": #505c7c,
-    "grey-9": #1e2951,
+// Colours that get Bootstrap classes, e.g. text-primary-blue, bg-grey-2.
+// "text", "black" and "white" are left out: Bootstrap already has classes for them.
+$custom-colors: map-merge(
+    (
+        "primary": $primary,
+        "secondary": $secondary,
+        "primary-dark": design-color("text"),
+    ),
+    map-remove($design-colors, "text", "black", "white")
 );
 // Merge custom to theme & regenerate
 $theme-colors: map-merge($theme-colors, $custom-colors);
@@ -51,11 +49,9 @@ $font-sizes: (
     6: 0.8rem,
 );
 
-// Proxima Nova / Open Sans - sub-heading, body copy, quote source
-// Adelle / Aleo - heading, quote body
-$font-family-base: "Proxima Nova", "Open Sans", "sans-serif";
-$font-family-secondary: "Aleo", "adelle", "serif";
-$font-family-ja: "Noto Sans JP", "Noto Sans", "Open Sans", "sans-serif";
+// The fonts are in tokens/_fonts.scss. These switch to the Japanese font on Japanese pages.
+$font-family-base: var(--font-body);
+$font-family-secondary: var(--font-heading);
 
 // From design library, please prefer media-breakpoint-up/down/only/between to target certain breakpoints
 // See also: https://getbootstrap.com/docs/5.2/layout/breakpoints/#media-queries
@@ -71,7 +67,3 @@ $grid-breakpoints: (
     xl: 1280px,
     xxl: 1440px,
 );
-
-$paragraph-text: 20px;
-$paragraph-text-tablet: $paragraph-text - 2px;
-$paragraph-text-mobile: $paragraph-text - 2px;

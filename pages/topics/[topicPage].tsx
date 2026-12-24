@@ -173,7 +173,7 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
                         style={{ objectPosition: heroFocus }}
                     />
                     <Container className="d-flex flex-column align-items-start justify-content-end h-100 py-5 px-0">
-                        <h1 className="text-white px-3 hero-title">{t("title")}</h1>
+                        <h1 className="type-hero-title text-white px-3 hero-title">{t("title")}</h1>
                         <PrayerPoints topicTrans={t} displayStyle={PrayerDisplayStyle.TopicTop} />
                     </Container>
                 </div>
@@ -187,10 +187,10 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
                             id="about-topic"
                             className="d-flex flex-column justify-content-center align-items-center py-4 mt-4"
                         >
-                            <p className="text-primary-blue quote text-center">
+                            <p className="type-lead-quote text-primary-blue text-center">
                                 <Trans t={t} i18nKey="quote.content" />
                             </p>
-                            <p className="text-primary-blue fs-5 text-center">
+                            <p className="type-small text-primary-blue text-center">
                                 <Trans t={t} i18nKey="quote.source" />
                             </p>
                         </Container>
@@ -198,10 +198,10 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
                         <div style={{ height: "40px" }} />
                     )}
 
-                    <Container className="main-content mt-0">
+                    <Container className="type-prose mt-0">
                         <div dangerouslySetInnerHTML={{ __html: textContent }} />
                     </Container>
-                    <Container className="fs-5">
+                    <Container className="type-small">
                         {textAsterisk !== "textBodyAsterisk" && (
                             <div dangerouslySetInnerHTML={{ __html: textAsterisk }} />
                         )}
@@ -274,7 +274,7 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
                     <Link
                         href={previousPath}
                         locale={i18n.language}
-                        className="prev-next-topic d-flex align-items-center gap-2 fw-bold text-decoration-underline text-secondary-5 cursor-pointer"
+                        className="prev-next-topic type-link d-flex align-items-center gap-2 text-secondary-5 cursor-pointer"
                     >
                         <Image alt="left arrow" src="/icons/arrow-left-s-line.svg" height={28} width={28} />
                         {previousText}
@@ -282,7 +282,7 @@ export default function TopicPage({ localeRef }: { localeRef: string }) {
                     <Link
                         href={nextPath}
                         locale={i18n.language}
-                        className="prev-next-topic d-flex align-items-center gap-2 fw-bold text-decoration-underline text-secondary-5 cursor-pointer"
+                        className="prev-next-topic type-link d-flex align-items-center gap-2 text-secondary-5 cursor-pointer"
                     >
                         {nextText}
                         <Image alt="right arrow" src="/icons/arrow-right-s-line.svg" height={28} width={28} />

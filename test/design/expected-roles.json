@@ -1,0 +1,235 @@
+{
+    "about": "What each text role should look like, copied by hand from the design sheet. Do not copy these from styles/tokens: this file is what catches a mistake there. Changing a value changes the official design, so ask first.",
+    "notInTheSheet": "lineHeight: 1.2 for headings and 1.5 for body text, confirmed by the design team on 23 December 2026.",
+    "startsAt": {
+        "tablet": 431,
+        "desktop": 769
+    },
+    "lineHeight": {
+        "Aleo": 1.2,
+        "Open Sans": 1.5,
+        "verse-source": 1.2
+    },
+    "japaneseFont": "Noto Sans JP",
+    "colours": {
+        "text": "#2b2f37",
+        "primary-blue": "#002266",
+        "secondary-5": "#285abd",
+        "secondary-4": "#74b6ff",
+        "secondary-3": "#acd2ff",
+        "secondary-2": "#dfeeff",
+        "secondary-1": "#f2f4f9",
+        "tertiary": "#f46b59",
+        "grey-1": "#f5f7fb",
+        "grey-2": "#ebf0f6",
+        "grey-3": "#d6dde6",
+        "grey-4": "#bcc3cf",
+        "grey-5": "#9ba2b0",
+        "grey-6": "#727c96",
+        "grey-7": "#505c7c",
+        "grey-8": "#343f63",
+        "grey-9": "#1e2951",
+        "black": "#000000",
+        "white": "#ffffff"
+    },
+    "roles": {
+        "hero-eyebrow": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 22,
+                "tablet": 24,
+                "desktop": 34
+            }
+        },
+        "hero-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 40,
+                "tablet": 52,
+                "desktop": 60
+            }
+        },
+        "page-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 32,
+                "tablet": 40,
+                "desktop": 48
+            }
+        },
+        "section-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 24,
+                "tablet": 32,
+                "desktop": 40
+            }
+        },
+        "subsection-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 20,
+                "tablet": 22,
+                "desktop": 24
+            }
+        },
+        "minor-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 18,
+                "tablet": 20,
+                "desktop": 22
+            }
+        },
+        "card-label": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 18,
+                "tablet": 20,
+                "desktop": 20
+            }
+        },
+        "gallery-title": {
+            "font": "Aleo",
+            "weight": 700,
+            "sizes": {
+                "mobile": 18,
+                "tablet": 18,
+                "desktop": 18
+            }
+        },
+        "lead-quote": {
+            "font": "Aleo",
+            "weight": 400,
+            "sizes": {
+                "mobile": 18,
+                "tablet": 24,
+                "desktop": 28
+            },
+            "lineHeights": {
+                "mobile": 26,
+                "tablet": 34,
+                "desktop": 42
+            }
+        },
+        "verse": {
+            "font": "Aleo",
+            "weight": 400,
+            "sizes": {
+                "mobile": 18,
+                "tablet": 20,
+                "desktop": 24
+            },
+            "lineHeights": {
+                "mobile": 26,
+                "tablet": 28,
+                "desktop": 34
+            },
+            "italic": true
+        },
+        "verse-source": {
+            "font": "Open Sans",
+            "weight": 600,
+            "sizes": {
+                "mobile": 14,
+                "tablet": 16,
+                "desktop": 18
+            }
+        },
+        "body": {
+            "font": "Open Sans",
+            "weight": 400,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 18,
+                "desktop": 20
+            }
+        },
+        "body-strong": {
+            "font": "Open Sans",
+            "weight": 700,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 18,
+                "desktop": 20
+            }
+        },
+        "label": {
+            "font": "Open Sans",
+            "weight": 700,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 16,
+                "desktop": 16
+            }
+        },
+        "field": {
+            "font": "Open Sans",
+            "weight": 400,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 16,
+                "desktop": 16
+            }
+        },
+        "small": {
+            "font": "Open Sans",
+            "weight": 400,
+            "sizes": {
+                "mobile": 14,
+                "tablet": 14,
+                "desktop": 14
+            }
+        },
+        "caption": {
+            "font": "Open Sans",
+            "weight": 400,
+            "sizes": {
+                "mobile": 12,
+                "tablet": 12,
+                "desktop": 12
+            }
+        },
+        "link-body": {
+            "font": "Open Sans",
+            "weight": 600,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 18,
+                "desktop": 20
+            },
+            "underline": true
+        },
+        "link": {
+            "font": "Open Sans",
+            "weight": 600,
+            "sizes": {
+                "mobile": 16,
+                "tablet": 16,
+                "desktop": 16
+            },
+            "underline": true
+        },
+        "link-small": {
+            "font": "Open Sans",
+            "weight": 600,
+            "sizes": {
+                "mobile": 14,
+                "tablet": 14,
+                "desktop": 14
+            },
+            "underline": true
+        }
+    },
+    "linkHover": {
+        "secondary-5": "primary-blue",
+        "white": "grey-3"
+    }
+}

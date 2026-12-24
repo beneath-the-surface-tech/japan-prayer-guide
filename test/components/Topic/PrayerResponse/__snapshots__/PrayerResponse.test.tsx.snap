@@ -14,19 +14,19 @@ exports[`Responding in Prayer Snapshot test 1`] = `
           class="container"
         >
           <h2
-            class="fw-bold text-primary"
+            class="type-section-title text-primary-blue"
           >
             response.title
           </h2>
           <p
-            class="mt-3"
+            class="type-body mt-3"
           >
             response.blurb0
              
             response.blurb1
           </p>
           <h3
-            class="mb-3 fw-bold"
+            class="type-subsection-title mb-3"
           >
             response.recordingLabel
           </h3>
@@ -54,7 +54,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                 data-testid="feedback"
               >
                 <p
-                  class="reflections-submission-heading fw-bold mt-0"
+                  class="type-subsection-title mt-0"
                 >
                   response.feedbackLabel
                 </p>
@@ -67,7 +67,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                     class="mb-2"
                   >
                     <textarea
-                      class="form-control"
+                      class="type-field form-control"
                       name="message"
                       placeholder="response.feedbackTextPlaceholder"
                       style="height: 100px;"
@@ -77,14 +77,14 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                     class="mb-3"
                   >
                     <input
-                      class="form-control"
+                      class="type-field form-control"
                       name="email"
                       placeholder="response.feedbackEmailPlaceholder"
                       type="email"
                     />
                   </div>
                   <button
-                    class="fw-bold px-3 btn btn-outline-primary"
+                    class="btn btn-secondary"
                     type="submit"
                   >
                     response.feedbackSubmit
@@ -107,19 +107,19 @@ exports[`Responding in Prayer Snapshot test 1`] = `
         class="container"
       >
         <h2
-          class="fw-bold text-primary"
+          class="type-section-title text-primary-blue"
         >
           response.title
         </h2>
         <p
-          class="mt-3"
+          class="type-body mt-3"
         >
           response.blurb0
            
           response.blurb1
         </p>
         <h3
-          class="mb-3 fw-bold"
+          class="type-subsection-title mb-3"
         >
           response.recordingLabel
         </h3>
@@ -147,7 +147,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
               data-testid="feedback"
             >
               <p
-                class="reflections-submission-heading fw-bold mt-0"
+                class="type-subsection-title mt-0"
               >
                 response.feedbackLabel
               </p>
@@ -160,7 +160,7 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                   class="mb-2"
                 >
                   <textarea
-                    class="form-control"
+                    class="type-field form-control"
                     name="message"
                     placeholder="response.feedbackTextPlaceholder"
                     style="height: 100px;"
@@ -170,14 +170,14 @@ exports[`Responding in Prayer Snapshot test 1`] = `
                   class="mb-3"
                 >
                   <input
-                    class="form-control"
+                    class="type-field form-control"
                     name="email"
                     placeholder="response.feedbackEmailPlaceholder"
                     type="email"
                   />
                 </div>
                 <button
-                  class="fw-bold px-3 btn btn-outline-primary"
+                  class="btn btn-secondary"
                   type="submit"
                 >
                   response.feedbackSubmit

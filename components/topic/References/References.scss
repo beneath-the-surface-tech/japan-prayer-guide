@@ -5,7 +5,6 @@
     padding: 20px;
     display: flex;
     flex-direction: column;
-    font-family: $font-family-base;
 }
 
 .slideUp-header {
@@ -15,63 +14,22 @@
     box-sizing: border-box;
     z-index: 10;
     width: 100%;
-    background-color: white;
+    background-color: design-color("white");
     height: 56px;
-    font-family: $font-family-base;
-}
-
-.slideUp-title {
-    font-size: 24px;
-    font-family: $font-family-secondary;
-    color: $primary;
-    font-weight: bold;
-    font-family: $font-family-base;
-}
-
-.reference-header {
-    font-size: 22px;
-    font-family: $font-family-secondary;
-    font-weight: bold;
-    font-family: $font-family-base;
-}
-
-.reference-body {
-    font-size: 18px;
-    font-family: $font-family-base;
 }
 
 .references-modal:focus {
     outline: none;
 }
 
-.indented {
-    text-indent: -40px;
-    padding-left: 40px;
-    white-space: pre-line;
-    line-height: 30px;
-}
-
 .references-from-retool {
-    h2 {
-        font-size: 22px;
-        font-family: $font-family-secondary;
-        font-weight: bold;
-        font-family: $font-family-base;
-    }
     p {
-        font-size: 18px;
-        font-family: $font-family-base;
         text-indent: -40px;
         padding-left: 40px;
         white-space: pre-line;
-        line-height: 30px;
         margin-bottom: 1em;
     }
     ol {
-        font-size: 18px;
-        font-family: $font-family-base;
-        line-height: 30px;
         margin-bottom: 1em;
     }
 }
-

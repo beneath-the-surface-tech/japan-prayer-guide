@@ -39,12 +39,12 @@ export default function TutorialFlexCol({
         >
             <NextImage src={src} alt={imgAlt} className="mb-4 content-image" unoptimized={true} />
             <div className={"d-flex flex-column " + contentClass}>
-                <h3 className="text-primary ps-2 mb-3">
+                <h3 className="type-subsection-title text-primary-blue ps-2 mb-3">
                     <Trans>{heading}</Trans>
                 </h3>
 
                 {descriptions.map((description, idx) => (
-                    <p key={description.substring(0, 5) + idx}>
+                    <p key={description.substring(0, 5) + idx} className="type-body">
                         <Trans>{description}</Trans>
                     </p>
                 ))}

@@ -1,0 +1,39 @@
+// Every colour in the design system ("Color styles" tab of the design sheet).
+// This is the only file that may contain colour codes.
+
+// Sheet name            Name in code
+// Text                   text
+// Primary Blue           primary-blue
+// Secondary - Blue 1-5   secondary-1 to secondary-5
+// Tertiary - Red         tertiary
+// Grayscale - 1-9        grey-1 to grey-9
+// Black, White           black, white
+$design-colors: (
+    "text": #2b2f37,
+    "primary-blue": #002266,
+    "secondary-1": #f2f4f9,
+    "secondary-2": #dfeeff,
+    "secondary-3": #acd2ff,
+    "secondary-4": #74b6ff,
+    "secondary-5": #285abd,
+    "tertiary": #f46b59,
+    "grey-1": #f5f7fb,
+    "grey-2": #ebf0f6,
+    "grey-3": #d6dde6,
+    "grey-4": #bcc3cf,
+    "grey-5": #9ba2b0,
+    "grey-6": #727c96,
+    "grey-7": #505c7c,
+    "grey-8": #343f63,
+    "grey-9": #1e2951,
+    "black": #000000,
+    "white": #ffffff,
+);
+
+// Use design-color("grey-4") in stylesheets. A name that is not in the list stops the build.
+@function design-color($name) {
+    @if not map-has-key($design-colors, $name) {
+        @error "Unknown colour \"#{$name}\". Use one of: #{map-keys($design-colors)}";
+    }
+    @return map-get($design-colors, $name);
+}

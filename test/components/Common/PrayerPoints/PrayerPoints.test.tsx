@@ -83,7 +83,7 @@ describe("Prayer Points", () => {
         const prayerPoints = screen.getByTestId("prayer-points-points").getElementsByTagName("ul")[0].children
 
         expect(componentContainer).toHaveClass("d-flex", "container", "px-6")
-        expect(title).toHaveClass("px-2", "pb-2", "fs-2", "border-bottom", "border-grey", "prayer-title", "card-text")
+        expect(title).toHaveClass("px-2", "pb-2", "type-subsection-title", "border-bottom", "border-grey", "card-text")
         expect(cardBody).toHaveClass("card-body", expectedDisplayStyle)
 
         expect(prayerPoints.length).toBe(2)

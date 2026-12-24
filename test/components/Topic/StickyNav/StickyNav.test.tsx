@@ -58,7 +58,7 @@ describe("Sticky Nav", () => {
         expect(navLinks.children.length).toBe(3)
 
         expect(nav0).toHaveTextContent("about")
-        expect(nav0).toHaveClass("px-3", "my-0", "text-decoration-none", "fw-normal")
+        expect(nav0).toHaveClass("px-3", "my-0", "text-decoration-none")
         expect(nav1).toHaveTextContent("prayer")
         expect(nav2).toHaveTextContent("resource")
     })
@@ -116,14 +116,14 @@ describe("StickyNav - scrolling behavior", () => {
 
         const topNavLink = screen.getByTestId("topic-nav-link0")
         const botNavLink = screen.getByTestId("topic-nav-link1")
-        expect(topNavLink).toHaveClass("fw-bold", "text-secondary-5")
-        expect(botNavLink).not.toHaveClass("fw-bold", "text-secondary-5")
+        expect(topNavLink).toHaveClass("type-body-strong", "text-secondary-5")
+        expect(botNavLink).not.toHaveClass("type-body-strong", "text-secondary-5")
 
         // Simulate scrolling to the bottom 'church' section, note this number only corresponds to the test
         window.scrollY = 508
         fireEvent.scroll(window)
 
-        expect(topNavLink).not.toHaveClass("fw-bold", "text-secondary-5")
-        expect(botNavLink).toHaveClass("fw-bold", "text-secondary-5")
+        expect(topNavLink).not.toHaveClass("type-body-strong", "text-secondary-5")
+        expect(botNavLink).toHaveClass("type-body-strong", "text-secondary-5")
     })
 })

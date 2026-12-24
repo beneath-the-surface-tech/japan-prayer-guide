@@ -45,7 +45,7 @@
         }
         object-fit: cover;
         object-position: 50% 50%;
-        background-color: rgba(0, 34, 102, 0.3);
+        background-color: rgba($primary, 0.3);
         background-size: cover;
         background-position: center;
         background-blend-mode: multiply;
@@ -96,56 +96,16 @@
             width: 1000px;
 
             text-align: left;
-            color: #ffffff;
+            color: design-color("white");
             max-width: 900px;
-            letter-spacing: 0em;
-            font-family: $font-family-secondary;
-            h1 {
-                font-size: 40px;
-                font-weight: 700;
-                line-height: 48px;
-                @include media-breakpoint-down(xl) {
-                    font-size: 32px;
-                    line-height: 38px;
-                }
 
-                @include media-breakpoint-down(md) {
-                    font-size: 24px;
-                    line-height: 28px;
-                }
-            }
             .book-subheading {
-                font-size: $home-paragraph-text + 2;
-                font-weight: 700;
-                line-height: 24px;
                 margin-bottom: 30px;
-                @include media-breakpoint-down(xl) {
-                    font-size: $home-paragraph-text-tablet + 2;
-                    line-height: 21.6px;
-                }
-                @include media-breakpoint-down(md) {
-                    font-size: $home-paragraph-text-mobile + 2;
-                    line-height: 17px;
-                }
             }
             .book-introText {
-                font-family: $font-family-base;
-                font-weight: 400;
                 max-width: 896px;
-                font-size: $home-paragraph-text - 1px;
-                @include media-breakpoint-down(xl) {
-                    font-size: $home-paragraph-text-tablet - 1px;
-                }
-                @include media-breakpoint-down(md) {
-                    font-size: $home-paragraph-text-mobile - 1px;
-                }
             }
         }
-    }
-
-    #prayer-landing-image {
-        height: 400px;
-        background-color: #868686;
     }
 
     #prayer-sample {
@@ -158,115 +118,6 @@
                 }
             }
         }
-    }
-
-    .purchase-wrapper {
-        padding-top: 2.5rem;
-        padding-bottom: 2.5rem;
-
-        @include media-breakpoint-up(xl) {
-            padding-top: 4rem;
-            padding-bottom: 4rem;
-        }
-
-        a {
-            font-weight: 700;
-            line-height: 19px;
-
-            font-size: 0.875rem;
-            @include media-breakpoint-up(md) {
-                font-size: 0.75rem;
-            }
-            @include media-breakpoint-up(xl) {
-                font-size: 1rem;
-            }
-        }
-    }
-
-    .purchase-section {
-        padding: 30px;
-        background-color: $grey-2;
-
-        .purchase-copy-header {
-            color: $grey-7;
-            font-family: $font-family-secondary;
-            font-weight: 700;
-            line-height: 29px;
-            letter-spacing: 0em;
-
-            font-size: 16px;
-            @include media-breakpoint-up(md) {
-                font-size: 18px;
-            }
-            @include media-breakpoint-up(xl) {
-                font-size: 24px;
-            }
-        }
-
-        .shipping-subtext {
-            color: #002266;
-            font-family: "Proxima Nova";
-            font-size: 18px;
-            font-weight: 700;
-            line-height: 21.92px;
-        }
-
-        button {
-            background-color: $secondary-5;
-            margin-top: 24px;
-            color: #ffffff;
-            height: 40px;
-            padding-left: 1.5rem;
-            padding-right: 1.5rem;
-            border-radius: 4px;
-            border: unset;
-            font-size: 14px;
-            font-weight: 700;
-            line-height: 17px;
-            letter-spacing: 0em;
-            text-align: center;
-            margin-top: 24px;
-            margin-bottom: 2rem;
-
-            @include media-breakpoint-down(md) {
-                margin-top: 1rem;
-                margin-bottom: 0px;
-
-                &:last-child {
-                    margin-bottom: 1.5rem;
-                }
-            }
-
-            &:nth-child(2),
-            &:nth-child(3) {
-                @include media-breakpoint-up(md) {
-                    margin-left: 1.5rem;
-                }
-            }
-        }
-
-        .language-availability {
-            padding-top: 2rem;
-        }
-    }
-
-    .inline-hr {
-        width: 2.9rem;
-        @include media-breakpoint-up(md) {
-            width: 10.7rem;
-        }
-        @include media-breakpoint-up(xl) {
-            width: 23.4rem;
-        }
-
-        margin: 1rem 0;
-        color: $grey-7;
-        border: 0;
-        border-top-width: 0px;
-        border-top-style: none;
-        border-top-color: currentcolor;
-        border-top: 1px solid;
-        opacity: 0.25;
     }
 
     .redirect-section {
@@ -284,24 +135,12 @@
         background-size: 100% 133%;
 
         h1 {
-            font-family: $font-family-secondary;
-            font-size: 18px;
             padding-bottom: 1rem;
 
             @include media-breakpoint-up(xl) {
                 padding-bottom: 1.5rem;
             }
-            font-family: $font-family-secondary;
-            font-size: 40px;
-            // font-weight: 700;
-            line-height: 28px;
-            letter-spacing: 0em;
             text-align: center;
-        }
-        button {
-            background-color: $secondary-5;
-            border: $secondary-5;
-            font-weight: 700;
         }
     }
 }
@@ -320,8 +159,8 @@
 .choose-language {
     min-width: 472px;
     height: 48px;
+    font-family: $font-family-base !important;
     font-size: 18px;
-    font-family: $font-family-base!important;
     color: $grey-8;
     @include media-breakpoint-down(md) {
         min-width: 293px;
@@ -332,7 +171,7 @@
 
 .menu-items {
     color: $grey-8;
-    font-family: $font-family-base!important;
+    font-family: $font-family-base !important;
     font-size: 18px;
     @include media-breakpoint-down(md) {
         font-size: 14px;

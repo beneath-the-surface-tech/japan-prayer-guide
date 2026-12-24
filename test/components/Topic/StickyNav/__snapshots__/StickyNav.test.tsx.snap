@@ -22,19 +22,19 @@ exports[`Sticky Nav Snapshot test 1`] = `
               id="topic-nav-links"
             >
               <a
-                class="px-3 my-0 text-decoration-none fw-normal w-100 border-bottom border-secondary-5 border-3 text-secondary-5 fw-bold"
+                class="px-3 my-0 text-decoration-none w-100 type-body-strong border-bottom border-secondary-5 border-3 text-secondary-5"
                 data-testid="topic-nav-link0"
               >
                 abc
               </a>
               <a
-                class="px-3 my-0 text-decoration-none fw-normal w-100"
+                class="px-3 my-0 text-decoration-none w-100 type-body text-body"
                 data-testid="topic-nav-link1"
               >
                 def
               </a>
               <a
-                class="px-3 my-0 text-decoration-none fw-normal w-100"
+                class="px-3 my-0 text-decoration-none w-100 type-body text-body"
                 data-testid="topic-nav-link2"
               >
                 ghi
@@ -63,19 +63,19 @@ exports[`Sticky Nav Snapshot test 1`] = `
             id="topic-nav-links"
           >
             <a
-              class="px-3 my-0 text-decoration-none fw-normal w-100 border-bottom border-secondary-5 border-3 text-secondary-5 fw-bold"
+              class="px-3 my-0 text-decoration-none w-100 type-body-strong border-bottom border-secondary-5 border-3 text-secondary-5"
               data-testid="topic-nav-link0"
             >
               abc
             </a>
             <a
-              class="px-3 my-0 text-decoration-none fw-normal w-100"
+              class="px-3 my-0 text-decoration-none w-100 type-body text-body"
               data-testid="topic-nav-link1"
             >
               def
             </a>
             <a
-              class="px-3 my-0 text-decoration-none fw-normal w-100"
+              class="px-3 my-0 text-decoration-none w-100 type-body text-body"
               data-testid="topic-nav-link2"
             >
               ghi

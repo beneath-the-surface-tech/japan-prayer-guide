@@ -1,5 +1,4 @@
 import React, { ReactNode } from "react"
-import { Card } from "react-bootstrap"
 import Row from "react-bootstrap/Row"
 import Col from "react-bootstrap/Col"
 import Link from "next/link"
@@ -24,35 +23,23 @@ interface ResourceProps {
     icon: ReactNode
     label: string
     link: string
-    shrinkWidth?: boolean
 }
 
-const ResourceCard = ({ icon, label, link, disabled = false, shrinkWidth = false }: ResourceProps) => {
+const ResourceCard = ({ icon, label, link, disabled = false }: ResourceProps) => {
     return (
-        <Col key={label} className="resource-card">
+        <Col key={label}>
             <Link
                 href={disabled ? "#" : link}
-                className={"text-decoration-none"}
+                className={"btn btn-resource" + (disabled ? " disabled" : "")}
                 aria-disabled={disabled}
                 tabIndex={disabled ? -1 : undefined}
+                onClick={(event) => (disabled ? event.preventDefault() : null)}
+                data-testid="topic-downloadables-cards"
             >
-                <Card
-                    className={"resource-card shadow-sm border-0 rounded" + (disabled ? " disabled" : "")}
-                    onClick={(event) => (disabled ? event.preventDefault() : null)}
-                >
-                    <Card.Body
-                        data-testid="topic-downloadables-cards"
-                        className={
-                            "d-flex align-items-center justify-content-center topic-downloadables" +
-                            (disabled ? " disabled" : "")
-                        }
-                    >
-                        {icon}
-                        <p className={"fw-bold my-0" + (shrinkWidth ? " shrinkWidth" : "")}>
-                            <Trans>{label}</Trans>
-                        </p>
-                    </Card.Body>
-                </Card>
+                {icon}
+                <span>
+                    <Trans>{label}</Trans>
+                </span>
             </Link>
         </Col>
     )
@@ -98,13 +85,7 @@ export default function DownloadablesGrid({
                 link={photographyUrl}
                 disabled={photographyUrl === ""}
             />
-            <ResourceCard
-                icon={<RiSlideshowLine />}
-                label={slidesLabel}
-                link={slidesUrl}
-                disabled={slidesUrl === ""}
-                shrinkWidth={true}
-            />
+            <ResourceCard icon={<RiSlideshowLine />} label={slidesLabel} link={slidesUrl} disabled={slidesUrl === ""} />
         </Row>
     )
 }

@@ -34,17 +34,17 @@ export default function DownloadTypeFlexCol({
 
     return (
         <div className={"d-flex flex-column my-4 image-content-flex mb-sm-0 mb-md-0 " + className}>
-            <h3 className="text-primary d-none d-xl-block subheading">
+            <h3 className="type-subsection-title text-primary-blue d-none d-xl-block">
                 <Trans>{heading}</Trans>
             </h3>
             <NextImage src={src} alt={imgAlt} className={"mx-0 content-image"} />
             <div className={"d-flex flex-column " + contentClass}>
-                <h3 className="text-primary d-xl-none subheading">
+                <h3 className="type-subsection-title text-primary-blue d-xl-none">
                     <Trans>{heading}</Trans>
                 </h3>
 
                 {descriptions.map((description, idx) => (
-                    <p key={description.substring(0, 5) + idx}>
+                    <p key={description.substring(0, 5) + idx} className="type-body">
                         <Trans components={[<LinkFromJson key={description} href={descriptionUrlArray[idx]} />]}>
                             {description}
                         </Trans>

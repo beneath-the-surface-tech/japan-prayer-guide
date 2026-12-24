@@ -67,6 +67,6 @@ describe("Related Content", () => {
         expect(relatedContentCont).toHaveClass("d-flex", "flex-column", "my-3")
 
         expect(relatedContentTitle).toHaveTextContent("relatedTopics.heading")
-        expect(relatedContentTitle).toHaveClass("text-primary", "my-4", "fs-1")
+        expect(relatedContentTitle).toHaveClass("type-section-title", "text-primary-blue", "my-4")
     })
 })

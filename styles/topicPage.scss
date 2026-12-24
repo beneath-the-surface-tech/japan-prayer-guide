@@ -22,8 +22,6 @@
 
 .bullet-points-wrapper {
     li {
-        // match article text size (.main-content)
-        font-size: 1.125rem;
         margin-top: 0.5rem;
         margin-bottom: 0.5rem;
     }
@@ -43,13 +41,7 @@
 }
 
 .hero-title {
-    font-family: $font-family-secondary;
-    font-size: 52px;
-    @include media-breakpoint-down(md) {
-        font-size: 40px;
-    }
     @include media-breakpoint-down(sm) {
-        font-size: 32px;
         max-width: 343px;
     }
 }
@@ -84,21 +76,6 @@
     }
 }
 
-.quote {
-    font-family: $font-family-secondary;
-    font-size: 28px;
-    @include media-breakpoint-down(md) {
-        font-size: 24px;
-    }
-}
-
-.main-content {
-    font-size: 1.125rem;
-    p {
-        font-size: 1.125rem;
-    }
-}
-
 .prev-next-buttons {
     @include media-breakpoint-up(xl) {
         max-width: 1176px;
@@ -110,10 +87,10 @@
 // -------------------------
 
 button.collapse-label {
-    font-family: $font-family-secondary;
-    background-color: transparent !important;
-    color: $primary !important;
-    border-color: white !important;
+    padding: 6px 0;
+    border: 0;
+    background: none;
+    text-align: left;
 }
 
 hr {
@@ -125,52 +102,5 @@ hr {
 
     @include media-breakpoint-down(md) {
         margin-bottom: 2.5rem;
-    }
-}
-
-// -------------------------
-// Downloadables Section
-// -------------------------
-
-
-.resource-card {
-    min-height: 80px;
-    p {
-        font-size: 16px;
-    }
-    @include media-breakpoint-down(md) {
-        min-height: 70px;
-    }
-    @include media-breakpoint-down(sm) {
-        min-height: 50px;
-    }
-}
-
-.topic-downloadables {
-    border-radius: 0.25rem;
-    background: $grey-1;
-    box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.1);
-
-    svg {
-        width: 1.75rem;
-        height: 1.75rem;
-        flex-shrink: 0;
-        margin-right: 0.5rem;
-        fill: $secondary-5
-    }
-
-    p {
-        color: $secondary-5
-    }
-
-    &.disabled {
-        background: $grey-4;
-        cursor: not-allowed;
-        p {
-            color: $grey-1;
-        }
-        svg {
-            fill: $grey-1
-        }
     }
 }

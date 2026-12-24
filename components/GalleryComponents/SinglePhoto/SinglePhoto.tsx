@@ -28,7 +28,7 @@ export const SingleImage = ({ img, subTitle }: SingleProps) => {
             <div className="topic-carousel-container d-flex flex-column align-items-center position-relative w-100">
                 <div className="home-invite-inner mb-0 mb-md-2" style={{ aspectRatio: "unset", width: "100%" }}>
                     {subTitle && (
-                        <p className="gallerySubtitle" style={{ marginLeft: "1px", marginTop: "4px" }}>
+                        <p className="type-body gallerySubtitle" style={{ marginLeft: "1px", marginTop: "4px" }}>
                             {subTitle}
                         </p>
                     )}

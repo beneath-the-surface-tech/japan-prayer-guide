@@ -4,15 +4,8 @@
 
 #prayer-response {
     background-color: $grey-2;
-    p {
-        font-size: 20px;
-        @include media-breakpoint-down(md) {
-            font-size: 18px;
-        }
-    }
 
     h2 {
-        font-family: $font-family-secondary;
         padding-top: 4rem;
         @include media-breakpoint-down(md) {
             padding-top: 2.5rem;
@@ -21,17 +14,6 @@
 
     h3 {
         margin-top: 2rem;
-        font-family: $font-family-secondary;
-        line-height: normal;
-        font-size: 24px;
-        @include media-breakpoint-down(md) {
-            font-size: 20px;
-        }
-    }
-
-    #topic-prayer-topicBottom {
-        padding-left: 0;
-        padding-right: 0;
     }
 
     .video-embed {
@@ -40,26 +22,17 @@
         margin-bottom: 30px;
         height: 0;
     }
-
-    .reflections-submission-heading {
-        font-size: 24px;
-        @include media-breakpoint-down(sm) {
-            font-size: 22px;
-        }
-        font-family: $font-family-secondary;
-        font-weight: 700;
-    }
 }
 
 .no-video {
     height: 100%;
     width: 100%;
-    background-color: #bcc3cf;
+    background-color: design-color("grey-4");
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 2em;
-    color: white;
+    color: design-color("white");
     font-weight: 700;
     text-align: center;
 }
