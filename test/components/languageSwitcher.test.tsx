@@ -47,6 +47,7 @@ describe("LanguageSwitcher", () => {
         expect(languageSwitcher).toContainElement(engLink)
         expect(languageSwitcher).toContainElement(jpLink)
         expect(engLink).toHaveClass("language-option-english")
+        expect(jpLink).toHaveClass("language-option-japanese")
         expect(verticalBorder).toBeInTheDocument()
     })
 

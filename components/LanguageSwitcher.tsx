@@ -48,7 +48,7 @@ const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({ onClickFunc }) => {
                     href="#japanese"
                     role="button"
                     onClick={() => actualOnClick("ja")}
-                    className={`me-auto text-white ${router.locale === "ja" ? "active-language-link" : ""}`}
+                    className={`me-auto text-white language-option-japanese ${router.locale === "ja" ? "active-language-link" : ""}`}
                     data-testid="link-japanese"
                 >
                     日本語

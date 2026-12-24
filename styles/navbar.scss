@@ -74,8 +74,12 @@ div.nav-item.dropdown {
     }
 }
 
-.language-option-english {
+:lang(ja) .language-option-english {
     font-family: $font-family-secondary !important;
+}
+
+:lang(ja) .language-option-japanese {
+    font-family: $font-family-ja !important;
 }
 
 .selected-nav-link {

@@ -43,7 +43,7 @@ exports[`Footer Snapshot test 1`] = `
               type="button"
             >
               <a
-                class="me-auto text-white "
+                class="me-auto text-white language-option-japanese "
                 data-testid="link-japanese"
                 href="#japanese"
                 role="button"
@@ -239,7 +239,7 @@ exports[`Footer Snapshot test 1`] = `
               type="button"
             >
               <a
-                class="me-auto text-white "
+                class="me-auto text-white language-option-japanese "
                 data-testid="link-japanese"
                 href="#japanese"
                 role="button"
@@ -456,7 +456,7 @@ exports[`Footer Snapshot test 1`] = `
             type="button"
           >
             <a
-              class="me-auto text-white "
+              class="me-auto text-white language-option-japanese "
               data-testid="link-japanese"
               href="#japanese"
               role="button"
@@ -652,7 +652,7 @@ exports[`Footer Snapshot test 1`] = `
             type="button"
           >
             <a
-              class="me-auto text-white "
+              class="me-auto text-white language-option-japanese "
               data-testid="link-japanese"
               href="#japanese"
               role="button"

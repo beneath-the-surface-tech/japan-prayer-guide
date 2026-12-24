@@ -35,7 +35,7 @@ exports[`LanguageSwitcher Snapshot test 1`] = `
           type="button"
         >
           <a
-            class="me-auto text-white "
+            class="me-auto text-white language-option-japanese "
             data-testid="link-japanese"
             href="#japanese"
             role="button"
@@ -77,7 +77,7 @@ exports[`LanguageSwitcher Snapshot test 1`] = `
         type="button"
       >
         <a
-          class="me-auto text-white "
+          class="me-auto text-white language-option-japanese "
           data-testid="link-japanese"
           href="#japanese"
           role="button"
